@@ -1,13 +1,19 @@
 import React from 'react';
 import { PlayerProfile } from '../types/game';
 
-export type ActiveTab = 'arena' | 'vault' | 'progress' | 'coach';
+export type ActiveTab =
+  | 'arena'
+  | 'review-questions'
+  | 'review-topics'
+  | 'progress'
+  | 'coach';
 
 interface NavbarProps {
   activeTab: ActiveTab;
   setActiveTab: (tab: ActiveTab) => void;
   profile: PlayerProfile;
-  vaultTotalCount: number;
+  missedQuestionCount: number;
+  focusTopicCount: number;
   onOpenAvatarModal: () => void;
 }
 
@@ -15,46 +21,70 @@ export const Navbar: React.FC<NavbarProps> = ({
   activeTab,
   setActiveTab,
   profile,
-  vaultTotalCount,
+  missedQuestionCount,
+  focusTopicCount,
   onOpenAvatarModal,
 }) => {
-  const navItems: Array<{ id: ActiveTab; label: string; count?: number }> = [
+  const studentNavItems: Array<{
+    id: ActiveTab;
+    label: string;
+    shortLabel?: string;
+    count?: number;
+  }> = [
     { id: 'arena', label: 'Play' },
-    { id: 'vault', label: 'Review', count: vaultTotalCount },
+    {
+      id: 'review-questions',
+      label: 'Review Questions',
+      shortLabel: 'Questions',
+      count: missedQuestionCount,
+    },
+    {
+      id: 'review-topics',
+      label: 'Review Topics',
+      shortLabel: 'Topics',
+      count: focusTopicCount,
+    },
     { id: 'progress', label: 'Progress' },
-    { id: 'coach', label: 'Coach' },
   ];
 
   return (
     <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-[#FAF9F6]/90 backdrop-blur-md">
-      <div className="mx-auto flex h-14 max-w-3xl items-center justify-between gap-4 px-4 sm:px-6">
+      <div className="mx-auto flex h-14 max-w-4xl items-center justify-between gap-3 px-4 sm:px-6">
         {/* Wordmark */}
         <button
           type="button"
           onClick={() => setActiveTab('arena')}
-          className="font-serif text-lg font-medium tracking-tight text-stone-900 transition hover:text-[#2F5D50] focus:outline-none"
+          className="shrink-0 font-serif text-lg font-medium tracking-tight text-stone-900 transition hover:text-[#2F5D50] focus:outline-none"
         >
           PowerBot
         </button>
 
-        {/* Quiet 4-Tab Underline Navigation */}
-        <nav aria-label="Primary" className="flex items-center gap-1 sm:gap-5">
-          {navItems.map((item) => {
+        {/* Quiet 4 Student Tabs + Subtle Coaches-Only Link */}
+        <nav
+          aria-label="Primary"
+          className="flex items-center gap-0.5 sm:gap-4 overflow-x-auto no-scrollbar"
+        >
+          {studentNavItems.map((item) => {
             const isActive = activeTab === item.id;
             return (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => setActiveTab(item.id)}
-                className={`relative flex items-center gap-1.5 px-2 py-4 text-sm transition focus:outline-none ${
+                className={`relative flex shrink-0 items-center gap-1.5 px-2 py-4 text-xs sm:text-sm transition focus:outline-none ${
                   isActive
                     ? 'font-medium text-stone-900'
                     : 'font-normal text-stone-500 hover:text-stone-800'
                 }`}
               >
-                <span>{item.label}</span>
+                <span className="hidden md:inline">{item.label}</span>
+                <span className="md:hidden">{item.shortLabel || item.label}</span>
                 {item.count !== undefined && item.count > 0 && (
-                  <span className="font-mono text-[11px] text-stone-400">
+                  <span
+                    className={`font-mono text-[11px] ${
+                      isActive ? 'text-[#2F5D50]' : 'text-stone-400'
+                    }`}
+                  >
                     {item.count}
                   </span>
                 )}
@@ -64,6 +94,26 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
             );
           })}
+
+          <span
+            aria-hidden="true"
+            className="mx-1 hidden sm:inline-block h-3.5 w-px bg-stone-200 shrink-0"
+          />
+
+          <button
+            type="button"
+            onClick={() => setActiveTab('coach')}
+            className={`relative flex shrink-0 items-center px-2 py-4 text-xs transition focus:outline-none ${
+              activeTab === 'coach'
+                ? 'font-medium text-stone-900'
+                : 'font-normal text-stone-400 hover:text-stone-700'
+            }`}
+          >
+            <span>Coaches-Only</span>
+            {activeTab === 'coach' && (
+              <span className="absolute inset-x-1 bottom-0 h-[1.5px] bg-[#2F5D50]" />
+            )}
+          </button>
         </nav>
 
         {/* Single Calm Profile Chip */}

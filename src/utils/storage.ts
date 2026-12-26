@@ -11,6 +11,7 @@ import {
   PowerBotQuestionBank,
   SubjectPack,
   SubjectProgress,
+  TopicBrushupRecord,
   TossupQuestion,
   VaultEntry,
 } from '../types/game';
@@ -23,8 +24,13 @@ const STORAGE_KEYS = {
   QUESTIONS: 'powerbot_custom_questions_v1',
   SUBJECTS: 'powerbot_subjects_v1',
   VAULT: 'powerbot_mystery_vault_v1',
+  TOPIC_BRUSHUPS: 'powerbot_topic_brushups_v1',
   SETTINGS: 'powerbot_parent_settings_v1',
 };
+
+function scopedKey(base: string, profileId?: string): string {
+  return profileId ? `${base}::${profileId}` : base;
+}
 
 export function createDefaultSubjectProgress(
   subjectId: string,
@@ -305,9 +311,18 @@ export function getAllQuestions(): TossupQuestion[] {
   return [...STARTER_QUESTIONS, ...custom];
 }
 
-export function loadVaultEntries(): VaultEntry[] {
+export function loadVaultEntries(profileId?: string): VaultEntry[] {
   try {
-    const raw = localStorage.getItem(STORAGE_KEYS.VAULT);
+    const key = scopedKey(STORAGE_KEYS.VAULT, profileId);
+    let raw = localStorage.getItem(key);
+    if (!raw && profileId) {
+      // One-time migration from legacy shared vault key
+      const legacy = localStorage.getItem(STORAGE_KEYS.VAULT);
+      if (legacy) {
+        raw = legacy;
+        localStorage.setItem(key, legacy);
+      }
+    }
     if (!raw) return [];
     const parsed: VaultEntry[] = JSON.parse(raw);
     return parsed.map((e) => ({
@@ -319,9 +334,15 @@ export function loadVaultEntries(): VaultEntry[] {
   }
 }
 
-export function saveVaultEntries(entries: VaultEntry[]): void {
+export function saveVaultEntries(
+  entries: VaultEntry[],
+  profileId?: string
+): void {
   try {
-    localStorage.setItem(STORAGE_KEYS.VAULT, JSON.stringify(entries));
+    localStorage.setItem(
+      scopedKey(STORAGE_KEYS.VAULT, profileId),
+      JSON.stringify(entries)
+    );
   } catch {
     // ignore
   }
@@ -330,10 +351,10 @@ export function saveVaultEntries(entries: VaultEntry[]): void {
 export function addQuestionToVault(
   entries: VaultEntry[],
   question: TossupQuestion,
-  reason: 'missed' | 'passed' | 'ghost_sniped'
+  reason: 'missed' | 'passed' | 'ghost_sniped',
+  profileId?: string
 ): VaultEntry[] {
   const now = Date.now();
-  const hours24 = 24 * 60 * 60 * 1000;
   const existingIdx = entries.findIndex((e) => e.questionId === question.id);
 
   if (existingIdx >= 0) {
@@ -341,10 +362,11 @@ export function addQuestionToVault(
     updated[existingIdx] = {
       ...updated[existingIdx],
       reason,
-      nextReviewAt: now + hours24,
+      nextReviewAt: now,
+      reviewCount: updated[existingIdx].reviewCount + 1,
       lastOutcome: 'missed',
     };
-    saveVaultEntries(updated);
+    saveVaultEntries(updated, profileId);
     return updated;
   }
 
@@ -354,34 +376,119 @@ export function addQuestionToVault(
     category: question.category,
     reason,
     addedAt: now,
-    nextReviewAt: now + hours24,
+    nextReviewAt: now,
     reviewCount: 0,
     lastOutcome: 'missed',
   };
   const updated = [nextEntry, ...entries];
-  saveVaultEntries(updated);
+  saveVaultEntries(updated, profileId);
   return updated;
 }
 
 export function markVaultQuestionMastered(
   entries: VaultEntry[],
-  questionId: string
+  questionId: string,
+  profileId?: string
 ): VaultEntry[] {
-  const now = Date.now();
-  const hours48 = 48 * 60 * 60 * 1000;
-  const updated = entries
-    .map((e) => {
-      if (e.questionId !== questionId) return e;
-      return {
-        ...e,
-        reviewCount: e.reviewCount + 1,
-        nextReviewAt: now + hours48 * Math.max(1, e.reviewCount + 1),
-        lastOutcome: 'mastered' as const,
-      };
-    })
-    .filter((e) => e.reviewCount < 2);
+  const updated = entries.filter((e) => e.questionId !== questionId);
+  saveVaultEntries(updated, profileId);
+  return updated;
+}
 
-  saveVaultEntries(updated);
+export function loadTopicBrushups(profileId?: string): TopicBrushupRecord[] {
+  try {
+    const raw = localStorage.getItem(
+      scopedKey(STORAGE_KEYS.TOPIC_BRUSHUPS, profileId)
+    );
+    if (!raw) return [];
+    const parsed: TopicBrushupRecord[] = JSON.parse(raw);
+    return parsed.map((r) => ({
+      ...r,
+      subjectId: normalizeLegacySubjectId(r.subjectId, r.category),
+    }));
+  } catch {
+    return [];
+  }
+}
+
+export function saveTopicBrushups(
+  records: TopicBrushupRecord[],
+  profileId?: string
+): void {
+  try {
+    localStorage.setItem(
+      scopedKey(STORAGE_KEYS.TOPIC_BRUSHUPS, profileId),
+      JSON.stringify(records)
+    );
+  } catch {
+    // ignore
+  }
+}
+
+export function recordTopicBrushupMiss(
+  records: TopicBrushupRecord[],
+  question: TossupQuestion,
+  profileId?: string
+): TopicBrushupRecord[] {
+  const now = Date.now();
+  const idx = records.findIndex((r) => r.questionId === question.id);
+  let updated: TopicBrushupRecord[];
+  if (idx >= 0) {
+    updated = [...records];
+    updated[idx] = {
+      ...updated[idx],
+      missCount: updated[idx].missCount + 1,
+      lastMissedAt: now,
+      clearedAt: undefined,
+    };
+  } else {
+    updated = [
+      {
+        questionId: question.id,
+        subjectId: question.subjectId,
+        category: question.category,
+        answer: question.answer,
+        missCount: 1,
+        lastMissedAt: now,
+      },
+      ...records,
+    ];
+  }
+  saveTopicBrushups(updated, profileId);
+  return updated;
+}
+
+export function markTopicBrushupCleared(
+  records: TopicBrushupRecord[],
+  questionId: string,
+  profileId?: string
+): TopicBrushupRecord[] {
+  const idx = records.findIndex((r) => r.questionId === questionId);
+  if (idx < 0) return records;
+  const updated = [...records];
+  updated[idx] = {
+    ...updated[idx],
+    clearedAt: Date.now(),
+  };
+  saveTopicBrushups(updated, profileId);
+  return updated;
+}
+
+export function dismissTopicBrushupCategory(
+  records: TopicBrushupRecord[],
+  subjectId: string,
+  category: string,
+  profileId?: string
+): TopicBrushupRecord[] {
+  const updated = records.filter(
+    (r) =>
+      !(
+        r.subjectId === subjectId &&
+        r.category.toLowerCase() === category.toLowerCase() &&
+        r.clearedAt !== undefined
+      )
+  );
+  saveTopicBrushups(updated, profileId);
   return updated;
 }
 
@@ -653,6 +760,12 @@ export function parseQuestionBankPayload(
                 ? String((item.explainer as Record<string, unknown>).funFact)
                 : undefined,
               diagramType: 'general',
+              articleTitle: (item.explainer as Record<string, unknown>).articleTitle
+                ? String((item.explainer as Record<string, unknown>).articleTitle)
+                : undefined,
+              articleUrl: (item.explainer as Record<string, unknown>).articleUrl
+                ? String((item.explainer as Record<string, unknown>).articleUrl)
+                : undefined,
               videoTitle: String(
                 (item.explainer as Record<string, unknown>).videoTitle ||
                   `Learn more: ${answerText}`
@@ -665,6 +778,9 @@ export function parseQuestionBankPayload(
                 (item.explainer as Record<string, unknown>).videoSearchQuery ||
                   `${answerText} for kids`
               ),
+              videoUrl: (item.explainer as Record<string, unknown>).videoUrl
+                ? String((item.explainer as Record<string, unknown>).videoUrl)
+                : undefined,
             }
           : undefined,
       isCustom: true,
@@ -720,9 +836,12 @@ export function exportQuestionBankJson(
         ? {
             summary: q.explainer.summary,
             funFact: q.explainer.funFact,
+            articleTitle: q.explainer.articleTitle,
+            articleUrl: q.explainer.articleUrl,
             videoTitle: q.explainer.videoTitle,
             videoChannel: q.explainer.videoChannel,
             videoSearchQuery: q.explainer.videoSearchQuery,
+            videoUrl: q.explainer.videoUrl,
           }
         : undefined,
     })),

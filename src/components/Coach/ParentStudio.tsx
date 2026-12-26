@@ -194,6 +194,8 @@ export const ParentStudio: React.FC<ParentStudioProps> = ({
   const [qSilver, setQSilver] = useState<string>('');
   const [qGold, setQGold] = useState<string>('');
   const [qSummary, setQSummary] = useState<string>('');
+  const [qArticleUrl, setQArticleUrl] = useState<string>('');
+  const [qVideoUrl, setQVideoUrl] = useState<string>('');
   const [quickAddFeedback, setQuickAddFeedback] = useState<string | null>(null);
 
   const [bankRawText, setBankRawText] = useState<string>(
@@ -235,15 +237,22 @@ export const ParentStudio: React.FC<ParentStudioProps> = ({
         .filter(Boolean),
       coreDefinition: qBronze.trim(),
       triggerTrivia: qSilver.trim() ? [qSilver.trim()] : undefined,
-      explainer: qSummary.trim()
-        ? {
-            summary: qSummary.trim(),
-            diagramType: 'general',
-            videoTitle: `Learn more about ${qAnswer.trim()}`,
-            videoChannel: 'Educational Video',
-            videoSearchQuery: `${qAnswer.trim()} explained`,
-          }
-        : undefined,
+      explainer:
+        qSummary.trim() || qArticleUrl.trim() || qVideoUrl.trim()
+          ? {
+              summary:
+                qSummary.trim() ||
+                `${qAnswer.trim()} is a key concept in ${
+                  qCategory.trim() || selectedSubjectObj.name
+                }.`,
+              diagramType: 'general',
+              articleUrl: qArticleUrl.trim() || undefined,
+              videoUrl: qVideoUrl.trim() || undefined,
+              videoTitle: `Learn more about ${qAnswer.trim()}`,
+              videoChannel: 'Educational Video',
+              videoSearchQuery: `${qAnswer.trim()} explained`,
+            }
+          : undefined,
       isCustom: true,
       createdByEmail: coachEmail,
     };
@@ -255,6 +264,8 @@ export const ParentStudio: React.FC<ParentStudioProps> = ({
     setQSilver('');
     setQGold('');
     setQSummary('');
+    setQArticleUrl('');
+    setQVideoUrl('');
     setQuickAddFeedback(`Added "${newQ.answer}" to ${selectedSubjectObj.name}.`);
     setTimeout(() => setQuickAddFeedback(null), 3500);
   };
@@ -507,7 +518,7 @@ export const ParentStudio: React.FC<ParentStudioProps> = ({
 
   const handleCopyInviteInstructions = (targetEmail: string) => {
     const appUrl = window.location.origin;
-    const message = `You've been invited as a parent coach for ${draftProgram.programName} on PowerBot.\n\n1. Open ${appUrl}\n2. Click "Coach" in the top bar\n3. Choose "Activate invite" and set a password using ${targetEmail}`;
+    const message = `You've been invited as a parent coach for ${draftProgram.programName} on PowerBot.\n\n1. Open ${appUrl}\n2. Click "Coaches-Only" in the top bar\n3. Choose "Activate invite" and set a password using ${targetEmail}`;
     navigator.clipboard.writeText(message).catch(() => {});
     setCopiedInviteEmail(targetEmail);
     setTimeout(() => setCopiedInviteEmail(null), 3000);
@@ -1042,9 +1053,37 @@ export const ParentStudio: React.FC<ParentStudioProps> = ({
                   type="text"
                   value={qSummary}
                   onChange={(e) => setQSummary(e.target.value)}
-                  placeholder="Shown in Learn More after answering..."
+                  placeholder="Shown in Learn More & Review Topics..."
                   className="w-full rounded-xl border border-stone-200 bg-[#FAF9F6] px-3.5 py-2 text-sm text-stone-900 focus:border-[#2F5D50] focus:bg-white focus:outline-none"
                 />
+              </div>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="space-y-1">
+                  <label className="block text-xs font-medium text-stone-600">
+                    Study article link (optional)
+                  </label>
+                  <input
+                    type="url"
+                    value={qArticleUrl}
+                    onChange={(e) => setQArticleUrl(e.target.value)}
+                    placeholder="https://kids.britannica.com/..."
+                    className="w-full rounded-xl border border-stone-200 bg-[#FAF9F6] px-3.5 py-2 text-sm text-stone-900 focus:border-[#2F5D50] focus:bg-white focus:outline-none"
+                  />
+                </div>
+
+                <div className="space-y-1">
+                  <label className="block text-xs font-medium text-stone-600">
+                    Study video link (optional)
+                  </label>
+                  <input
+                    type="url"
+                    value={qVideoUrl}
+                    onChange={(e) => setQVideoUrl(e.target.value)}
+                    placeholder="https://www.youtube.com/watch?v=..."
+                    className="w-full rounded-xl border border-stone-200 bg-[#FAF9F6] px-3.5 py-2 text-sm text-stone-900 focus:border-[#2F5D50] focus:bg-white focus:outline-none"
+                  />
+                </div>
               </div>
 
               {quickAddFeedback && (

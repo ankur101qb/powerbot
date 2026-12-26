@@ -29,9 +29,16 @@ import { BountyDrawer } from './BountyDrawer';
 import { BuzzerControls, QuestionPhase } from './BuzzerControls';
 import { PyramidalReader } from './PyramidalReader';
 
-export type ArenaGameMode = 'race-to-5' | 'free-play' | 'vault-review';
+export type ArenaGameMode = 'race-to-5' | 'free-play';
+export type ArenaSurfaceMode = 'play' | 'review-questions';
+
+export interface ReviewTopicFilter {
+  subjectId?: string;
+  category?: string;
+}
 
 interface GameArenaProps {
+  surfaceMode: ArenaSurfaceMode;
   subject: SubjectPack;
   subjects: SubjectPack[];
   enrolledSubjects: SubjectPack[];
@@ -41,8 +48,11 @@ interface GameArenaProps {
   onOpenEnrollModal: () => void;
   onUpdateSubjectClueStyle: (subjectId: string, style: ClueStyleMode) => void;
   questions: TossupQuestion[];
-  vaultQueueIds: string[] | null;
-  onClearVaultQueue: () => void;
+  vaultQuestionIds: string[];
+  reviewFilter?: ReviewTopicFilter | null;
+  onClearReviewFilter?: () => void;
+  onGoToPlay?: () => void;
+  onGoToReviewTopics?: () => void;
   profile: PlayerProfile;
   onUpdateProfile: (updater: (prev: PlayerProfile) => PlayerProfile) => void;
   onRecordQuestionOutcome: (
@@ -110,6 +120,7 @@ function shuffleDeckWithSeed(
 }
 
 export const GameArena: React.FC<GameArenaProps> = ({
+  surfaceMode,
   subject,
   subjects,
   enrolledSubjects,
@@ -119,24 +130,31 @@ export const GameArena: React.FC<GameArenaProps> = ({
   onOpenEnrollModal,
   onUpdateSubjectClueStyle,
   questions,
-  vaultQueueIds,
-  onClearVaultQueue,
+  vaultQuestionIds,
+  reviewFilter,
+  onClearReviewFilter,
+  onGoToPlay,
+  onGoToReviewTopics,
   profile,
   onUpdateProfile,
   onRecordQuestionOutcome,
   settings,
   onUpdateSettings,
 }) => {
-  const [gameMode, setGameMode] = useState<ArenaGameMode>(
-    vaultQueueIds && vaultQueueIds.length > 0 ? 'vault-review' : 'race-to-5'
-  );
+  const isReviewMode = surfaceMode === 'review-questions';
+  const [gameMode, setGameMode] = useState<ArenaGameMode>('race-to-5');
   const [clueStyle, setClueStyle] = useState<ClueStyleMode>(() => {
     const saved = profile.subjectProgress?.[activeSubjectId]?.preferredClueStyle;
     return saved || settings.defaultClueStyle || 'pyramidal';
   });
   const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
+  const [reviewSubjectFilter, setReviewSubjectFilter] = useState<string>(
+    reviewFilter?.subjectId || 'ALL'
+  );
   const [selectedGhostId, setSelectedGhostId] = useState<string>('solo');
   const [isOptionsOpen, setIsOptionsOpen] = useState<boolean>(false);
+  const [clearedInReviewSession, setClearedInReviewSession] =
+    useState<number>(0);
 
   // Onboarding picker state when no subjects are enrolled yet
   const [onboardingSelection, setOnboardingSelection] = useState<string[]>([]);
@@ -161,18 +179,24 @@ export const GameArena: React.FC<GameArenaProps> = ({
   // Explicit user-initiated "Next" streams immediately; page load / subject switch waits in 'ready'
   const autoStartNextRef = useRef<boolean>(false);
 
+  // Apply incoming Review Topics filter (e.g. "Drill missed questions") when switching into Review Questions
   useEffect(() => {
-    if (vaultQueueIds && vaultQueueIds.length > 0) {
-      setGameMode('vault-review');
-      autoStartNextRef.current = false;
-      setPinnedQuestionId(null);
-      setShuffleSeed(createRandomSeed());
-      setCurrentDeckIndex(0);
+    if (!isReviewMode) return;
+    if (reviewFilter?.subjectId) {
+      setReviewSubjectFilter(reviewFilter.subjectId);
+    } else {
+      setReviewSubjectFilter('ALL');
     }
-  }, [vaultQueueIds]);
+    autoStartNextRef.current = false;
+    setPinnedQuestionId(null);
+    avoidFirstIdRef.current = null;
+    setShuffleSeed(createRandomSeed());
+    setCurrentDeckIndex(0);
+  }, [isReviewMode, reviewFilter?.subjectId, reviewFilter?.category]);
 
-  // Sync per-subject preferred clue style & reset to calm 'ready' state on subject change
+  // Sync per-subject preferred clue style & reset to calm 'ready' state on subject change (Play mode)
   useEffect(() => {
+    if (isReviewMode) return;
     const savedStyle =
       profile.subjectProgress?.[activeSubjectId]?.preferredClueStyle;
     if (savedStyle) {
@@ -187,57 +211,86 @@ export const GameArena: React.FC<GameArenaProps> = ({
     setPhase('ready');
     stopTossupSpeech();
     voiceInput.stopListening();
-  }, [activeSubjectId]);
+  }, [activeSubjectId, isReviewMode]);
+
+  // Missed questions available for Review Questions mode (strictly missed/passed only)
+  const allMissedQuestions = useMemo(() => {
+    if (vaultQuestionIds.length === 0) return [];
+    const vaultSet = new Set(vaultQuestionIds);
+    return questions.filter((q) => vaultSet.has(q.id));
+  }, [questions, vaultQuestionIds]);
+
+  const missedSubjectsPresent = useMemo(() => {
+    const ids = new Set(allMissedQuestions.map((q) => q.subjectId));
+    return subjects.filter((s) => ids.has(s.id));
+  }, [allMissedQuestions, subjects]);
 
   const activeDeck = useMemo(() => {
-    let baseDeck: TossupQuestion[];
-
-    if (gameMode === 'vault-review' && vaultQueueIds && vaultQueueIds.length > 0) {
-      const vaultSet = new Set(vaultQueueIds);
-      const matched = questions.filter((q) => vaultSet.has(q.id));
-      baseDeck = matched.length > 0 ? matched : questions;
-    } else {
-      let bySubject: TossupQuestion[];
-      if (activeSubjectId === 'ALL_ENROLLED') {
-        const enrolledSet = new Set(profile.enrolledSubjectIds);
-        bySubject =
-          enrolledSet.size > 0
-            ? questions.filter((q) => enrolledSet.has(q.subjectId))
-            : questions;
-      } else {
-        bySubject = questions.filter((q) => q.subjectId === activeSubjectId);
+    if (isReviewMode) {
+      let missedPool = allMissedQuestions;
+      if (reviewSubjectFilter !== 'ALL') {
+        missedPool = missedPool.filter(
+          (q) => q.subjectId === reviewSubjectFilter
+        );
       }
-
-      const byCategory =
-        selectedCategory === 'ALL'
-          ? bySubject
-          : bySubject.filter((q) => q.category === selectedCategory);
-      baseDeck =
-        byCategory.length > 0
-          ? byCategory
-          : bySubject.length > 0
-          ? bySubject
-          : questions;
+      if (reviewFilter?.category) {
+        missedPool = missedPool.filter(
+          (q) =>
+            q.category.toLowerCase() === reviewFilter.category!.toLowerCase()
+        );
+      }
+      return shuffleDeckWithSeed(
+        missedPool,
+        shuffleSeed,
+        avoidFirstIdRef.current
+      );
     }
+
+    let bySubject: TossupQuestion[];
+    if (activeSubjectId === 'ALL_ENROLLED') {
+      const enrolledSet = new Set(profile.enrolledSubjectIds);
+      bySubject =
+        enrolledSet.size > 0
+          ? questions.filter((q) => enrolledSet.has(q.subjectId))
+          : questions;
+    } else {
+      bySubject = questions.filter((q) => q.subjectId === activeSubjectId);
+    }
+
+    const byCategory =
+      selectedCategory === 'ALL'
+        ? bySubject
+        : bySubject.filter((q) => q.category === selectedCategory);
+    const baseDeck =
+      byCategory.length > 0
+        ? byCategory
+        : bySubject.length > 0
+        ? bySubject
+        : questions;
 
     return shuffleDeckWithSeed(baseDeck, shuffleSeed, avoidFirstIdRef.current);
   }, [
+    isReviewMode,
+    allMissedQuestions,
+    reviewSubjectFilter,
+    reviewFilter?.category,
     questions,
     activeSubjectId,
     profile.enrolledSubjectIds,
     selectedCategory,
-    gameMode,
-    vaultQueueIds,
     shuffleSeed,
   ]);
 
   const [currentDeckIndex, setCurrentDeckIndex] = useState<number>(0);
   const indexedQuestion =
-    activeDeck[currentDeckIndex % Math.max(1, activeDeck.length)] || questions[0];
-  const currentQuestion =
-    (pinnedQuestionId &&
-      activeDeck.find((q) => q.id === pinnedQuestionId)) ||
-    indexedQuestion;
+    activeDeck.length > 0
+      ? activeDeck[currentDeckIndex % activeDeck.length]
+      : undefined;
+  const pinnedQuestion = pinnedQuestionId
+    ? questions.find((q) => q.id === pinnedQuestionId)
+    : undefined;
+  const hasReviewQuestion = !isReviewMode || Boolean(pinnedQuestion || indexedQuestion);
+  const currentQuestion = pinnedQuestion || indexedQuestion || questions[0];
 
   const parsedQuestion = useMemo(
     () => parseTossupQuestion(currentQuestion),
@@ -250,8 +303,11 @@ export const GameArena: React.FC<GameArenaProps> = ({
   );
 
   const ghostBot: GhostBotProfile = useMemo(
-    () => GHOST_BOTS.find((b) => b.id === selectedGhostId) || GHOST_BOTS[0],
-    [selectedGhostId]
+    () =>
+      isReviewMode
+        ? GHOST_BOTS[0]
+        : GHOST_BOTS.find((b) => b.id === selectedGhostId) || GHOST_BOTS[0],
+    [isReviewMode, selectedGhostId]
   );
 
   const [phase, setPhase] = useState<QuestionPhase>('ready');
@@ -405,7 +461,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
               currentTier,
               0,
               elapsedSec,
-              gameMode === 'vault-review'
+              isReviewMode
             );
             setXpSummaryText(xpNote);
             return activeTokens.length;
@@ -436,7 +492,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
     ghostBot,
     currentQuestion,
     currentTier,
-    gameMode,
+    isReviewMode,
     onRecordQuestionOutcome,
   ]);
 
@@ -498,7 +554,9 @@ export const GameArena: React.FC<GameArenaProps> = ({
       isCorrect: false,
       matchType: 'incorrect',
       similarity: 0,
-      feedbackNote: 'Passed — added to your Review list.',
+      feedbackNote: isReviewMode
+        ? 'Passed — stays in your missed queue until answered right.'
+        : 'Passed — added to Review Questions.',
     });
     setPhase('judged');
     const elapsedSec = (Date.now() - questionStartTimeRef.current) / 1000;
@@ -508,7 +566,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
       currentTier,
       0,
       elapsedSec,
-      gameMode === 'vault-review'
+      isReviewMode
     );
     setXpSummaryText(xpNote);
   }, [
@@ -517,7 +575,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
     onRecordQuestionOutcome,
     currentQuestion,
     currentTier,
-    gameMode,
+    isReviewMode,
   ]);
 
   const handleSubmitAnswer = useCallback(
@@ -554,7 +612,11 @@ export const GameArena: React.FC<GameArenaProps> = ({
         setPointsAwarded(pts);
         soundEngine.playCorrectChime(currentTier);
 
-        if (gameMode === 'race-to-5') {
+        if (isReviewMode) {
+          setClearedInReviewSession((prev) => prev + 1);
+        }
+
+        if (!isReviewMode && gameMode === 'race-to-5') {
           const nextCorrect = roundCorrectCount + 1;
           const nextRoundPoints = roundPointsEarned + pts;
           setRoundCorrectCount(nextCorrect);
@@ -602,7 +664,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
           currentTier,
           pts,
           elapsedSec,
-          gameMode === 'vault-review'
+          isReviewMode
         );
         setXpSummaryText(xpNote);
       } else {
@@ -614,7 +676,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
           currentTier,
           0,
           elapsedSec,
-          gameMode === 'vault-review'
+          isReviewMode
         );
         setXpSummaryText(xpNote);
         if (settings.autoOpenExplainerOnMiss) {
@@ -630,6 +692,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
       settings.autoOpenExplainerOnMiss,
       activeTokens.length,
       currentTier,
+      isReviewMode,
       gameMode,
       roundCorrectCount,
       roundPointsEarned,
@@ -661,6 +724,32 @@ export const GameArena: React.FC<GameArenaProps> = ({
   }, [phase, userAnswer, handleSubmitAnswer]);
 
   const handleNextQuestion = useCallback(() => {
+    if (isReviewMode) {
+      setPinnedQuestionId(null);
+      if (activeDeck.length === 0) {
+        autoStartNextRef.current = false;
+        setPhase('ready');
+        return;
+      }
+      autoStartNextRef.current = true;
+      const stillInDeck = activeDeck.some((q) => q.id === currentQuestion?.id);
+      if (!stillInDeck) {
+        // Question was just cleared from the missed queue; stay at current index unless past end
+        if (currentDeckIndex >= activeDeck.length) {
+          avoidFirstIdRef.current = currentQuestion?.id ?? null;
+          setShuffleSeed(createRandomSeed());
+          setCurrentDeckIndex(0);
+        }
+      } else if (currentDeckIndex + 1 >= activeDeck.length) {
+        avoidFirstIdRef.current = currentQuestion?.id ?? null;
+        setShuffleSeed(createRandomSeed());
+        setCurrentDeckIndex(0);
+      } else {
+        setCurrentDeckIndex((prev) => prev + 1);
+      }
+      return;
+    }
+
     let startingNewRound = false;
     if (gameMode === 'race-to-5') {
       if (roundQuestionNumber >= 30 || roundCorrectCount >= 5) {
@@ -683,11 +772,12 @@ export const GameArena: React.FC<GameArenaProps> = ({
       setCurrentDeckIndex((prev) => prev + 1);
     }
   }, [
+    isReviewMode,
     gameMode,
     roundQuestionNumber,
     roundCorrectCount,
     currentDeckIndex,
-    activeDeck.length,
+    activeDeck,
     currentQuestion?.id,
   ]);
 
@@ -705,7 +795,14 @@ export const GameArena: React.FC<GameArenaProps> = ({
           target.tagName === 'TEXTAREA' ||
           target.tagName === 'SELECT');
 
-      if (isInput || isOptionsOpen || enrolledSubjects.length === 0) return;
+      if (
+        isInput ||
+        isOptionsOpen ||
+        (!isReviewMode && enrolledSubjects.length === 0) ||
+        !hasReviewQuestion
+      ) {
+        return;
+      }
 
       if ((e.code === 'Space' || e.code === 'Enter') && phase === 'ready') {
         e.preventDefault();
@@ -734,14 +831,89 @@ export const GameArena: React.FC<GameArenaProps> = ({
     isBountyOpen,
     roundCapCelebration,
     enrolledSubjects.length,
+    isReviewMode,
+    hasReviewQuestion,
     startQuestionStream,
     handleBuzz,
     handlePass,
     handleNextQuestion,
   ]);
 
+  // Review Questions Celebration / All-Caught-Up State (strictly missed-only, never falls through to unseen)
+  if (isReviewMode && !hasReviewQuestion) {
+    const hasFilter = Boolean(
+      reviewSubjectFilter !== 'ALL' || reviewFilter?.category
+    );
+    const hasOtherMissed = allMissedQuestions.length > 0;
+
+    return (
+      <div className="mx-auto max-w-2xl px-4 sm:px-6 pt-12 pb-16">
+        <div className="rounded-2xl border border-stone-200/90 bg-white p-8 sm:p-10 text-center shadow-[0_1px_2px_rgba(28,25,23,0.04)] space-y-6">
+          <div className="space-y-2">
+            <div className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#2F5D50]">
+              {clearedInReviewSession > 0 ? 'All cleared' : 'Review Questions'}
+            </div>
+            <h1 className="font-serif text-2xl sm:text-3xl font-normal text-stone-900">
+              {clearedInReviewSession > 0
+                ? 'Hooray — you answered every missed question right!'
+                : hasFilter && hasOtherMissed
+                ? 'No missed questions left in this filter.'
+                : 'You’re all caught up — no missed questions right now.'}
+            </h1>
+            <p className="mx-auto max-w-md text-sm leading-relaxed text-stone-500">
+              {clearedInReviewSession > 0
+                ? 'Nice persistence. Let’s head back to Play for fresh rounds—any tricky question you miss later will wait here for you.'
+                : hasFilter && hasOtherMissed
+                ? `You still have ${allMissedQuestions.length} missed question${
+                    allMissedQuestions.length === 1 ? '' : 's'
+                  } in other subjects.`
+                : 'Play a round in any subject. Whenever you miss or pass a question, it will appear here so you can drill it until you master it.'}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+            {hasFilter && hasOtherMissed ? (
+              <button
+                type="button"
+                onClick={() => {
+                  setReviewSubjectFilter('ALL');
+                  onClearReviewFilter?.();
+                  setShuffleSeed(createRandomSeed());
+                  setCurrentDeckIndex(0);
+                }}
+                className="rounded-xl bg-stone-900 px-6 py-2.5 text-sm font-medium text-[#FAF9F6] transition hover:bg-stone-800"
+              >
+                Review remaining {allMissedQuestions.length} missed
+              </button>
+            ) : (
+              onGoToPlay && (
+                <button
+                  type="button"
+                  onClick={onGoToPlay}
+                  className="rounded-xl bg-stone-900 px-6 py-2.5 text-sm font-medium text-[#FAF9F6] transition hover:bg-stone-800"
+                >
+                  Let’s go back to playing
+                </button>
+              )
+            )}
+
+            {onGoToReviewTopics && (
+              <button
+                type="button"
+                onClick={onGoToReviewTopics}
+                className="rounded-xl border border-stone-200 bg-white px-5 py-2.5 text-sm font-medium text-stone-700 transition hover:border-stone-300 hover:bg-stone-50"
+              >
+                Browse Review Topics
+              </button>
+            )}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   // First-time calm Subject Enrollment screen (no auto-starting questions!)
-  if (enrolledSubjects.length === 0 && gameMode !== 'vault-review') {
+  if (!isReviewMode && enrolledSubjects.length === 0) {
     const toggleOnboarding = (id: string) => {
       setOnboardingSelection((prev) =>
         prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
@@ -789,17 +961,22 @@ export const GameArena: React.FC<GameArenaProps> = ({
     );
   }
 
-  const modeSummaryLabel =
-    gameMode === 'vault-review'
-      ? `Review (${vaultQueueIds?.length ?? 0})`
-      : clueStyle === 'bronze-only'
-      ? 'Quick Clues'
-      : 'Pyramidal';
+  const currentQuestionSubjectName =
+    subjects.find((s) => s.id === currentQuestion.subjectId)?.name ||
+    subject.name;
+
+  const modeSummaryLabel = isReviewMode
+    ? clueStyle === 'bronze-only'
+      ? 'Missed Only · Quick Clues'
+      : 'Missed Only · Pyramidal'
+    : clueStyle === 'bronze-only'
+    ? 'Quick Clues'
+    : 'Pyramidal';
 
   const handleClueStyleChange = (nextStyle: ClueStyleMode) => {
     setClueStyle(nextStyle);
     onUpdateSettings({ ...settings, defaultClueStyle: nextStyle });
-    if (activeSubjectId !== 'ALL_ENROLLED') {
+    if (!isReviewMode && activeSubjectId !== 'ALL_ENROLLED') {
       onUpdateSubjectClueStyle(activeSubjectId, nextStyle);
     }
   };
@@ -809,31 +986,72 @@ export const GameArena: React.FC<GameArenaProps> = ({
       {/* Whisper-quiet Context Line & Single Options Trigger */}
       <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-stone-500">
         <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setIsOptionsOpen(true)}
-            className="font-medium text-stone-800 hover:text-[#2F5D50] transition"
-          >
-            {subject.name}
-          </button>
-          <span className="text-stone-300">·</span>
-          <span>{modeSummaryLabel}</span>
-          {selectedCategory !== 'ALL' && (
+          {isReviewMode ? (
             <>
+              <span className="font-medium text-[#2F5D50]">
+                Review Questions
+              </span>
               <span className="text-stone-300">·</span>
-              <span>{selectedCategory}</span>
+              <span className="font-mono text-stone-600">
+                {activeDeck.length} left to clear
+              </span>
+              <span className="text-stone-300">·</span>
+              <span>{modeSummaryLabel}</span>
+              {(reviewSubjectFilter !== 'ALL' || reviewFilter?.category) && (
+                <>
+                  <span className="text-stone-300">·</span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setReviewSubjectFilter('ALL');
+                      onClearReviewFilter?.();
+                      setPinnedQuestionId(null);
+                      setShuffleSeed(createRandomSeed());
+                      setCurrentDeckIndex(0);
+                      resetToReady();
+                    }}
+                    className="inline-flex items-center gap-1 rounded-full border border-stone-200 bg-white px-2 py-0.5 text-[11px] text-stone-600 hover:border-stone-300 hover:text-stone-900"
+                  >
+                    <span>
+                      {reviewFilter?.category ||
+                        subjects.find((s) => s.id === reviewSubjectFilter)
+                          ?.shortName ||
+                        reviewSubjectFilter}
+                    </span>
+                    <X className="h-3 w-3" />
+                  </button>
+                </>
+              )}
             </>
-          )}
-          {ghostBot.id !== 'solo' && (
+          ) : (
             <>
+              <button
+                type="button"
+                onClick={() => setIsOptionsOpen(true)}
+                className="font-medium text-stone-800 hover:text-[#2F5D50] transition"
+              >
+                {subject.name}
+              </button>
               <span className="text-stone-300">·</span>
-              <span>vs {ghostBot.name}</span>
+              <span>{modeSummaryLabel}</span>
+              {selectedCategory !== 'ALL' && (
+                <>
+                  <span className="text-stone-300">·</span>
+                  <span>{selectedCategory}</span>
+                </>
+              )}
+              {ghostBot.id !== 'solo' && (
+                <>
+                  <span className="text-stone-300">·</span>
+                  <span>vs {ghostBot.name}</span>
+                </>
+              )}
             </>
           )}
         </div>
 
         <div className="flex items-center gap-4">
-          {gameMode === 'race-to-5' && (
+          {!isReviewMode && gameMode === 'race-to-5' && (
             <div className="flex items-center gap-2">
               <span className="font-mono text-[11px] text-stone-400">
                 Q{roundQuestionNumber}/30
@@ -886,7 +1104,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
 
       {/* Editorial Reading Canvas */}
       <PyramidalReader
-        subjectName={subject.name}
+        subjectName={isReviewMode ? currentQuestionSubjectName : subject.name}
         question={currentQuestion}
         parsed={parsedQuestion}
         activeTokens={activeTokens}
@@ -934,6 +1152,9 @@ export const GameArena: React.FC<GameArenaProps> = ({
         onToggleVoiceMic={handleToggleVoiceMic}
         onOpenExplainer={() => setIsBountyOpen(true)}
         onNextQuestion={handleNextQuestion}
+        nextButtonLabel={
+          isReviewMode && activeDeck.length === 0 ? 'Finish review' : 'Next'
+        }
       />
 
       {/* Session Options Slide-Over */}
@@ -961,41 +1182,80 @@ export const GameArena: React.FC<GameArenaProps> = ({
                 </button>
               </div>
 
-              {/* Enrolled Subject Switcher */}
-              <div className="space-y-2">
-                <div className="flex items-center justify-between">
-                  <label className="text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
-                    Enrolled Subject
-                  </label>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setIsOptionsOpen(false);
-                      onOpenEnrollModal();
-                    }}
-                    className="text-xs font-medium text-[#2F5D50] hover:underline"
+              {/* Subject Switcher: Play mode shows Enrolled Subjects; Review mode filters Missed Subjects */}
+              {isReviewMode ? (
+                missedSubjectsPresent.length > 1 && (
+                  <div className="space-y-2">
+                    <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                      Filter Missed by Subject
+                    </label>
+                    <select
+                      aria-label="Filter Missed by Subject"
+                      value={reviewSubjectFilter}
+                      onChange={(e) => {
+                        setReviewSubjectFilter(e.target.value);
+                        onClearReviewFilter?.();
+                        autoStartNextRef.current = false;
+                        setPinnedQuestionId(null);
+                        avoidFirstIdRef.current = null;
+                        setShuffleSeed(createRandomSeed());
+                        setCurrentDeckIndex(0);
+                        resetToReady();
+                      }}
+                      className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                    >
+                      <option value="ALL">
+                        All Missed ({allMissedQuestions.length})
+                      </option>
+                      {missedSubjectsPresent.map((subj) => {
+                        const count = allMissedQuestions.filter(
+                          (q) => q.subjectId === subj.id
+                        ).length;
+                        return (
+                          <option key={subj.id} value={subj.id}>
+                            {subj.name} ({count})
+                          </option>
+                        );
+                      })}
+                    </select>
+                  </div>
+                )
+              ) : (
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between">
+                    <label className="text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                      Enrolled Subject
+                    </label>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setIsOptionsOpen(false);
+                        onOpenEnrollModal();
+                      }}
+                      className="text-xs font-medium text-[#2F5D50] hover:underline"
+                    >
+                      Manage subjects
+                    </button>
+                  </div>
+                  <select
+                    aria-label="Enrolled Subject"
+                    value={activeSubjectId}
+                    onChange={(e) => onSelectSubjectId(e.target.value)}
+                    className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
                   >
-                    Manage subjects
-                  </button>
+                    {enrolledSubjects.length > 1 && (
+                      <option value="ALL_ENROLLED">
+                        All Enrolled ({enrolledSubjects.length})
+                      </option>
+                    )}
+                    {enrolledSubjects.map((subj) => (
+                      <option key={subj.id} value={subj.id}>
+                        {subj.name}
+                      </option>
+                    ))}
+                  </select>
                 </div>
-                <select
-                  aria-label="Enrolled Subject"
-                  value={activeSubjectId}
-                  onChange={(e) => onSelectSubjectId(e.target.value)}
-                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
-                >
-                  {enrolledSubjects.length > 1 && (
-                    <option value="ALL_ENROLLED">
-                      All Enrolled ({enrolledSubjects.length})
-                    </option>
-                  )}
-                  {enrolledSubjects.map((subj) => (
-                    <option key={subj.id} value={subj.id}>
-                      {subj.name}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              )}
 
               {/* Clue Style */}
               <div className="space-y-2">
@@ -1033,81 +1293,80 @@ export const GameArena: React.FC<GameArenaProps> = ({
                 </p>
               </div>
 
-              {/* Category */}
-              <div className="space-y-1.5">
-                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
-                  Topic
-                </label>
-                <select
-                  aria-label="Topic"
-                  value={selectedCategory}
-                  onChange={(e) => {
-                    setSelectedCategory(e.target.value);
-                    autoStartNextRef.current = false;
-                    setPinnedQuestionId(null);
-                    avoidFirstIdRef.current = null;
-                    setShuffleSeed(createRandomSeed());
-                    setCurrentDeckIndex(0);
-                    resetToReady();
-                  }}
-                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
-                >
-                  <option value="ALL">All Topics</option>
-                  {subject.categories.map((cat) => (
-                    <option key={cat} value={cat}>
-                      {cat}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              {/* Play-Only Options: Topic, Session Mode, Practice Opponent */}
+              {!isReviewMode && (
+                <>
+                  {/* Category */}
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                      Topic
+                    </label>
+                    <select
+                      aria-label="Topic"
+                      value={selectedCategory}
+                      onChange={(e) => {
+                        setSelectedCategory(e.target.value);
+                        autoStartNextRef.current = false;
+                        setPinnedQuestionId(null);
+                        avoidFirstIdRef.current = null;
+                        setShuffleSeed(createRandomSeed());
+                        setCurrentDeckIndex(0);
+                        resetToReady();
+                      }}
+                      className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                    >
+                      <option value="ALL">All Topics</option>
+                      {subject.categories.map((cat) => (
+                        <option key={cat} value={cat}>
+                          {cat}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
 
-              {/* Session Format */}
-              <div className="space-y-1.5">
-                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
-                  Session Mode
-                </label>
-                <select
-                  aria-label="Game Mode"
-                  value={gameMode}
-                  onChange={(e) => {
-                    const nextMode = e.target.value as ArenaGameMode;
-                    setGameMode(nextMode);
-                    if (nextMode !== 'vault-review') {
-                      onClearVaultQueue();
-                    }
-                    autoStartNextRef.current = false;
-                    resetToReady();
-                  }}
-                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
-                >
-                  <option value="race-to-5">Race to 5 (5-point round)</option>
-                  <option value="free-play">Endless Practice</option>
-                  {vaultQueueIds && vaultQueueIds.length > 0 && (
-                    <option value="vault-review">
-                      Review Queue ({vaultQueueIds.length})
-                    </option>
-                  )}
-                </select>
-              </div>
+                  {/* Session Format */}
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                      Session Mode
+                    </label>
+                    <select
+                      aria-label="Game Mode"
+                      value={gameMode}
+                      onChange={(e) => {
+                        const nextMode = e.target.value as ArenaGameMode;
+                        setGameMode(nextMode);
+                        autoStartNextRef.current = false;
+                        resetToReady();
+                      }}
+                      className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                    >
+                      <option value="race-to-5">
+                        Race to 5 (5-point round)
+                      </option>
+                      <option value="free-play">Endless Practice</option>
+                    </select>
+                  </div>
 
-              {/* Practice Pace / Opponent */}
-              <div className="space-y-1.5">
-                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
-                  Practice Opponent
-                </label>
-                <select
-                  aria-label="Opponent"
-                  value={selectedGhostId}
-                  onChange={(e) => setSelectedGhostId(e.target.value)}
-                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
-                >
-                  {GHOST_BOTS.map((bot) => (
-                    <option key={bot.id} value={bot.id}>
-                      {bot.name} — {bot.title}
-                    </option>
-                  ))}
-                </select>
-              </div>
+                  {/* Practice Pace / Opponent */}
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                      Practice Opponent
+                    </label>
+                    <select
+                      aria-label="Opponent"
+                      value={selectedGhostId}
+                      onChange={(e) => setSelectedGhostId(e.target.value)}
+                      className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                    >
+                      {GHOST_BOTS.map((bot) => (
+                        <option key={bot.id} value={bot.id}>
+                          {bot.name} — {bot.title}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </>
+              )}
 
               {/* Reading Speed */}
               <div className="space-y-2 border-t border-stone-200 pt-5">

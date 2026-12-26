@@ -1,12 +1,12 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { GameArena } from './components/Arena/GameArena';
+import { GameArena, ReviewTopicFilter } from './components/Arena/GameArena';
 import { AvatarAuthModal } from './components/Auth/AvatarAuthModal';
 import { CoachAuthGuard } from './components/Auth/CoachAuthGuard';
 import { ParentStudio } from './components/Coach/ParentStudio';
 import { WeeklyLeaderboard } from './components/Leaderboard/WeeklyLeaderboard';
 import { ActiveTab, Navbar } from './components/Navbar';
+import { ReviewTopics } from './components/Review/ReviewTopics';
 import { SubjectEnrollmentModal } from './components/Subjects/SubjectEnrollmentModal';
-import { MysteryVault } from './components/Vault/MysteryVault';
 import { STARTER_QUESTIONS } from './data/starterSciencePack';
 import {
   ClueStyleMode,
@@ -16,6 +16,7 @@ import {
   PlayerProfile,
   ProgramSettings,
   SubjectPack,
+  TopicBrushupRecord,
   TossupQuestion,
   VaultEntry,
 } from './types/game';
@@ -23,20 +24,23 @@ import { soundEngine } from './utils/soundEffects';
 import {
   addQuestionToVault,
   createDefaultSubjectProgress,
+  dismissTopicBrushupCategory,
   loadCustomQuestions,
   loadParentSettings,
   loadPlayerProfile,
   loadProfileRoster,
   loadSubjectPacks,
+  loadTopicBrushups,
   loadVaultEntries,
+  markTopicBrushupCleared,
   markVaultQuestionMastered,
   normalizeProfileTimeWindows,
+  recordTopicBrushupMiss,
   saveCustomQuestions,
   saveParentSettings,
   savePlayerProfile,
   saveProfileToRoster,
   saveSubjectPacks,
-  saveVaultEntries,
 } from './utils/storage';
 import {
   DEFAULT_PROGRAM_SETTINGS,
@@ -79,7 +83,10 @@ export const App: React.FC = () => {
     loadCustomQuestions()
   );
   const [vaultEntries, setVaultEntries] = useState<VaultEntry[]>(() =>
-    loadVaultEntries()
+    loadVaultEntries(loadPlayerProfile().id)
+  );
+  const [topicBrushups, setTopicBrushups] = useState<TopicBrushupRecord[]>(() =>
+    loadTopicBrushups(loadPlayerProfile().id)
   );
   const [settings, setSettings] = useState<ParentSettings>(() =>
     loadParentSettings()
@@ -87,7 +94,14 @@ export const App: React.FC = () => {
   const [programSettings, setProgramSettings] = useState<ProgramSettings>(
     DEFAULT_PROGRAM_SETTINGS
   );
-  const [vaultQueueIds, setVaultQueueIds] = useState<string[] | null>(null);
+  const [reviewTopicFilter, setReviewTopicFilter] =
+    useState<ReviewTopicFilter | null>(null);
+
+  // Reload per-student missed queue & topic brush-up history whenever active profile switches
+  useEffect(() => {
+    setVaultEntries(loadVaultEntries(profile.id));
+    setTopicBrushups(loadTopicBrushups(profile.id));
+  }, [profile.id]);
 
   useEffect(() => {
     soundEngine.enabled = settings.enableSoundEffects;
@@ -320,7 +334,12 @@ export const App: React.FC = () => {
       const subjId = question.subjectId;
 
       if (outcome === 'correct') {
-        setVaultEntries((prev) => markVaultQuestionMastered(prev, question.id));
+        setVaultEntries((prev) =>
+          markVaultQuestionMastered(prev, question.id, profile.id)
+        );
+        setTopicBrushups((prev) =>
+          markTopicBrushupCleared(prev, question.id, profile.id)
+        );
 
         handleUpdateProfile((prev) => {
           const nextStreak = prev.stats.currentStreak + 1;
@@ -403,7 +422,12 @@ export const App: React.FC = () => {
           };
         });
       } else {
-        setVaultEntries((prev) => addQuestionToVault(prev, question, outcome));
+        setVaultEntries((prev) =>
+          addQuestionToVault(prev, question, outcome, profile.id)
+        );
+        setTopicBrushups((prev) =>
+          recordTopicBrushupMiss(prev, question, profile.id)
+        );
 
         handleUpdateProfile((prev) => {
           const prevSubj =
@@ -456,7 +480,7 @@ export const App: React.FC = () => {
 
       return xpBreakdown.summaryText;
     },
-    [profile.stats.currentStreak, handleUpdateProfile]
+    [profile.id, profile.stats.currentStreak, handleUpdateProfile]
   );
 
   const handleUnlockLabItem = useCallback(
@@ -515,19 +539,36 @@ export const App: React.FC = () => {
     [settings]
   );
 
+  const activeFocusTopicCount = useMemo(() => {
+    const keys = new Set(
+      vaultEntries.map(
+        (e) => `${e.subjectId}::${(e.category || 'General').toLowerCase()}`
+      )
+    );
+    return keys.size;
+  }, [vaultEntries]);
+
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-stone-900 flex flex-col">
       <Navbar
         activeTab={activeTab}
-        setActiveTab={setActiveTab}
+        setActiveTab={(tab) => {
+          if (tab !== 'review-questions') {
+            setReviewTopicFilter(null);
+          }
+          setActiveTab(tab);
+        }}
         profile={profile}
-        vaultTotalCount={vaultEntries.length}
+        missedQuestionCount={vaultEntries.length}
+        focusTopicCount={activeFocusTopicCount}
         onOpenAvatarModal={() => setIsAvatarModalOpen(true)}
       />
 
       <main className="flex-1 pb-16">
         {activeTab === 'arena' && (
           <GameArena
+            key="play"
+            surfaceMode="play"
             subject={activeSubject}
             subjects={subjects}
             enrolledSubjects={enrolledSubjects}
@@ -537,13 +578,64 @@ export const App: React.FC = () => {
             onOpenEnrollModal={() => setIsEnrollModalOpen(true)}
             onUpdateSubjectClueStyle={handleUpdateSubjectClueStyle}
             questions={allQuestions}
-            vaultQueueIds={vaultQueueIds}
-            onClearVaultQueue={() => setVaultQueueIds(null)}
+            vaultQuestionIds={vaultEntries.map((e) => e.questionId)}
             profile={profile}
             onUpdateProfile={handleUpdateProfile}
             onRecordQuestionOutcome={handleRecordQuestionOutcome}
             settings={settings}
             onUpdateSettings={handleUpdateSettings}
+          />
+        )}
+
+        {activeTab === 'review-questions' && (
+          <GameArena
+            key="review-questions"
+            surfaceMode="review-questions"
+            subject={activeSubject}
+            subjects={subjects}
+            enrolledSubjects={enrolledSubjects}
+            activeSubjectId={activeSubjectId}
+            onSelectSubjectId={handleSelectSubjectId}
+            onSaveEnrollments={handleSaveEnrollments}
+            onOpenEnrollModal={() => setIsEnrollModalOpen(true)}
+            onUpdateSubjectClueStyle={handleUpdateSubjectClueStyle}
+            questions={allQuestions}
+            vaultQuestionIds={vaultEntries.map((e) => e.questionId)}
+            reviewFilter={reviewTopicFilter}
+            onClearReviewFilter={() => setReviewTopicFilter(null)}
+            onGoToPlay={() => {
+              setReviewTopicFilter(null);
+              setActiveTab('arena');
+            }}
+            onGoToReviewTopics={() => {
+              setReviewTopicFilter(null);
+              setActiveTab('review-topics');
+            }}
+            profile={profile}
+            onUpdateProfile={handleUpdateProfile}
+            onRecordQuestionOutcome={handleRecordQuestionOutcome}
+            settings={settings}
+            onUpdateSettings={handleUpdateSettings}
+          />
+        )}
+
+        {activeTab === 'review-topics' && (
+          <ReviewTopics
+            vaultEntries={vaultEntries}
+            topicBrushups={topicBrushups}
+            questions={allQuestions}
+            subjects={subjects}
+            enrolledSubjects={enrolledSubjects}
+            onDrillMissedTopic={(filter) => {
+              setReviewTopicFilter(filter);
+              setActiveTab('review-questions');
+            }}
+            onDismissClearedTopic={(subjectId, category) => {
+              setTopicBrushups((prev) =>
+                dismissTopicBrushupCategory(prev, subjectId, category, profile.id)
+              );
+            }}
+            onGoToPlay={() => setActiveTab('arena')}
           />
         )}
 
@@ -561,37 +653,6 @@ export const App: React.FC = () => {
               handleUpdateProfile((prev) => ({ ...prev, dailyXpGoal: goal }))
             }
             onUnlockLabItem={handleUnlockLabItem}
-          />
-        )}
-
-        {activeTab === 'vault' && (
-          <MysteryVault
-            vaultEntries={vaultEntries}
-            questions={allQuestions}
-            subjects={subjects}
-            enrolledSubjects={enrolledSubjects}
-            onStartVaultReview={(ids) => {
-              setVaultQueueIds(ids);
-              setActiveTab('arena');
-            }}
-            onRemoveFromVault={(qId) => {
-              setVaultEntries((prev) => {
-                const updated = prev.filter((e) => e.questionId !== qId);
-                saveVaultEntries(updated);
-                return updated;
-              });
-            }}
-            onUnlockAllDueNow={() => {
-              setVaultEntries((prev) => {
-                const now = Date.now() - 1000;
-                const updated = prev.map((e) => ({
-                  ...e,
-                  nextReviewAt: now,
-                }));
-                saveVaultEntries(updated);
-                return updated;
-              });
-            }}
           />
         )}
 

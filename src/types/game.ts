@@ -22,9 +22,12 @@ export interface QuestionExplainer {
   summary: string;
   funFact?: string;
   diagramType?: DiagramType;
+  articleTitle?: string;
+  articleUrl?: string;
   videoTitle: string;
   videoChannel: string;
   videoSearchQuery: string;
+  videoUrl?: string;
   videoEmbedId?: string;
 }
 
@@ -74,9 +77,12 @@ export interface PowerBotQuestionBank {
     explainer?: {
       summary: string;
       funFact?: string;
+      articleTitle?: string;
+      articleUrl?: string;
       videoTitle?: string;
       videoChannel?: string;
       videoSearchQuery?: string;
+      videoUrl?: string;
     };
   }>;
 }
@@ -131,6 +137,16 @@ export interface VaultEntry {
   nextReviewAt: number;
   reviewCount: number;
   lastOutcome?: 'missed' | 'mastered';
+}
+
+export interface TopicBrushupRecord {
+  questionId: string;
+  subjectId: string;
+  category: string;
+  answer: string;
+  missCount: number;
+  lastMissedAt: number;
+  clearedAt?: number;
 }
 
 export interface BadgeDefinition {

@@ -43,6 +43,7 @@ interface BuzzerControlsProps {
   onToggleVoiceMic: () => void;
   onOpenExplainer: () => void;
   onNextQuestion: () => void;
+  nextButtonLabel?: string;
 }
 
 export const BuzzerControls: React.FC<BuzzerControlsProps> = ({
@@ -66,6 +67,7 @@ export const BuzzerControls: React.FC<BuzzerControlsProps> = ({
   onToggleVoiceMic,
   onOpenExplainer,
   onNextQuestion,
+  nextButtonLabel = 'Next',
 }) => {
   const inputRef = useRef<HTMLInputElement>(null);
   const speechSupported = isSpeechRecognitionSupported();
@@ -262,7 +264,7 @@ export const BuzzerControls: React.FC<BuzzerControlsProps> = ({
             onClick={onNextQuestion}
             className="flex items-center gap-1.5 rounded-xl bg-stone-900 px-4 py-2 text-xs font-medium text-[#FAF9F6] transition hover:bg-stone-800"
           >
-            <span>Next</span>
+            <span>{nextButtonLabel}</span>
             <ArrowRight className="h-3.5 w-3.5" />
           </button>
         </div>
