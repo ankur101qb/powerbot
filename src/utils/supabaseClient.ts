@@ -13,7 +13,13 @@ import {
   SubjectProgress,
   TossupQuestion,
 } from '../types/game';
-import { getCurrentWeekKey, getTodayDateKey } from './xpEngine';
+import {
+  calculateDayStreak,
+  calculateXpWindowTotals,
+  getCurrentWeekKey,
+  getDateKeyOffset,
+  getTodayDateKey,
+} from './xpEngine';
 
 const DEFAULT_SUPABASE_URL = 'https://hjahhvxrursaichuybau.supabase.co';
 const DEFAULT_SUPABASE_PUBLISHABLE_KEY =
@@ -170,6 +176,7 @@ export async function registerAndSyncKidAvatarSupabase(
     }
 
     const weekKey = getCurrentWeekKey();
+    const todayKey = getTodayDateKey();
     const weeklyXp = profile.currentWeekKey === weekKey ? profile.weeklyXp : 0;
     const weeklySeconds =
       profile.currentWeekKey === weekKey ? profile.weeklyStudySeconds : 0;
@@ -177,6 +184,21 @@ export async function registerAndSyncKidAvatarSupabase(
       profile.currentWeekKey === weekKey ? profile.weeklyQuestionsCorrect : 0;
     const weeklyPlayed =
       profile.currentWeekKey === weekKey ? profile.weeklyQuestionsPlayed : 0;
+
+    const mergedDailyHistory: Record<string, number> = {
+      ...(profile.dailyXpHistory || {}),
+    };
+    if (profile.todayDateKey === todayKey && profile.todayXp > 0) {
+      mergedDailyHistory[todayKey] = Math.max(
+        mergedDailyHistory[todayKey] || 0,
+        profile.todayXp
+      );
+    }
+    const streakInfo = calculateDayStreak(mergedDailyHistory);
+    const windowTotals = calculateXpWindowTotals({
+      ...profile,
+      dailyXpHistory: mergedDailyHistory,
+    });
 
     // 2. Upsert row in `public.kid_profiles` where RLS enforces `(select auth.uid()) = user_id`
     const { data: upsertedProfile, error: upsertErr } = await client
@@ -191,6 +213,12 @@ export async function registerAndSyncKidAvatarSupabase(
           total_points: profile.totalPoints,
           current_week_key: weekKey,
           weekly_xp: weeklyXp,
+          monthly_xp: windowTotals.last30DaysXp,
+          day_streak: streakInfo.currentStreak,
+          best_day_streak: Math.max(
+            profile.bestDayStreak || 0,
+            streakInfo.longestStreak
+          ),
           weekly_study_seconds: weeklySeconds,
           weekly_questions_correct: weeklyCorrect,
           weekly_questions_played: weeklyPlayed,
@@ -204,6 +232,26 @@ export async function registerAndSyncKidAvatarSupabase(
 
     if (upsertErr) {
       return { ok: false, error: upsertErr.message };
+    }
+
+    // 2b. Sync recent daily XP ledger rows into `public.kid_daily_xp`
+    if (upsertedProfile?.id) {
+      const cutoffKey = getDateKeyOffset(35);
+      const dailyRows = Object.entries(mergedDailyHistory)
+        .filter(([dateKey, xp]) => dateKey >= cutoffKey && xp > 0)
+        .map(([dateKey, xp]) => ({
+          user_id: user.id,
+          profile_id: upsertedProfile.id,
+          date_key: dateKey,
+          xp: Math.round(xp),
+          updated_at: new Date().toISOString(),
+        }));
+
+      if (dailyRows.length > 0) {
+        await client
+          .from('kid_daily_xp')
+          .upsert(dailyRows, { onConflict: 'user_id,date_key' });
+      }
     }
 
     // 3. Upsert per-subject enrollments & progress rows into `public.kid_subject_progress`
@@ -302,16 +350,36 @@ export async function loginWithAvatarPasscodeSupabase(
       };
     }
 
-    // Load per-subject enrollments & progress rows
-    const { data: subjectRows } = await client
-      .from('kid_subject_progress')
-      .select('*')
-      .eq('user_id', authData.user.id);
+    // Load per-subject enrollments & progress rows + recent daily XP history
+    const sixtyDaysAgo = getDateKeyOffset(60);
+    const [{ data: subjectRows }, { data: dailyRows }] = await Promise.all([
+      client
+        .from('kid_subject_progress')
+        .select('*')
+        .eq('user_id', authData.user.id),
+      client
+        .from('kid_daily_xp')
+        .select('date_key, xp')
+        .eq('user_id', authData.user.id)
+        .gte('date_key', sixtyDaysAgo),
+    ]);
+
+    const dailyXpHistory: Record<string, number> = {};
+    if (Array.isArray(dailyRows)) {
+      for (const row of dailyRows) {
+        const key = String(row.date_key || '').slice(0, 10);
+        const xp = Number(row.xp || 0);
+        if (key && xp > 0) {
+          dailyXpHistory[key] = xp;
+        }
+      }
+    }
 
     const subjectProgress: Record<string, SubjectProgress> = {};
     const enrolledSubjectIds: string[] = [];
     const todayKey = getTodayDateKey();
     const weekKey = getCurrentWeekKey();
+    const streakInfo = calculateDayStreak(dailyXpHistory);
 
     if (Array.isArray(subjectRows)) {
       for (const row of subjectRows) {
@@ -354,6 +422,14 @@ export async function loginWithAvatarPasscodeSupabase(
         subjectProgress,
         totalXp: Number(data.total_xp || 0),
         totalPoints: Number(data.total_points || 0),
+        todayDateKey: todayKey,
+        todayXp: dailyXpHistory[todayKey] || 0,
+        dailyXpHistory,
+        dayStreak: Math.max(Number(data.day_streak || 0), streakInfo.currentStreak),
+        bestDayStreak: Math.max(
+          Number(data.best_day_streak || 0),
+          streakInfo.longestStreak
+        ),
         currentWeekKey: data.current_week_key || weekKey,
         weeklyXp: Number(data.weekly_xp || 0),
         weeklyStudySeconds: Number(data.weekly_study_seconds || 0),
@@ -370,7 +446,46 @@ export async function loginWithAvatarPasscodeSupabase(
 }
 
 /**
+ * Fetches the currently signed-in kid's last 60 days of daily XP from Supabase
+ * so the 7-day bar chart, 30-day total, and day streak stay synced across devices.
+ */
+export async function fetchKidDailyXpHistorySupabase(
+  settings?: ParentSettings
+): Promise<Record<string, number>> {
+  const client = getSupabaseClient(settings);
+  if (!client) return {};
+
+  try {
+    const { data: sessionData } = await client.auth.getSession();
+    const userId = sessionData?.session?.user?.id;
+    if (!userId) return {};
+
+    const sixtyDaysAgo = getDateKeyOffset(60);
+    const { data, error } = await client
+      .from('kid_daily_xp')
+      .select('date_key, xp')
+      .eq('user_id', userId)
+      .gte('date_key', sixtyDaysAgo);
+
+    if (error || !Array.isArray(data)) return {};
+
+    const map: Record<string, number> = {};
+    for (const row of data) {
+      const key = String(row.date_key || '').slice(0, 10);
+      const xp = Number(row.xp || 0);
+      if (key && xp > 0) {
+        map[key] = xp;
+      }
+    }
+    return map;
+  } catch {
+    return {};
+  }
+}
+
+/**
  * Fetches the Weekly XP Leaderboard from Supabase — either Overall or scoped to a single Subject.
+ * Only includes real student profiles (no fictional bots).
  */
 export async function fetchWeeklyLeaderboard(
   currentProfile: PlayerProfile,
@@ -386,6 +501,8 @@ export async function fetchWeeklyLeaderboard(
 
   for (const p of [currentProfile, ...localProfiles]) {
     const isMe = p.name.toLowerCase() === currentProfile.name.toLowerCase();
+    const pStreak = calculateDayStreak(p.dailyXpHistory).currentStreak;
+    const pTotals = calculateXpWindowTotals(p);
 
     if (isOverall) {
       const isThisWeek = p.currentWeekKey === weekKey;
@@ -393,7 +510,7 @@ export async function fetchWeeklyLeaderboard(
       const wSec = isThisWeek ? p.weeklyStudySeconds : 0;
       const wCorr = isThisWeek ? p.weeklyQuestionsCorrect : 0;
       const wPlay = isThisWeek ? p.weeklyQuestionsPlayed : 0;
-      const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 100;
+      const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 0;
 
       mapByNickname.set(p.name.toLowerCase(), {
         id: p.id,
@@ -401,8 +518,12 @@ export async function fetchWeeklyLeaderboard(
         avatarEmoji: p.avatarEmoji,
         avatarBg: p.avatarBg,
         weeklyXp: wXp,
+        monthlyXp: pTotals.last30DaysXp,
         totalXp: p.totalXp,
+        dayStreak: Math.max(p.dayStreak || 0, pStreak),
         weeklyStudySeconds: wSec,
+        weeklyQuestionsPlayed: wPlay,
+        weeklyQuestionsCorrect: wCorr,
         weeklyAccuracyPct: acc,
         bestStreak: p.stats.bestStreak,
         isCurrentUser: isMe,
@@ -417,7 +538,7 @@ export async function fetchWeeklyLeaderboard(
       const wSec = isThisWeek ? sp?.weeklyStudySeconds || 0 : 0;
       const wCorr = isThisWeek ? sp?.weeklyQuestionsCorrect || 0 : 0;
       const wPlay = isThisWeek ? sp?.weeklyQuestionsPlayed || 0 : 0;
-      const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 100;
+      const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 0;
 
       mapByNickname.set(p.name.toLowerCase(), {
         id: p.id,
@@ -426,7 +547,10 @@ export async function fetchWeeklyLeaderboard(
         avatarBg: p.avatarBg,
         weeklyXp: wXp,
         totalXp: sp?.totalXp || 0,
+        dayStreak: Math.max(p.dayStreak || 0, pStreak),
         weeklyStudySeconds: wSec,
+        weeklyQuestionsPlayed: wPlay,
+        weeklyQuestionsCorrect: wCorr,
         weeklyAccuracyPct: acc,
         bestStreak: sp?.bestStreak || 0,
         isCurrentUser: isMe,
@@ -442,18 +566,30 @@ export async function fetchWeeklyLeaderboard(
         const { data, error } = await client
           .from('kid_profiles')
           .select('*')
-          .eq('current_week_key', weekKey)
           .order('weekly_xp', { ascending: false })
           .limit(50);
 
         if (!error && Array.isArray(data)) {
           isLiveCloud = true;
+          const myStreak = calculateDayStreak(currentProfile.dailyXpHistory).currentStreak;
+          const myTotals = calculateXpWindowTotals(currentProfile);
+
           for (const row of data) {
-            const wPlay = Number(row.weekly_questions_played || 0);
-            const wCorr = Number(row.weekly_questions_correct || 0);
-            const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 100;
+            const isThisWeek = row.current_week_key === weekKey;
+            const wPlay = isThisWeek ? Number(row.weekly_questions_played || 0) : 0;
+            const wCorr = isThisWeek ? Number(row.weekly_questions_correct || 0) : 0;
             const key = String(row.nickname || '').toLowerCase();
             const isMe = key === currentProfile.name.toLowerCase();
+            const rowWeeklyXp = isThisWeek ? Number(row.weekly_xp || 0) : 0;
+            const rowStudySec = isThisWeek ? Number(row.weekly_study_seconds || 0) : 0;
+            const finalPlay = isMe
+              ? Math.max(wPlay, currentProfile.weeklyQuestionsPlayed)
+              : wPlay;
+            const finalCorr = isMe
+              ? Math.max(wCorr, currentProfile.weeklyQuestionsCorrect)
+              : wCorr;
+            const acc =
+              finalPlay > 0 ? Math.round((finalCorr / finalPlay) * 100) : 0;
 
             mapByNickname.set(key, {
               id: String(row.id),
@@ -461,12 +597,26 @@ export async function fetchWeeklyLeaderboard(
               avatarEmoji: String(row.avatar_emoji || '🦉'),
               avatarBg: String(row.avatar_bg || 'from-stone-200 to-stone-300'),
               weeklyXp: isMe
-                ? Math.max(Number(row.weekly_xp || 0), currentProfile.weeklyXp)
-                : Number(row.weekly_xp || 0),
-              totalXp: Number(row.total_xp || 0),
-              weeklyStudySeconds: Number(row.weekly_study_seconds || 0),
+                ? Math.max(rowWeeklyXp, currentProfile.currentWeekKey === weekKey ? currentProfile.weeklyXp : 0)
+                : rowWeeklyXp,
+              monthlyXp: isMe
+                ? Math.max(Number(row.monthly_xp || 0), myTotals.last30DaysXp)
+                : Number(row.monthly_xp || 0),
+              totalXp: isMe
+                ? Math.max(Number(row.total_xp || 0), currentProfile.totalXp)
+                : Number(row.total_xp || 0),
+              dayStreak: isMe
+                ? Math.max(Number(row.day_streak || 0), myStreak)
+                : Number(row.day_streak || 0),
+              weeklyStudySeconds: isMe
+                ? Math.max(rowStudySec, currentProfile.weeklyStudySeconds)
+                : rowStudySec,
+              weeklyQuestionsPlayed: finalPlay,
+              weeklyQuestionsCorrect: finalCorr,
               weeklyAccuracyPct: acc,
-              bestStreak: Number(row.best_streak || 0),
+              bestStreak: isMe
+                ? Math.max(Number(row.best_streak || 0), currentProfile.stats.bestStreak)
+                : Number(row.best_streak || 0),
               isCurrentUser: isMe,
             });
           }
@@ -475,10 +625,9 @@ export async function fetchWeeklyLeaderboard(
         const { data, error } = await client
           .from('kid_subject_progress')
           .select(
-            'id, subject_id, weekly_xp, total_xp, weekly_study_seconds, weekly_questions_correct, weekly_questions_played, best_streak, kid_profiles(nickname, avatar_emoji, avatar_bg)'
+            'id, subject_id, current_week_key, weekly_xp, total_xp, weekly_study_seconds, weekly_questions_correct, weekly_questions_played, best_streak, kid_profiles(nickname, avatar_emoji, avatar_bg, day_streak)'
           )
           .eq('subject_id', subjectScope)
-          .eq('current_week_key', weekKey)
           .order('weekly_xp', { ascending: false })
           .limit(50);
 
@@ -496,11 +645,13 @@ export async function fetchWeeklyLeaderboard(
               : row.kid_profiles;
             if (!profileJoin?.nickname) continue;
 
-            const wPlay = Number(row.weekly_questions_played || 0);
-            const wCorr = Number(row.weekly_questions_correct || 0);
-            const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 100;
+            const isThisWeek = row.current_week_key === weekKey;
+            const wPlay = isThisWeek ? Number(row.weekly_questions_played || 0) : 0;
+            const wCorr = isThisWeek ? Number(row.weekly_questions_correct || 0) : 0;
+            const acc = wPlay > 0 ? Math.round((wCorr / wPlay) * 100) : 0;
             const key = String(profileJoin.nickname).toLowerCase();
             const isMe = key === currentProfile.name.toLowerCase();
+            const rowWeeklyXp = isThisWeek ? Number(row.weekly_xp || 0) : 0;
 
             mapByNickname.set(key, {
               id: String(row.id),
@@ -509,11 +660,14 @@ export async function fetchWeeklyLeaderboard(
               avatarBg: String(
                 profileJoin.avatar_bg || 'from-stone-200 to-stone-300'
               ),
-              weeklyXp: isMe
-                ? Math.max(Number(row.weekly_xp || 0), mySubjWeekly)
-                : Number(row.weekly_xp || 0),
+              weeklyXp: isMe ? Math.max(rowWeeklyXp, mySubjWeekly) : rowWeeklyXp,
               totalXp: Number(row.total_xp || 0),
-              weeklyStudySeconds: Number(row.weekly_study_seconds || 0),
+              dayStreak: Number(profileJoin.day_streak || 0),
+              weeklyStudySeconds: isThisWeek
+                ? Number(row.weekly_study_seconds || 0)
+                : 0,
+              weeklyQuestionsPlayed: wPlay,
+              weeklyQuestionsCorrect: wCorr,
               weeklyAccuracyPct: acc,
               bestStreak: Number(row.best_streak || 0),
               isCurrentUser: isMe,
@@ -527,7 +681,10 @@ export async function fetchWeeklyLeaderboard(
   }
 
   const entries = Array.from(mapByNickname.values()).sort(
-    (a, b) => b.weeklyXp - a.weeklyXp
+    (a, b) =>
+      b.weeklyXp - a.weeklyXp ||
+      b.totalXp - a.totalXp ||
+      b.weeklyAccuracyPct - a.weeklyAccuracyPct
   );
 
   return { entries, isLiveCloud };
@@ -629,7 +786,7 @@ export const DEFAULT_PROGRAM_SETTINGS: ProgramSettings = {
   defaultReadingSpeedWpm: 165,
   defaultAnswerTimerSeconds: 7,
   defaultClueStyle: 'pyramidal',
-  showPaceBots: true,
+  showPaceBots: false,
   requireJoinCode: false,
 };
 
@@ -948,68 +1105,3 @@ export async function deleteStudentProfileAdminSupabase(
   if (error) return { ok: false, error: error.message };
   return { ok: true };
 }
-
-export function getPaceBotsForScope(
-  subjectScope: string = 'OVERALL'
-): LeaderboardEntry[] {
-  if (subjectScope === 'OVERALL') return WEEKLY_PACE_BOTS;
-  const scale = 0.6;
-  return WEEKLY_PACE_BOTS.map((bot) => ({
-    ...bot,
-    id: `${bot.id}-${subjectScope}`,
-    weeklyXp: Math.round(bot.weeklyXp * scale),
-    totalXp: Math.round(bot.totalXp * scale),
-    weeklyStudySeconds: Math.round(bot.weeklyStudySeconds * scale),
-  }));
-}
-
-export const WEEKLY_PACE_BOTS: LeaderboardEntry[] = [
-  {
-    id: 'pace-athena',
-    nickname: 'Athena',
-    avatarEmoji: '🦉',
-    avatarBg: 'from-stone-200 to-stone-300',
-    weeklyXp: 260,
-    totalXp: 1420,
-    weeklyStudySeconds: 2100,
-    weeklyAccuracyPct: 92,
-    bestStreak: 14,
-    isBot: true,
-  },
-  {
-    id: 'pace-leo',
-    nickname: 'Leo',
-    avatarEmoji: '🦅',
-    avatarBg: 'from-sky-100 to-slate-200',
-    weeklyXp: 185,
-    totalXp: 890,
-    weeklyStudySeconds: 1560,
-    weeklyAccuracyPct: 86,
-    bestStreak: 9,
-    isBot: true,
-  },
-  {
-    id: 'pace-maya',
-    nickname: 'Maya',
-    avatarEmoji: '🦊',
-    avatarBg: 'from-amber-100 to-orange-200',
-    weeklyXp: 120,
-    totalXp: 540,
-    weeklyStudySeconds: 1080,
-    weeklyAccuracyPct: 82,
-    bestStreak: 7,
-    isBot: true,
-  },
-  {
-    id: 'pace-pip',
-    nickname: 'Pip',
-    avatarEmoji: '🐣',
-    avatarBg: 'from-emerald-100 to-teal-200',
-    weeklyXp: 55,
-    totalXp: 210,
-    weeklyStudySeconds: 600,
-    weeklyAccuracyPct: 78,
-    bestStreak: 4,
-    isBot: true,
-  },
-];

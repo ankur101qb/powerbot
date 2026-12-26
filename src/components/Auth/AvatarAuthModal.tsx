@@ -202,6 +202,13 @@ export const AvatarAuthModal: React.FC<AvatarAuthModalProps> = ({
             : 0,
           totalXp: !currentProfile.isRegistered ? currentProfile.totalXp : 0,
           todayXp: !currentProfile.isRegistered ? currentProfile.todayXp : 0,
+          dailyXpHistory: !currentProfile.isRegistered
+            ? currentProfile.dailyXpHistory || {}
+            : {},
+          dayStreak: !currentProfile.isRegistered ? currentProfile.dayStreak || 0 : 0,
+          bestDayStreak: !currentProfile.isRegistered
+            ? currentProfile.bestDayStreak || 0
+            : 0,
           weeklyXp: !currentProfile.isRegistered ? currentProfile.weeklyXp : 0,
           weeklyStudySeconds: !currentProfile.isRegistered
             ? currentProfile.weeklyStudySeconds

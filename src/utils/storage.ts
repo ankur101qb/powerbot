@@ -16,7 +16,12 @@ import {
   VaultEntry,
 } from '../types/game';
 import { buildQuestionStringFromClues } from './questionParser';
-import { getCurrentWeekKey, getTodayDateKey } from './xpEngine';
+import {
+  calculateDayStreak,
+  DEFAULT_DAILY_XP_GOAL,
+  getCurrentWeekKey,
+  getTodayDateKey,
+} from './xpEngine';
 
 const STORAGE_KEYS = {
   PROFILE: 'powerbot_profile_v1',
@@ -71,9 +76,12 @@ export const DEFAULT_PLAYER_PROFILE: PlayerProfile = {
   spentPoints: 0,
   bonusStars: 0,
   totalXp: 0,
-  dailyXpGoal: 50,
+  dailyXpGoal: DEFAULT_DAILY_XP_GOAL,
   todayDateKey: getTodayDateKey(),
   todayXp: 0,
+  dailyXpHistory: {},
+  dayStreak: 0,
+  bestDayStreak: 0,
   currentWeekKey: getCurrentWeekKey(),
   weeklyXp: 0,
   weeklyStudySeconds: 0,
@@ -112,8 +120,33 @@ export const DEFAULT_PARENT_SETTINGS: ParentSettings = {
 export function normalizeProfileTimeWindows(profile: PlayerProfile): PlayerProfile {
   const today = getTodayDateKey();
   const week = getCurrentWeekKey();
+
+  // Map legacy low goals (30 / 50) to calibrated ~15-20m/day goals (75 / 100 / 150)
+  const rawGoal = profile.dailyXpGoal || DEFAULT_DAILY_XP_GOAL;
+  const calibratedDailyGoal =
+    rawGoal <= 35 ? 75 : rawGoal <= 60 ? DEFAULT_DAILY_XP_GOAL : rawGoal;
+
+  const history: Record<string, number> = { ...(profile.dailyXpHistory || {}) };
+  // Preserve prior todayXp into dailyXpHistory before resetting on a new day
+  if (profile.todayDateKey && profile.todayXp > 0) {
+    history[profile.todayDateKey] = Math.max(
+      history[profile.todayDateKey] || 0,
+      profile.todayXp
+    );
+  }
+  // One-time backfill for existing local profiles that earned weeklyXp before dailyXpHistory existed
+  if (
+    Object.keys(history).length === 0 &&
+    profile.currentWeekKey === week &&
+    profile.weeklyXp > 0
+  ) {
+    history[today] = Math.max(profile.todayXp || 0, profile.weeklyXp);
+  }
+
   let next: PlayerProfile = {
     ...profile,
+    dailyXpGoal: calibratedDailyGoal,
+    dailyXpHistory: history,
     enrolledSubjectIds: Array.from(
       new Set(
         (profile.enrolledSubjectIds || []).map((id) =>
@@ -129,7 +162,12 @@ export function normalizeProfileTimeWindows(profile: PlayerProfile): PlayerProfi
 
   if (next.todayDateKey !== today) {
     next.todayDateKey = today;
-    next.todayXp = 0;
+    next.todayXp = history[today] || 0;
+  } else {
+    next.todayXp = Math.max(next.todayXp || 0, history[today] || 0);
+    if (next.todayXp > 0) {
+      history[today] = next.todayXp;
+    }
   }
   if (next.currentWeekKey !== week) {
     next.currentWeekKey = week;
@@ -138,6 +176,13 @@ export function normalizeProfileTimeWindows(profile: PlayerProfile): PlayerProfi
     next.weeklyQuestionsCorrect = 0;
     next.weeklyQuestionsPlayed = 0;
   }
+
+  const streakInfo = calculateDayStreak(history);
+  next.dayStreak = streakInfo.currentStreak;
+  next.bestDayStreak = Math.max(
+    profile.bestDayStreak || 0,
+    streakInfo.longestStreak
+  );
 
   const rawProgress = profile.subjectProgress || {};
   const normalizedProgress: Record<string, SubjectProgress> = {};

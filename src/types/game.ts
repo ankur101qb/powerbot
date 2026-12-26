@@ -214,6 +214,10 @@ export interface PlayerProfile {
   dailyXpGoal: number;
   todayDateKey: string;
   todayXp: number;
+  /** Local YYYY-MM-DD -> total XP earned that day (used for 7-day chart, 30-day total & day streak) */
+  dailyXpHistory: Record<string, number>;
+  dayStreak: number;
+  bestDayStreak: number;
   currentWeekKey: string;
   weeklyXp: number;
   weeklyStudySeconds: number;
@@ -243,11 +247,14 @@ export interface LeaderboardEntry {
   avatarEmoji: string;
   avatarBg: string;
   weeklyXp: number;
+  monthlyXp?: number;
   totalXp: number;
+  dayStreak?: number;
   weeklyStudySeconds: number;
+  weeklyQuestionsPlayed?: number;
+  weeklyQuestionsCorrect?: number;
   weeklyAccuracyPct: number;
   bestStreak: number;
-  isBot?: boolean;
   isCurrentUser?: boolean;
 }
 

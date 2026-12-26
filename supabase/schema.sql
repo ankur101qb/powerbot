@@ -318,3 +318,49 @@ as $$
 $$;
 
 grant execute on function public.verify_school_join_code(text) to anon, authenticated;
+
+-- 6. Daily XP History Ledger & Streak Columns (7-Day Chart, 30-Day Totals, Day Streaks)
+create table if not exists public.kid_daily_xp (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  profile_id uuid not null references public.kid_profiles(id) on delete cascade,
+  date_key date not null,
+  xp integer not null default 0 check (xp >= 0),
+  study_seconds integer not null default 0 check (study_seconds >= 0),
+  questions_played integer not null default 0 check (questions_played >= 0),
+  questions_correct integer not null default 0 check (questions_correct >= 0),
+  updated_at timestamptz not null default now(),
+  unique (user_id, date_key)
+);
+
+create index if not exists idx_kid_daily_xp_user_date
+  on public.kid_daily_xp (user_id, date_key desc);
+
+create index if not exists idx_kid_daily_xp_profile_date
+  on public.kid_daily_xp (profile_id, date_key desc);
+
+alter table public.kid_daily_xp enable row level security;
+
+grant select on public.kid_daily_xp to anon, authenticated;
+grant insert, update, delete on public.kid_daily_xp to authenticated;
+
+create policy "Daily XP history is viewable by everyone"
+  on public.kid_daily_xp for select to anon, authenticated using (true);
+
+create policy "Users can insert their own daily XP"
+  on public.kid_daily_xp for insert to authenticated
+  with check ((select auth.uid()) = user_id);
+
+create policy "Users can update their own daily XP"
+  on public.kid_daily_xp for update to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+
+create policy "Users can delete their own daily XP"
+  on public.kid_daily_xp for delete to authenticated
+  using ((select auth.uid()) = user_id);
+
+alter table public.kid_profiles
+  add column if not exists day_streak integer not null default 0,
+  add column if not exists best_day_streak integer not null default 0,
+  add column if not exists monthly_xp integer not null default 0;

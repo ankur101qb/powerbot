@@ -1528,22 +1528,6 @@ export const ParentStudio: React.FC<ParentStudioProps> = ({
 
             <div className="space-y-3 border-t border-stone-100 pt-4">
               <label className="flex items-center justify-between gap-3 text-xs text-stone-700 cursor-pointer">
-                <span>Show Pace Bots on Weekly Standings by default</span>
-                <input
-                  type="checkbox"
-                  disabled={!isAdmin}
-                  checked={draftProgram.showPaceBots}
-                  onChange={(e) =>
-                    setDraftProgram({
-                      ...draftProgram,
-                      showPaceBots: e.target.checked,
-                    })
-                  }
-                  className="h-4 w-4 rounded accent-[#2F5D50]"
-                />
-              </label>
-
-              <label className="flex items-center justify-between gap-3 text-xs text-stone-700 cursor-pointer">
                 <span>Require a School Join Code for new student profiles</span>
                 <input
                   type="checkbox"

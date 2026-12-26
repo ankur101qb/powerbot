@@ -46,11 +46,16 @@ import {
   DEFAULT_PROGRAM_SETTINGS,
   deleteCustomQuestionFromSupabase,
   fetchCloudCustomQuestions,
+  fetchKidDailyXpHistorySupabase,
   fetchProgramSettings,
   syncCustomQuestionsToSupabase,
   syncProfileToSupabase,
 } from './utils/supabaseClient';
-import { calculateQuestionXp } from './utils/xpEngine';
+import {
+  calculateDayStreak,
+  calculateQuestionXp,
+  getTodayDateKey,
+} from './utils/xpEngine';
 
 export const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<ActiveTab>('arena');
@@ -102,6 +107,48 @@ export const App: React.FC = () => {
     setVaultEntries(loadVaultEntries(profile.id));
     setTopicBrushups(loadTopicBrushups(profile.id));
   }, [profile.id]);
+
+  // Hydrate multi-device daily XP history from Supabase for registered profiles
+  useEffect(() => {
+    if (!profile.isRegistered) return;
+    let cancelled = false;
+    fetchKidDailyXpHistorySupabase(settings)
+      .then((cloudHistory) => {
+        if (cancelled || Object.keys(cloudHistory).length === 0) return;
+        setProfile((prev) => {
+          const mergedHistory: Record<string, number> = {
+            ...(prev.dailyXpHistory || {}),
+          };
+          let changed = false;
+          for (const [dateKey, xp] of Object.entries(cloudHistory)) {
+            if (xp > (mergedHistory[dateKey] || 0)) {
+              mergedHistory[dateKey] = xp;
+              changed = true;
+            }
+          }
+          if (!changed) return prev;
+          const todayKey = getTodayDateKey();
+          const streakInfo = calculateDayStreak(mergedHistory);
+          const updated: PlayerProfile = {
+            ...prev,
+            dailyXpHistory: mergedHistory,
+            todayDateKey: todayKey,
+            todayXp: Math.max(prev.todayXp, mergedHistory[todayKey] || 0),
+            dayStreak: streakInfo.currentStreak,
+            bestDayStreak: Math.max(
+              prev.bestDayStreak || 0,
+              streakInfo.longestStreak
+            ),
+          };
+          savePlayerProfile(updated);
+          return updated;
+        });
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [profile.id, profile.isRegistered, settings]);
 
   useEffect(() => {
     soundEngine.enabled = settings.enableSoundEffects;
@@ -391,6 +438,17 @@ export const App: React.FC = () => {
             bestStreak: Math.max(prevSubj.bestStreak, nextSubjStreak),
           };
 
+          const todayKey = getTodayDateKey();
+          const nextTodayXp = prev.todayXp + xpBreakdown.totalXp;
+          const nextDailyHistory: Record<string, number> = {
+            ...(prev.dailyXpHistory || {}),
+            [todayKey]: Math.max(
+              (prev.dailyXpHistory?.[todayKey] || 0) + xpBreakdown.totalXp,
+              nextTodayXp
+            ),
+          };
+          const dayStreakInfo = calculateDayStreak(nextDailyHistory);
+
           return {
             ...prev,
             subjectProgress: {
@@ -399,7 +457,14 @@ export const App: React.FC = () => {
             },
             totalPoints: prev.totalPoints + pointsEarned,
             totalXp: prev.totalXp + xpBreakdown.totalXp,
-            todayXp: prev.todayXp + xpBreakdown.totalXp,
+            todayDateKey: todayKey,
+            todayXp: nextTodayXp,
+            dailyXpHistory: nextDailyHistory,
+            dayStreak: dayStreakInfo.currentStreak,
+            bestDayStreak: Math.max(
+              prev.bestDayStreak || 0,
+              dayStreakInfo.longestStreak
+            ),
             weeklyXp: prev.weeklyXp + xpBreakdown.totalXp,
             weeklyStudySeconds:
               prev.weeklyStudySeconds + xpBreakdown.creditedSeconds,
@@ -448,6 +513,17 @@ export const App: React.FC = () => {
             currentStreak: 0,
           };
 
+          const todayKey = getTodayDateKey();
+          const nextTodayXp = prev.todayXp + xpBreakdown.totalXp;
+          const nextDailyHistory: Record<string, number> = {
+            ...(prev.dailyXpHistory || {}),
+            [todayKey]: Math.max(
+              (prev.dailyXpHistory?.[todayKey] || 0) + xpBreakdown.totalXp,
+              nextTodayXp
+            ),
+          };
+          const dayStreakInfo = calculateDayStreak(nextDailyHistory);
+
           return {
             ...prev,
             subjectProgress: {
@@ -455,7 +531,14 @@ export const App: React.FC = () => {
               [subjId]: nextSubjProgress,
             },
             totalXp: prev.totalXp + xpBreakdown.totalXp,
-            todayXp: prev.todayXp + xpBreakdown.totalXp,
+            todayDateKey: todayKey,
+            todayXp: nextTodayXp,
+            dailyXpHistory: nextDailyHistory,
+            dayStreak: dayStreakInfo.currentStreak,
+            bestDayStreak: Math.max(
+              prev.bestDayStreak || 0,
+              dayStreakInfo.longestStreak
+            ),
             weeklyXp: prev.weeklyXp + xpBreakdown.totalXp,
             weeklyStudySeconds:
               prev.weeklyStudySeconds + xpBreakdown.creditedSeconds,
