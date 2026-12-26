@@ -46,6 +46,7 @@ export interface TossupQuestion {
   triggerTrivia?: string[];
   explainer?: QuestionExplainer;
   isCustom?: boolean;
+  createdByEmail?: string;
 }
 
 export interface PowerBotQuestionBank {
@@ -144,7 +145,7 @@ export interface BadgeDefinition {
 export interface LabItemDefinition {
   id: string;
   name: string;
-  category: 'history' | 'science' | 'geography' | 'trophy';
+  category: 'history' | 'science' | 'geography' | 'arts' | 'literature' | 'trophy';
   costPoints: number;
   requiredStars?: number;
   emoji: string;
@@ -154,10 +155,29 @@ export interface LabItemDefinition {
 }
 
 export type ScholarRank =
-  | 'Rookie Explorer'
-  | 'Clue Detective'
-  | 'Quiz Master'
-  | 'Grand Champion';
+  | 'Beginner'
+  | 'Reader'
+  | 'Scholar'
+  | 'Polymath';
+
+export interface SubjectProgress {
+  subjectId: string;
+  isEnrolled: boolean;
+  preferredClueStyle: ClueStyleMode;
+  totalPoints: number;
+  totalXp: number;
+  todayDateKey: string;
+  todayXp: number;
+  currentWeekKey: string;
+  weeklyXp: number;
+  weeklyStudySeconds: number;
+  weeklyQuestionsCorrect: number;
+  weeklyQuestionsPlayed: number;
+  questionsPlayed: number;
+  questionsCorrect: number;
+  currentStreak: number;
+  bestStreak: number;
+}
 
 export interface PlayerProfile {
   id: string;
@@ -166,10 +186,14 @@ export interface PlayerProfile {
   avatarBg: string;
   emojiPasscode: string;
   isRegistered: boolean;
+  /** Subject enrollments (Zembla-style tracks under a single unified student profile) */
+  enrolledSubjectIds: string[];
+  activeSubjectId: string;
+  subjectProgress: Record<string, SubjectProgress>;
   totalPoints: number;
   spentPoints: number;
   bonusStars: number;
-  /** Math Academy / Zembla Hybrid XP */
+  /** Math Academy / Zembla Hybrid XP (Overall sum across subjects) */
   totalXp: number;
   dailyXpGoal: number;
   todayDateKey: string;
@@ -228,4 +252,55 @@ export interface AnswerVerificationResult {
   matchType: 'exact' | 'alias' | 'fuzzy' | 'llm' | 'incorrect';
   similarity: number;
   feedbackNote?: string;
+}
+
+export type CoachRole = 'admin' | 'coach';
+
+export interface CoachRosterMember {
+  email: string;
+  role: CoachRole;
+  displayName: string;
+  invitedBy?: string;
+  createdAt?: string;
+}
+
+export interface ProgramSettings {
+  programName: string;
+  defaultReadingSpeedWpm: number;
+  defaultAnswerTimerSeconds: number;
+  defaultClueStyle: ClueStyleMode;
+  showPaceBots: boolean;
+  requireJoinCode: boolean;
+  updatedBy?: string;
+  updatedAt?: string;
+}
+
+export interface CoachStudentSubjectRow {
+  subjectId: string;
+  isEnrolled: boolean;
+  preferredClueStyle: ClueStyleMode;
+  weeklyXp: number;
+  totalXp: number;
+  weeklyStudySeconds: number;
+  weeklyQuestionsCorrect: number;
+  weeklyQuestionsPlayed: number;
+  bestStreak: number;
+}
+
+export interface CoachStudentRecord {
+  id: string;
+  userId: string;
+  nickname: string;
+  avatarEmoji: string;
+  avatarBg: string;
+  totalXp: number;
+  totalPoints: number;
+  currentWeekKey: string;
+  weeklyXp: number;
+  weeklyStudySeconds: number;
+  weeklyQuestionsCorrect: number;
+  weeklyQuestionsPlayed: number;
+  bestStreak: number;
+  updatedAt: string;
+  subjects: CoachStudentSubjectRow[];
 }

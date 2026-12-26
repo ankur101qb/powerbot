@@ -1,11 +1,13 @@
-import React, { useState } from 'react';
-import { Clock, Eye, Play, Trash2, Unlock } from 'lucide-react';
-import { TossupQuestion, VaultEntry } from '../../types/game';
+import React, { useMemo, useState } from 'react';
+import { Eye, Play, Trash2 } from 'lucide-react';
+import { SubjectPack, TossupQuestion, VaultEntry } from '../../types/game';
 import { parseTossupQuestion } from '../../utils/questionParser';
 
 interface MysteryVaultProps {
   vaultEntries: VaultEntry[];
   questions: TossupQuestion[];
+  subjects: SubjectPack[];
+  enrolledSubjects: SubjectPack[];
   onStartVaultReview: (questionIds: string[]) => void;
   onRemoveFromVault: (questionId: string) => void;
   onUnlockAllDueNow: () => void;
@@ -14,6 +16,8 @@ interface MysteryVaultProps {
 export const MysteryVault: React.FC<MysteryVaultProps> = ({
   vaultEntries,
   questions,
+  subjects,
+  enrolledSubjects,
   onStartVaultReview,
   onRemoveFromVault,
   onUnlockAllDueNow,
@@ -21,155 +25,227 @@ export const MysteryVault: React.FC<MysteryVaultProps> = ({
   const [expandedQuestionId, setExpandedQuestionId] = useState<string | null>(
     null
   );
+  const [selectedSubjectFilter, setSelectedSubjectFilter] =
+    useState<string>('ALL');
 
   const now = Date.now();
-  const questionMap = new Map(questions.map((q) => [q.id, q]));
+  const questionMap = useMemo(
+    () => new Map(questions.map((q) => [q.id, q])),
+    [questions]
+  );
+  const subjectNameMap = useMemo(
+    () => new Map(subjects.map((s) => [s.id, s.shortName || s.name])),
+    [subjects]
+  );
 
-  const enrichedEntries = vaultEntries
-    .map((entry) => {
-      const question = questionMap.get(entry.questionId);
-      if (!question) return null;
-      const isDue = entry.nextReviewAt <= now;
-      const hoursRemaining = Math.max(
-        1,
-        Math.ceil((entry.nextReviewAt - now) / (1000 * 60 * 60))
-      );
-      return {
-        entry,
-        question,
-        isDue,
-        hoursRemaining,
-      };
-    })
-    .filter((item): item is NonNullable<typeof item> => item !== null);
+  const enrichedEntries = useMemo(() => {
+    return vaultEntries
+      .map((entry) => {
+        const question = questionMap.get(entry.questionId);
+        if (!question) return null;
+        const isDue = entry.nextReviewAt <= now;
+        const hoursRemaining = Math.max(
+          1,
+          Math.ceil((entry.nextReviewAt - now) / (1000 * 60 * 60))
+        );
+        return {
+          entry,
+          question,
+          isDue,
+          hoursRemaining,
+        };
+      })
+      .filter((item): item is NonNullable<typeof item> => item !== null);
+  }, [vaultEntries, questionMap, now]);
 
-  const dueEntries = enrichedEntries.filter((e) => e.isDue);
+  const filterSubjects = useMemo(() => {
+    const presentIds = new Set(enrichedEntries.map((e) => e.question.subjectId));
+    const list = enrolledSubjects.filter((s) => presentIds.has(s.id));
+    for (const s of subjects) {
+      if (presentIds.has(s.id) && !list.some((x) => x.id === s.id)) {
+        list.push(s);
+      }
+    }
+    return list;
+  }, [enrichedEntries, enrolledSubjects, subjects]);
+
+  const visibleEntries = useMemo(() => {
+    if (selectedSubjectFilter === 'ALL') return enrichedEntries;
+    return enrichedEntries.filter(
+      (e) => e.question.subjectId === selectedSubjectFilter
+    );
+  }, [enrichedEntries, selectedSubjectFilter]);
+
+  const dueEntries = visibleEntries.filter((e) => e.isDue);
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6 px-4 py-6">
+    <div className="mx-auto max-w-3xl space-y-6 px-4 sm:px-6 pt-8 pb-12">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-5">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-stone-200 pb-5">
         <div>
-          <h1 className="font-display text-2xl font-extrabold text-white">
+          <h1 className="font-serif text-2xl font-medium text-stone-900">
             Review Queue
           </h1>
-          <p className="text-sm text-slate-400">
-            Questions you pass or miss are saved here so you can practice them again.
+          <p className="mt-1 text-sm text-stone-500">
+            Questions you pass or miss appear here for spaced practice.
           </p>
         </div>
 
-        {enrichedEntries.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2.5">
-            {dueEntries.length < enrichedEntries.length && (
+        {visibleEntries.length > 0 && (
+          <div className="flex items-center gap-2">
+            {dueEntries.length < visibleEntries.length && (
               <button
+                type="button"
                 onClick={onUnlockAllDueNow}
-                className="flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800 px-3.5 py-2.5 text-xs font-bold text-slate-200 hover:bg-slate-700"
+                className="rounded-xl border border-stone-200 bg-white px-3.5 py-2 text-xs font-medium text-stone-600 transition hover:border-stone-300 hover:text-stone-900"
               >
-                <Unlock className="h-3.5 w-3.5 text-amber-400" />
-                <span>Unlock All Now</span>
+                Unlock all now
               </button>
             )}
 
             <button
+              type="button"
               onClick={() =>
                 onStartVaultReview(
-                  (dueEntries.length > 0 ? dueEntries : enrichedEntries).map(
+                  (dueEntries.length > 0 ? dueEntries : visibleEntries).map(
                     (e) => e.question.id
                   )
                 )
               }
-              className="flex items-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 font-display text-sm font-extrabold text-slate-950 hover:bg-amber-300"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-stone-900 px-4 py-2 text-xs font-medium text-[#FAF9F6] transition hover:bg-stone-800"
             >
-              <Play className="h-4 w-4 fill-slate-950" />
+              <Play className="h-3.5 w-3.5 fill-current" />
               <span>
                 Practice{' '}
                 {dueEntries.length > 0
-                  ? `${dueEntries.length} Due`
-                  : `All ${enrichedEntries.length}`}
+                  ? `${dueEntries.length} due`
+                  : `all ${visibleEntries.length}`}
               </span>
             </button>
           </div>
         )}
       </div>
 
+      {/* Quiet Subject Filter Pills */}
+      {filterSubjects.length > 1 && (
+        <div className="flex flex-wrap items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setSelectedSubjectFilter('ALL')}
+            className={`rounded-full px-3.5 py-1 text-xs font-medium transition ${
+              selectedSubjectFilter === 'ALL'
+                ? 'bg-stone-900 text-[#FAF9F6]'
+                : 'border border-stone-200 bg-white text-stone-600 hover:border-stone-300 hover:text-stone-900'
+            }`}
+          >
+            All ({enrichedEntries.length})
+          </button>
+          {filterSubjects.map((subj) => {
+            const count = enrichedEntries.filter(
+              (e) => e.question.subjectId === subj.id
+            ).length;
+            return (
+              <button
+                key={subj.id}
+                type="button"
+                onClick={() => setSelectedSubjectFilter(subj.id)}
+                className={`rounded-full px-3.5 py-1 text-xs font-medium transition ${
+                  selectedSubjectFilter === subj.id
+                    ? 'bg-stone-900 text-[#FAF9F6]'
+                    : 'border border-stone-200 bg-white text-stone-600 hover:border-stone-300 hover:text-stone-900'
+                }`}
+              >
+                {subj.shortName || subj.name} ({count})
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       {/* Empty State */}
-      {enrichedEntries.length === 0 ? (
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-10 text-center space-y-2">
-          <div className="text-3xl">✨</div>
-          <h3 className="font-display text-lg font-bold text-white">
-            No Questions Waiting for Review
+      {visibleEntries.length === 0 ? (
+        <div className="rounded-2xl border border-stone-200/90 bg-white px-6 py-14 text-center space-y-2">
+          <h3 className="font-serif text-lg font-medium text-stone-900">
+            All caught up
           </h3>
-          <p className="mx-auto max-w-md text-xs text-slate-400">
-            When you pass or miss a question in the Play tab, it will automatically show up here.
+          <p className="mx-auto max-w-sm text-sm text-stone-500">
+            Passed or missed questions from your Play sessions will be collected here automatically.
           </p>
         </div>
       ) : (
-        <div className="space-y-3">
-          {enrichedEntries.map(({ question, isDue, hoursRemaining }) => {
+        <div className="divide-y divide-stone-200/80 overflow-hidden rounded-2xl border border-stone-200/90 bg-white">
+          {visibleEntries.map(({ question, isDue, hoursRemaining }) => {
             const isExpanded = expandedQuestionId === question.id;
             const parsed = parseTossupQuestion(question);
+            const subjLabel = subjectNameMap.get(question.subjectId);
 
             return (
-              <div
-                key={question.id}
-                className="rounded-2xl border border-slate-800 bg-slate-900 p-4 transition hover:border-slate-700"
-              >
+              <div key={question.id} className="p-4 sm:p-5 space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <span className="rounded-lg bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-300">
+                  <div className="flex items-center gap-2 text-xs">
+                    {subjLabel && (
+                      <>
+                        <span className="font-medium text-stone-700">
+                          {subjLabel}
+                        </span>
+                        <span className="text-stone-300">·</span>
+                      </>
+                    )}
+                    <span className="uppercase tracking-[0.06em] text-stone-400">
                       {question.category}
                     </span>
+                    <span className="text-stone-300">·</span>
                     <span
-                      className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold ${
-                        isDue
-                          ? 'bg-emerald-500/15 text-emerald-300'
-                          : 'bg-slate-800 text-slate-400'
-                      }`}
+                      className={
+                        isDue ? 'font-medium text-[#2F5D50]' : 'text-stone-400'
+                      }
                     >
-                      <Clock className="h-3 w-3" />
                       {isDue ? 'Ready now' : `In ~${hoursRemaining}h`}
                     </span>
                   </div>
 
                   <div className="flex items-center gap-2">
                     <button
+                      type="button"
                       onClick={() =>
                         setExpandedQuestionId(isExpanded ? null : question.id)
                       }
-                      className="flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-200 hover:bg-slate-700"
+                      className="inline-flex items-center gap-1 rounded-lg border border-stone-200 bg-[#FAF9F6] px-2.5 py-1 text-xs text-stone-600 transition hover:border-stone-300 hover:text-stone-900"
                     >
-                      <Eye className="h-3.5 w-3.5 text-cyan-400" />
+                      <Eye className="h-3.5 w-3.5 text-stone-400" />
                       <span>{isExpanded ? 'Hide' : 'Peek'}</span>
                     </button>
 
                     <button
+                      type="button"
                       onClick={() => onStartVaultReview([question.id])}
-                      className="flex items-center gap-1 rounded-lg bg-amber-400 px-3 py-1 text-xs font-extrabold text-slate-950 hover:bg-amber-300"
+                      className="rounded-lg bg-stone-900 px-3 py-1 text-xs font-medium text-[#FAF9F6] transition hover:bg-stone-800"
                     >
-                      <Play className="h-3 w-3 fill-slate-950" />
-                      <span>Practice</span>
+                      Practice
                     </button>
 
                     <button
+                      type="button"
                       onClick={() => onRemoveFromVault(question.id)}
-                      title="Remove"
-                      className="rounded-lg p-1 text-slate-500 hover:text-rose-400"
+                      title="Remove from review"
+                      aria-label="Remove from review"
+                      className="rounded-lg p-1 text-stone-400 transition hover:text-stone-700"
                     >
-                      <Trash2 className="h-4 w-4" />
+                      <Trash2 className="h-3.5 w-3.5" />
                     </button>
                   </div>
                 </div>
 
                 {!isExpanded ? (
-                  <p className="mt-2.5 line-clamp-1 text-sm text-slate-300">
+                  <p className="line-clamp-1 font-serif text-base text-stone-700">
                     {parsed.bronzeCleanText}
                   </p>
                 ) : (
-                  <div className="mt-3 space-y-2 rounded-xl border border-slate-800 bg-slate-950 p-3.5">
-                    <div className="font-display text-base font-extrabold text-amber-300">
-                      Answer: {question.answer}
+                  <div className="mt-2 space-y-2 rounded-xl border border-stone-200/80 bg-[#FAF9F6] p-4">
+                    <div className="font-serif text-base font-medium text-[#2F5D50]">
+                      {question.answer}
                     </div>
-                    <p className="text-sm leading-relaxed text-slate-200">
+                    <p className="font-serif text-sm leading-relaxed text-stone-700">
                       {parsed.cleanText}
                     </p>
                   </div>

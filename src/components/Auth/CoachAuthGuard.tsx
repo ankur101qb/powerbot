@@ -1,28 +1,29 @@
-import React, { useEffect, useState } from 'react';
-import { User } from '@supabase/supabase-js';
+import React, { useCallback, useEffect, useState } from 'react';
+import { Loader2, LogOut } from 'lucide-react';
+import { CoachRole, ParentSettings } from '../../types/game';
 import {
-  CheckCircle2,
-  KeyRound,
-  Loader2,
-  Lock,
-  LogOut,
-  Mail,
-  ShieldCheck,
-  UserPlus,
-} from 'lucide-react';
-import { ParentSettings } from '../../types/game';
-import { getCoachSupabaseClient } from '../../utils/supabaseClient';
+  fetchCoachMembership,
+  getCoachSupabaseClient,
+} from '../../utils/supabaseClient';
+
+export interface VerifiedCoachSession {
+  email: string;
+  role: CoachRole;
+  displayName: string;
+}
 
 interface CoachAuthGuardProps {
   settings: ParentSettings;
-  children: React.ReactNode;
+  children: (session: VerifiedCoachSession) => React.ReactNode;
 }
 
 export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
   settings,
   children,
 }) => {
-  const [coachUser, setCoachUser] = useState<User | null>(null);
+  const [coachSession, setCoachSession] = useState<VerifiedCoachSession | null>(
+    null
+  );
   const [checkingSession, setCheckingSession] = useState<boolean>(true);
   const [authMode, setAuthMode] = useState<'signin' | 'signup'>('signin');
   const [email, setEmail] = useState<string>('');
@@ -30,6 +31,24 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [infoMessage, setInfoMessage] = useState<string | null>(null);
+
+  const verifyRosterAccess = useCallback(
+    async (userEmail: string | undefined): Promise<VerifiedCoachSession | null> => {
+      if (!userEmail || userEmail.endsWith('@explorer.powerbot.app')) {
+        return null;
+      }
+      const membership = await fetchCoachMembership(userEmail, settings);
+      if (!membership.approved || !membership.role) {
+        return null;
+      }
+      return {
+        email: userEmail.toLowerCase(),
+        role: membership.role,
+        displayName: membership.displayName || userEmail.split('@')[0],
+      };
+    },
+    [settings]
+  );
 
   useEffect(() => {
     const client = getCoachSupabaseClient(settings);
@@ -40,25 +59,21 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
 
     let mounted = true;
 
-    client.auth.getUser().then(({ data }) => {
+    client.auth.getUser().then(async ({ data }) => {
       if (!mounted) return;
-      const u = data?.user ?? null;
-      // Ensure it's a real parent/coach email, not a synthetic kid avatar account
-      if (u && !u.email?.endsWith('@explorer.powerbot.app')) {
-        setCoachUser(u);
-      } else {
-        setCoachUser(null);
+      const verified = await verifyRosterAccess(data?.user?.email);
+      if (!mounted) return;
+      if (!verified && data?.user) {
+        await client.auth.signOut();
       }
+      setCoachSession(verified);
       setCheckingSession(false);
     });
 
     const { data: sub } = client.auth.onAuthStateChange((_event, session) => {
       if (!mounted) return;
-      const u = session?.user ?? null;
-      if (u && !u.email?.endsWith('@explorer.powerbot.app')) {
-        setCoachUser(u);
-      } else {
-        setCoachUser(null);
+      if (!session?.user) {
+        setCoachSession(null);
       }
     });
 
@@ -66,42 +81,59 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
       mounted = false;
       sub.subscription.unsubscribe();
     };
-  }, [settings]);
+  }, [settings, verifyRosterAccess]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const client = getCoachSupabaseClient(settings);
     if (!client) {
-      setErrorMessage('Supabase client is not configured.');
+      setErrorMessage('Cloud authentication is not configured.');
       return;
     }
 
+    const cleanEmail = email.trim().toLowerCase();
     setIsSubmitting(true);
     setErrorMessage(null);
     setInfoMessage(null);
 
     try {
+      let signedInEmail: string | undefined;
+
       if (authMode === 'signin') {
         const { data, error } = await client.auth.signInWithPassword({
-          email: email.trim(),
+          email: cleanEmail,
           password,
         });
         if (error) {
           setErrorMessage(error.message);
-        } else if (data?.user) {
-          setCoachUser(data.user);
+          return;
         }
+        signedInEmail = data?.user?.email;
       } else {
         const { data, error } = await client.auth.signUp({
-          email: email.trim(),
+          email: cleanEmail,
           password,
         });
         if (error) {
           setErrorMessage(error.message);
-        } else if (data?.user) {
-          setCoachUser(data.user);
-          setInfoMessage('Coach account created and signed in!');
+          return;
         }
+        signedInEmail = data?.user?.email;
+      }
+
+      const verified = await verifyRosterAccess(signedInEmail);
+      if (!verified) {
+        await client.auth.signOut();
+        setCoachSession(null);
+        setErrorMessage(
+          'This email is not on the invited coach list. Ask your program admin to invite your email first.'
+        );
+        return;
+      }
+
+      setCoachSession(verified);
+      if (authMode === 'signup') {
+        setInfoMessage('Coach invite activated.');
       }
     } catch (err) {
       setErrorMessage(
@@ -117,58 +149,48 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
     if (client) {
       await client.auth.signOut();
     }
-    setCoachUser(null);
+    setCoachSession(null);
   };
 
   if (checkingSession) {
     return (
-      <div className="mx-auto flex max-w-md flex-col items-center justify-center py-20 text-slate-400">
-        <Loader2 className="h-8 w-8 animate-spin text-amber-400" />
-        <p className="mt-3 text-xs font-bold">
-          Verifying Supabase Coach Session...
-        </p>
+      <div className="mx-auto flex max-w-md flex-col items-center justify-center py-24 text-stone-400">
+        <Loader2 className="h-5 w-5 animate-spin text-stone-400" />
+        <p className="mt-3 text-xs">Checking coach session...</p>
       </div>
     );
   }
 
-  // Protected Route Gate: Require Parent / Coach Supabase Auth
-  if (!coachUser) {
+  if (!coachSession) {
     return (
-      <div className="mx-auto max-w-md px-4 py-12">
-        <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-2xl space-y-5">
-          <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-400/15 text-amber-400 border border-amber-400/30">
-              <Lock className="h-6 w-6" />
+      <div className="mx-auto max-w-md px-4 py-14">
+        <div className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8 shadow-[0_1px_2px_rgba(28,25,23,0.04)] space-y-6">
+          <div className="space-y-1">
+            <div className="text-[11px] font-medium uppercase tracking-[0.08em] text-stone-400">
+              Invite-Only Access
             </div>
-            <div>
-              <span className="text-[11px] font-extrabold uppercase tracking-wider text-amber-400">
-                Protected Route • Supabase Auth
-              </span>
-              <h1 className="font-display text-xl font-extrabold text-white">
-                Parent / Coach Corner
-              </h1>
-              <p className="text-xs text-slate-400">
-                Sign in to manage Question Banks, AI generators, and settings.
-              </p>
-            </div>
+            <h1 className="font-serif text-2xl font-medium text-stone-900">
+              Coach Studio
+            </h1>
+            <p className="text-sm text-stone-500">
+              For invited parent coaches and program admins to review student progress and contribute questions.
+            </p>
           </div>
 
-          {/* Toggle Sign In / Sign Up */}
-          <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-950 p-1 border border-slate-800">
+          <div className="grid grid-cols-2 gap-1 rounded-xl border border-stone-200 bg-[#FAF9F6] p-1">
             <button
               type="button"
               onClick={() => {
                 setAuthMode('signin');
                 setErrorMessage(null);
               }}
-              className={`flex items-center justify-center gap-1.5 rounded-lg py-2 text-xs font-bold transition ${
+              className={`rounded-lg py-1.5 text-xs font-medium transition ${
                 authMode === 'signin'
-                  ? 'bg-amber-400 text-slate-950'
-                  : 'text-slate-400 hover:text-white'
+                  ? 'bg-white text-stone-900 shadow-sm'
+                  : 'text-stone-500 hover:text-stone-800'
               }`}
             >
-              <KeyRound className="h-3.5 w-3.5" />
-              <span>Coach Sign In</span>
+              Sign in
             </button>
 
             <button
@@ -177,38 +199,34 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
                 setAuthMode('signup');
                 setErrorMessage(null);
               }}
-              className={`flex items-center justify-center gap-1.5 rounded-lg py-2 text-xs font-bold transition ${
+              className={`rounded-lg py-1.5 text-xs font-medium transition ${
                 authMode === 'signup'
-                  ? 'bg-amber-400 text-slate-950'
-                  : 'text-slate-400 hover:text-white'
+                  ? 'bg-white text-stone-900 shadow-sm'
+                  : 'text-stone-500 hover:text-stone-800'
               }`}
             >
-              <UserPlus className="h-3.5 w-3.5" />
-              <span>Create Coach Account</span>
+              Activate invite
             </button>
           </div>
 
-          <form onSubmit={handleSubmit} className="space-y-3.5">
-            <div>
-              <label className="block text-xs font-bold text-slate-300 mb-1">
-                Parent / Coach Email
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div className="space-y-1">
+              <label className="block text-xs font-medium text-stone-600">
+                Invited email
               </label>
-              <div className="relative">
-                <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
-                <input
-                  type="email"
-                  required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="parent@example.com"
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 pl-10 pr-4 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none"
-                />
-              </div>
+              <input
+                type="email"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="coach@example.com"
+                className="w-full rounded-xl border border-stone-200 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-stone-900 focus:border-[#2F5D50] focus:bg-white focus:outline-none"
+              />
             </div>
 
-            <div>
-              <label className="block text-xs font-bold text-slate-300 mb-1">
-                Password (min 6 characters)
+            <div className="space-y-1">
+              <label className="block text-xs font-medium text-stone-600">
+                {authMode === 'signup' ? 'Choose a password' : 'Password'}
               </label>
               <input
                 type="password"
@@ -216,44 +234,43 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
                 minLength={6}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="••••••••"
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none"
+                placeholder="Minimum 6 characters"
+                className="w-full rounded-xl border border-stone-200 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-stone-900 focus:border-[#2F5D50] focus:bg-white focus:outline-none"
               />
             </div>
 
             {errorMessage && (
-              <div className="rounded-xl border border-rose-500/40 bg-rose-500/15 p-3 text-xs font-bold text-rose-200">
+              <div className="rounded-xl border border-rose-200 bg-rose-50 p-3 text-xs leading-relaxed text-rose-700">
                 {errorMessage}
               </div>
             )}
 
             {infoMessage && (
-              <div className="flex items-center gap-1.5 rounded-xl border border-emerald-500/40 bg-emerald-500/15 p-3 text-xs font-bold text-emerald-200">
-                <CheckCircle2 className="h-4 w-4" />
-                <span>{infoMessage}</span>
+              <div className="rounded-xl border border-[#2F5D50]/25 bg-[#EEF4F1] p-3 text-xs text-[#2F5D50]">
+                {infoMessage}
               </div>
             )}
 
             <button
               type="submit"
               disabled={isSubmitting}
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 py-3 font-display text-sm font-extrabold text-slate-950 hover:bg-amber-300 disabled:opacity-50"
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-stone-900 py-2.5 text-sm font-medium text-[#FAF9F6] transition hover:bg-stone-800 disabled:opacity-50"
             >
               {isSubmitting ? (
                 <>
                   <Loader2 className="h-4 w-4 animate-spin" />
-                  <span>Authenticating...</span>
+                  <span>Verifying...</span>
                 </>
               ) : authMode === 'signin' ? (
-                <span>Unlock Parent / Coach Studio</span>
+                <span>Sign in</span>
               ) : (
-                <span>Create Coach Account & Unlock</span>
+                <span>Activate coach account</span>
               )}
             </button>
           </form>
 
-          <p className="text-center text-[11px] text-slate-500">
-            Your child’s Explorer Avatar remains signed in separately for gameplay and leaderboards.
+          <p className="text-center text-xs text-stone-400">
+            Student profiles stay signed in separately on this device.
           </p>
         </div>
       </div>
@@ -262,26 +279,29 @@ export const CoachAuthGuard: React.FC<CoachAuthGuardProps> = ({
 
   return (
     <div>
-      {/* Authenticated Coach Session Banner */}
-      <div className="mx-auto max-w-4xl px-4 pt-4">
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-500/30 bg-emerald-950/30 px-4 py-2.5 text-xs">
-          <div className="flex items-center gap-2 text-emerald-300 font-bold">
-            <ShieldCheck className="h-4 w-4 text-emerald-400" />
-            <span>Coach Authenticated: {coachUser.email}</span>
+      {/* Quiet Coach Session Header */}
+      <div className="mx-auto max-w-3xl px-4 sm:px-6 pt-6">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-4 text-xs text-stone-500">
+          <div className="flex items-center gap-2">
+            <span>{coachSession.email}</span>
+            <span className="text-stone-300">·</span>
+            <span className="rounded-full border border-stone-200 bg-white px-2 py-0.5 text-[11px] font-medium text-[#2F5D50]">
+              {coachSession.role === 'admin' ? 'Admin' : 'Coach'}
+            </span>
           </div>
 
           <button
             type="button"
             onClick={handleSignOut}
-            className="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1 font-bold text-slate-300 hover:border-rose-500/40 hover:text-rose-300"
+            className="inline-flex items-center gap-1.5 text-stone-500 transition hover:text-stone-900"
           >
             <LogOut className="h-3.5 w-3.5" />
-            <span>Lock Coach Corner</span>
+            <span>Sign out</span>
           </button>
         </div>
       </div>
 
-      {children}
+      {children(coachSession)}
     </div>
   );
 };

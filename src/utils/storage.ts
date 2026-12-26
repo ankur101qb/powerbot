@@ -1,9 +1,16 @@
-import { DEFAULT_SUBJECT_PACKS, STARTER_QUESTIONS } from '../data/starterSciencePack';
 import {
+  DEFAULT_SUBJECT_PACKS,
+  LEGACY_SUBJECT_IDS,
+  normalizeLegacySubjectId,
+  STARTER_QUESTIONS,
+} from '../data/starterSciencePack';
+import {
+  ClueStyleMode,
   ParentSettings,
   PlayerProfile,
   PowerBotQuestionBank,
   SubjectPack,
+  SubjectProgress,
   TossupQuestion,
   VaultEntry,
 } from '../types/game';
@@ -19,13 +26,41 @@ const STORAGE_KEYS = {
   SETTINGS: 'powerbot_parent_settings_v1',
 };
 
+export function createDefaultSubjectProgress(
+  subjectId: string,
+  isEnrolled: boolean = true,
+  preferredClueStyle: ClueStyleMode = 'pyramidal'
+): SubjectProgress {
+  return {
+    subjectId,
+    isEnrolled,
+    preferredClueStyle,
+    totalPoints: 0,
+    totalXp: 0,
+    todayDateKey: getTodayDateKey(),
+    todayXp: 0,
+    currentWeekKey: getCurrentWeekKey(),
+    weeklyXp: 0,
+    weeklyStudySeconds: 0,
+    weeklyQuestionsCorrect: 0,
+    weeklyQuestionsPlayed: 0,
+    questionsPlayed: 0,
+    questionsCorrect: 0,
+    currentStreak: 0,
+    bestStreak: 0,
+  };
+}
+
 export const DEFAULT_PLAYER_PROFILE: PlayerProfile = {
   id: 'local-default',
-  name: 'Explorer',
-  avatarEmoji: '🦊',
-  avatarBg: 'from-amber-400 to-orange-500',
+  name: 'Guest',
+  avatarEmoji: '🦉',
+  avatarBg: 'from-stone-200 to-stone-300',
   emojiPasscode: '🚀🌈⚡🦖',
   isRegistered: false,
+  enrolledSubjectIds: [],
+  activeSubjectId: '',
+  subjectProgress: {},
   totalPoints: 0,
   spentPoints: 0,
   bonusStars: 0,
@@ -71,7 +106,20 @@ export const DEFAULT_PARENT_SETTINGS: ParentSettings = {
 export function normalizeProfileTimeWindows(profile: PlayerProfile): PlayerProfile {
   const today = getTodayDateKey();
   const week = getCurrentWeekKey();
-  let next = { ...profile };
+  let next: PlayerProfile = {
+    ...profile,
+    enrolledSubjectIds: Array.from(
+      new Set(
+        (profile.enrolledSubjectIds || []).map((id) =>
+          normalizeLegacySubjectId(id)
+        )
+      )
+    ),
+    activeSubjectId: profile.activeSubjectId
+      ? normalizeLegacySubjectId(profile.activeSubjectId)
+      : '',
+    subjectProgress: {},
+  };
 
   if (next.todayDateKey !== today) {
     next.todayDateKey = today;
@@ -84,6 +132,47 @@ export function normalizeProfileTimeWindows(profile: PlayerProfile): PlayerProfi
     next.weeklyQuestionsCorrect = 0;
     next.weeklyQuestionsPlayed = 0;
   }
+
+  const rawProgress = profile.subjectProgress || {};
+  const normalizedProgress: Record<string, SubjectProgress> = {};
+  for (const [rawId, prog] of Object.entries(rawProgress)) {
+    const canonicalId = normalizeLegacySubjectId(rawId);
+    const base = createDefaultSubjectProgress(
+      canonicalId,
+      prog.isEnrolled ?? next.enrolledSubjectIds.includes(canonicalId),
+      prog.preferredClueStyle || 'pyramidal'
+    );
+    const merged: SubjectProgress = {
+      ...base,
+      ...prog,
+      subjectId: canonicalId,
+    };
+    if (merged.todayDateKey !== today) {
+      merged.todayDateKey = today;
+      merged.todayXp = 0;
+    }
+    if (merged.currentWeekKey !== week) {
+      merged.currentWeekKey = week;
+      merged.weeklyXp = 0;
+      merged.weeklyStudySeconds = 0;
+      merged.weeklyQuestionsCorrect = 0;
+      merged.weeklyQuestionsPlayed = 0;
+    }
+    normalizedProgress[canonicalId] = merged;
+  }
+
+  for (const enrolledId of next.enrolledSubjectIds) {
+    if (!normalizedProgress[enrolledId]) {
+      normalizedProgress[enrolledId] = createDefaultSubjectProgress(
+        enrolledId,
+        true
+      );
+    } else {
+      normalizedProgress[enrolledId].isEnrolled = true;
+    }
+  }
+
+  next.subjectProgress = normalizedProgress;
   return next;
 }
 
@@ -161,9 +250,16 @@ export function loadSubjectPacks(): SubjectPack[] {
     const custom: SubjectPack[] = JSON.parse(raw);
     const merged = [...DEFAULT_SUBJECT_PACKS];
     for (const pack of custom) {
+      if (LEGACY_SUBJECT_IDS.has(pack.id)) continue;
       const existingIdx = merged.findIndex((p) => p.id === pack.id);
       if (existingIdx >= 0) {
-        merged[existingIdx] = pack;
+        const mergedCats = Array.from(
+          new Set([...merged[existingIdx].categories, ...(pack.categories || [])])
+        );
+        merged[existingIdx] = {
+          ...merged[existingIdx],
+          categories: mergedCats,
+        };
       } else {
         merged.push(pack);
       }
@@ -186,7 +282,11 @@ export function loadCustomQuestions(): TossupQuestion[] {
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.QUESTIONS);
     if (!raw) return [];
-    return JSON.parse(raw);
+    const parsed: TossupQuestion[] = JSON.parse(raw);
+    return parsed.map((q) => ({
+      ...q,
+      subjectId: normalizeLegacySubjectId(q.subjectId, q.category),
+    }));
   } catch {
     return [];
   }
@@ -209,7 +309,11 @@ export function loadVaultEntries(): VaultEntry[] {
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.VAULT);
     if (!raw) return [];
-    return JSON.parse(raw);
+    const parsed: VaultEntry[] = JSON.parse(raw);
+    return parsed.map((e) => ({
+      ...e,
+      subjectId: normalizeLegacySubjectId(e.subjectId, e.category),
+    }));
   } catch {
     return [];
   }
@@ -655,5 +759,5 @@ export const SAMPLE_QUESTION_BANK_JSON = `{
 }`;
 
 export const SAMPLE_QUESTION_BANK_CSV = `category,answer,acceptable,gold,silver,bronze,summary
-World Geography,Mount Everest,Everest|Chomolungma,Surveyed in 1856 as Peak XV and named in Tibetan as Chomolungma.,Located in the Mahalangur Himal sub-range on the border between Nepal and Tibet.,Name this tallest mountain on Earth above sea level at 29032 feet.,Mount Everest sits in the Himalayas and continues to grow a few millimeters taller each year due to colliding tectonic plates!
-Life Science,Photosynthesis,Photosynthesizing,This cellular process takes place inside chloroplasts using the green pigment chlorophyll.,It converts water and carbon dioxide into glucose sugar using sunlight.,Name this process that plants use to make their own food while releasing oxygen.,Plants use sunlight water and carbon dioxide to create glucose food and oxygen!`;
+World Geography,Mount Everest,Everest|Chomolungma,Surveyed in 1856 as Peak XV and named in Tibetan as Chomolungma.,Located in the Mahalangur Himal sub-range on the border between Nepal and Tibet.,Name this tallest mountain on Earth above sea level at 29032 feet.,Mount Everest sits in the Himalayas and continues to grow a few millimeters taller each year due to colliding tectonic plates.
+Visual Arts,Mona Lisa,The Mona Lisa|La Gioconda,Painted on a poplar wood panel using the smoky blending technique known as sfumato.,Millions of visitors view this portrait behind glass at the Louvre Museum in Paris.,Name this famous Renaissance portrait with an enigmatic smile painted by Leonardo da Vinci.,Leonardo da Vinci painted the Mona Lisa in Florence in the early 1500s using soft shadow transitions called sfumato.`;

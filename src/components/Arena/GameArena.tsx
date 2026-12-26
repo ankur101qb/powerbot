@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import confetti from 'canvas-confetti';
-import { Layers, RotateCcw, Sparkles } from 'lucide-react';
+import { RotateCcw, SlidersHorizontal, X } from 'lucide-react';
 import { GHOST_BOTS } from '../../data/ghostBots';
 import {
   AnswerVerificationResult,
@@ -25,15 +24,22 @@ import {
   stopTossupSpeech,
   voiceInput,
 } from '../../utils/speechService';
+import { SubjectPickerGrid } from '../Subjects/SubjectEnrollmentModal';
 import { BountyDrawer } from './BountyDrawer';
 import { BuzzerControls, QuestionPhase } from './BuzzerControls';
-import { ClueHeatGauge } from './ClueHeatGauge';
 import { PyramidalReader } from './PyramidalReader';
 
 export type ArenaGameMode = 'race-to-5' | 'free-play' | 'vault-review';
 
 interface GameArenaProps {
   subject: SubjectPack;
+  subjects: SubjectPack[];
+  enrolledSubjects: SubjectPack[];
+  activeSubjectId: string;
+  onSelectSubjectId: (id: string) => void;
+  onSaveEnrollments: (enrolledIds: string[]) => void;
+  onOpenEnrollModal: () => void;
+  onUpdateSubjectClueStyle: (subjectId: string, style: ClueStyleMode) => void;
   questions: TossupQuestion[];
   vaultQueueIds: string[] | null;
   onClearVaultQueue: () => void;
@@ -60,9 +66,17 @@ export function getBonusStarsForQuestionCount(questionNum: number): number {
 
 export const GameArena: React.FC<GameArenaProps> = ({
   subject,
+  subjects,
+  enrolledSubjects,
+  activeSubjectId,
+  onSelectSubjectId,
+  onSaveEnrollments,
+  onOpenEnrollModal,
+  onUpdateSubjectClueStyle,
   questions,
   vaultQueueIds,
   onClearVaultQueue,
+  profile,
   onUpdateProfile,
   onRecordQuestionOutcome,
   settings,
@@ -71,11 +85,16 @@ export const GameArena: React.FC<GameArenaProps> = ({
   const [gameMode, setGameMode] = useState<ArenaGameMode>(
     vaultQueueIds && vaultQueueIds.length > 0 ? 'vault-review' : 'race-to-5'
   );
-  const [clueStyle, setClueStyle] = useState<ClueStyleMode>(
-    settings.defaultClueStyle || 'pyramidal'
-  );
+  const [clueStyle, setClueStyle] = useState<ClueStyleMode>(() => {
+    const saved = profile.subjectProgress?.[activeSubjectId]?.preferredClueStyle;
+    return saved || settings.defaultClueStyle || 'pyramidal';
+  });
   const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
   const [selectedGhostId, setSelectedGhostId] = useState<string>('solo');
+  const [isOptionsOpen, setIsOptionsOpen] = useState<boolean>(false);
+
+  // Onboarding picker state when no subjects are enrolled yet
+  const [onboardingSelection, setOnboardingSelection] = useState<string[]>([]);
 
   // Round state for "Race to 5"
   const [roundQuestionNumber, setRoundQuestionNumber] = useState<number>(1);
@@ -87,17 +106,31 @@ export const GameArena: React.FC<GameArenaProps> = ({
     totalPoints: number;
   } | null>(null);
 
+  // Explicit user-initiated "Next" streams immediately; page load / subject switch waits in 'ready'
+  const autoStartNextRef = useRef<boolean>(false);
+
   useEffect(() => {
     if (vaultQueueIds && vaultQueueIds.length > 0) {
       setGameMode('vault-review');
+      autoStartNextRef.current = false;
       setCurrentDeckIndex(0);
     }
   }, [vaultQueueIds]);
 
+  // Sync per-subject preferred clue style & reset to calm 'ready' state on subject change
   useEffect(() => {
+    const savedStyle =
+      profile.subjectProgress?.[activeSubjectId]?.preferredClueStyle;
+    if (savedStyle) {
+      setClueStyle(savedStyle);
+    }
     setSelectedCategory('ALL');
+    autoStartNextRef.current = false;
     setCurrentDeckIndex(0);
-  }, [subject.id]);
+    setPhase('ready');
+    stopTossupSpeech();
+    voiceInput.stopListening();
+  }, [activeSubjectId]);
 
   const activeDeck = useMemo(() => {
     if (gameMode === 'vault-review' && vaultQueueIds && vaultQueueIds.length > 0) {
@@ -105,13 +138,31 @@ export const GameArena: React.FC<GameArenaProps> = ({
       const matched = questions.filter((q) => vaultSet.has(q.id));
       if (matched.length > 0) return matched;
     }
-    const bySubject = questions.filter((q) => q.subjectId === subject.id);
+
+    let bySubject: TossupQuestion[];
+    if (activeSubjectId === 'ALL_ENROLLED') {
+      const enrolledSet = new Set(profile.enrolledSubjectIds);
+      bySubject =
+        enrolledSet.size > 0
+          ? questions.filter((q) => enrolledSet.has(q.subjectId))
+          : questions;
+    } else {
+      bySubject = questions.filter((q) => q.subjectId === activeSubjectId);
+    }
+
     const byCategory =
       selectedCategory === 'ALL'
         ? bySubject
         : bySubject.filter((q) => q.category === selectedCategory);
-    return byCategory.length > 0 ? byCategory : bySubject;
-  }, [questions, subject.id, selectedCategory, gameMode, vaultQueueIds]);
+    return byCategory.length > 0 ? byCategory : bySubject.length > 0 ? bySubject : questions;
+  }, [
+    questions,
+    activeSubjectId,
+    profile.enrolledSubjectIds,
+    selectedCategory,
+    gameMode,
+    vaultQueueIds,
+  ]);
 
   const [currentDeckIndex, setCurrentDeckIndex] = useState<number>(0);
   const currentQuestion =
@@ -122,7 +173,6 @@ export const GameArena: React.FC<GameArenaProps> = ({
     [currentQuestion]
   );
 
-  // Tokens depend on whether the user chose Quick Clues (Zembla / Bronze-only) or Pyramidal
   const activeTokens = useMemo(
     () => getActiveTokens(parsedQuestion, clueStyle),
     [parsedQuestion, clueStyle]
@@ -133,8 +183,8 @@ export const GameArena: React.FC<GameArenaProps> = ({
     [selectedGhostId]
   );
 
-  const [phase, setPhase] = useState<QuestionPhase>('streaming');
-  const [visibleWordCount, setVisibleWordCount] = useState<number>(1);
+  const [phase, setPhase] = useState<QuestionPhase>('ready');
+  const [visibleWordCount, setVisibleWordCount] = useState<number>(0);
   const [buzzWordIndex, setBuzzWordIndex] = useState<number | null>(null);
   const [userAnswer, setUserAnswer] = useState<string>('');
   const [isListeningVoice, setIsListeningVoice] = useState<boolean>(false);
@@ -179,6 +229,24 @@ export const GameArena: React.FC<GameArenaProps> = ({
       ? 'BRONZE'
       : activeTokens[activeWordIdx]?.tier || 'BRONZE';
 
+  const resetToReady = useCallback(() => {
+    voiceInput.stopListening();
+    stopTossupSpeech();
+    setPhase('ready');
+    setVisibleWordCount(0);
+    setBuzzWordIndex(null);
+    setUserAnswer('');
+    setIsListeningVoice(false);
+    setVoiceError(null);
+    setVerificationResult(null);
+    setPointsAwarded(0);
+    setXpSummaryText(null);
+    setGhostHasBuzzed(false);
+    setGhostOutcomeMessage(null);
+    setIsBountyOpen(false);
+    setAnswerTimeRemaining(settings.answerTimerSeconds);
+  }, [settings.answerTimerSeconds]);
+
   const startQuestionStream = useCallback(() => {
     voiceInput.stopListening();
     stopTossupSpeech();
@@ -212,17 +280,23 @@ export const GameArena: React.FC<GameArenaProps> = ({
     parsedQuestion,
   ]);
 
+  // On question change: only auto-stream if triggered explicitly via "Next"
   useEffect(() => {
-    startQuestionStream();
+    if (autoStartNextRef.current) {
+      autoStartNextRef.current = false;
+      startQuestionStream();
+    } else {
+      resetToReady();
+    }
     return () => {
       voiceInput.stopListening();
       stopTossupSpeech();
     };
-  }, [startQuestionStream]);
+  }, [currentQuestion.id, clueStyle, startQuestionStream, resetToReady]);
 
-  // Word-by-word streaming
+  // Word-by-word streaming (pauses gently while Options panel is open)
   useEffect(() => {
-    if (phase !== 'streaming') return;
+    if (phase !== 'streaming' || isOptionsOpen) return;
 
     const msPerWord = Math.round(60000 / Math.max(80, settings.readingSpeedWpm));
     const timer = window.setInterval(() => {
@@ -241,7 +315,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
             stopTossupSpeech();
             soundEngine.playGhostBuzz();
             setGhostOutcomeMessage(
-              `${ghostBot.avatarEmoji} ${ghostBot.name} buzzed in and answered "${currentQuestion.answer}"!`
+              `${ghostBot.name} buzzed in and answered "${currentQuestion.answer}".`
             );
             setVerificationResult({
               isCorrect: false,
@@ -264,7 +338,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
           } else {
             soundEngine.playGhostBuzz();
             setGhostOutcomeMessage(
-              `${ghostBot.avatarEmoji} ${ghostBot.name} buzzed early and missed! Your turn!`
+              `${ghostBot.name} buzzed early and missed — it is still your turn.`
             );
           }
         }
@@ -280,6 +354,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
     return () => window.clearInterval(timer);
   }, [
     phase,
+    isOptionsOpen,
     settings.readingSpeedWpm,
     activeTokens.length,
     ghostTargetWordIndex,
@@ -287,6 +362,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
     ghostBot,
     currentQuestion,
     currentTier,
+    gameMode,
     onRecordQuestionOutcome,
   ]);
 
@@ -348,7 +424,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
       isCorrect: false,
       matchType: 'incorrect',
       similarity: 0,
-      feedbackNote: 'Passed — saved to your Review tab for later practice.',
+      feedbackNote: 'Passed — added to your Review list.',
     });
     setPhase('judged');
     const elapsedSec = (Date.now() - questionStartTimeRef.current) / 1000;
@@ -404,14 +480,6 @@ export const GameArena: React.FC<GameArenaProps> = ({
         setPointsAwarded(pts);
         soundEngine.playCorrectChime(currentTier);
 
-        if (currentTier === 'GOLD') {
-          confetti({
-            particleCount: 45,
-            spread: 60,
-            origin: { y: 0.65 },
-          });
-        }
-
         if (gameMode === 'race-to-5') {
           const nextCorrect = roundCorrectCount + 1;
           const nextRoundPoints = roundPointsEarned + pts;
@@ -421,11 +489,6 @@ export const GameArena: React.FC<GameArenaProps> = ({
           if (nextCorrect >= 5) {
             const stars = getBonusStarsForQuestionCount(roundQuestionNumber);
             soundEngine.playVictoryFanfare();
-            confetti({
-              particleCount: 90,
-              spread: 85,
-              origin: { y: 0.5 },
-            });
             setRoundCapCelebration({
               questionsUsed: roundQuestionNumber,
               bonusStarsEarned: stars,
@@ -435,7 +498,10 @@ export const GameArena: React.FC<GameArenaProps> = ({
               const bestQ =
                 prev.stats.raceTo5BestQuestionCount === null
                   ? roundQuestionNumber
-                  : Math.min(prev.stats.raceTo5BestQuestionCount, roundQuestionNumber);
+                  : Math.min(
+                      prev.stats.raceTo5BestQuestionCount,
+                      roundQuestionNumber
+                    );
               const earnedSpeedBadge =
                 roundQuestionNumber <= 8 &&
                 !prev.earnedBadgeIds.includes('speed-cap-champion');
@@ -531,11 +597,17 @@ export const GameArena: React.FC<GameArenaProps> = ({
         setRoundQuestionNumber((prev) => prev + 1);
       }
     }
+    autoStartNextRef.current = true;
     setCurrentDeckIndex((prev) => prev + 1);
   }, [gameMode, roundQuestionNumber, roundCorrectCount]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && isOptionsOpen) {
+        setIsOptionsOpen(false);
+        return;
+      }
+
       const target = e.target as HTMLElement | null;
       const isInput =
         target &&
@@ -543,9 +615,12 @@ export const GameArena: React.FC<GameArenaProps> = ({
           target.tagName === 'TEXTAREA' ||
           target.tagName === 'SELECT');
 
-      if (isInput) return;
+      if (isInput || isOptionsOpen || enrolledSubjects.length === 0) return;
 
-      if (e.code === 'Space' && phase === 'streaming') {
+      if ((e.code === 'Space' || e.code === 'Enter') && phase === 'ready') {
+        e.preventDefault();
+        startQuestionStream();
+      } else if (e.code === 'Space' && phase === 'streaming') {
         e.preventDefault();
         handleBuzz();
       } else if ((e.key === 'p' || e.key === 'P') && phase === 'streaming') {
@@ -565,164 +640,173 @@ export const GameArena: React.FC<GameArenaProps> = ({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [
     phase,
+    isOptionsOpen,
     isBountyOpen,
     roundCapCelebration,
+    enrolledSubjects.length,
+    startQuestionStream,
     handleBuzz,
     handlePass,
     handleNextQuestion,
   ]);
 
-  return (
-    <div className="mx-auto max-w-4xl space-y-4 px-4 py-6">
-      {/* Clean, Single-Row Control Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-slate-800/90 bg-slate-900/80 px-4 py-2.5">
-        {/* Left: Clue Style Toggle (Quick Clues / Zembla vs Full Pyramidal) */}
-        <div className="flex items-center gap-1 rounded-xl bg-slate-950 p-1 border border-slate-800">
-          <button
-            type="button"
-            onClick={() => {
-              setClueStyle('bronze-only');
-              onUpdateSettings({ ...settings, defaultClueStyle: 'bronze-only' });
-            }}
-            title="Zembla-style Beginner Mode: Only asks the final giveaway clue"
-            className={`flex items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-bold transition ${
-              clueStyle === 'bronze-only'
-                ? 'bg-emerald-400 text-slate-950 shadow-sm'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>Quick Clues (Easy)</span>
-          </button>
+  // First-time calm Subject Enrollment screen (no auto-starting questions!)
+  if (enrolledSubjects.length === 0 && gameMode !== 'vault-review') {
+    const toggleOnboarding = (id: string) => {
+      setOnboardingSelection((prev) =>
+        prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+      );
+    };
 
-          <button
-            type="button"
-            onClick={() => {
-              setClueStyle('pyramidal');
-              onUpdateSettings({ ...settings, defaultClueStyle: 'pyramidal' });
-            }}
-            title="Full Quiz Bowl Mode: Streams hard Gold clues -> Silver -> Bronze giveaway"
-            className={`flex items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-bold transition ${
-              clueStyle === 'pyramidal'
-                ? 'bg-amber-400 text-slate-950 shadow-sm'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <Layers className="h-3.5 w-3.5" />
-            <span>Pyramidal (Full)</span>
-          </button>
-        </div>
-
-        {/* Middle: Category, Mode & Ghost Selectors */}
-        <div className="flex flex-wrap items-center gap-2">
-          <select
-            aria-label="Category"
-            value={selectedCategory}
-            onChange={(e) => {
-              setSelectedCategory(e.target.value);
-              setCurrentDeckIndex(0);
-            }}
-            className="rounded-xl border border-slate-800 bg-slate-950 px-3 py-1.5 text-xs font-semibold text-slate-200 focus:border-amber-400 focus:outline-none"
-          >
-            <option value="ALL">All Categories</option>
-            {subject.categories.map((cat) => (
-              <option key={cat} value={cat}>
-                {cat}
-              </option>
-            ))}
-          </select>
-
-          <select
-            aria-label="Opponent"
-            value={selectedGhostId}
-            onChange={(e) => setSelectedGhostId(e.target.value)}
-            className="rounded-xl border border-slate-800 bg-slate-950 px-3 py-1.5 text-xs font-semibold text-slate-200 focus:border-amber-400 focus:outline-none"
-          >
-            {GHOST_BOTS.map((bot) => (
-              <option key={bot.id} value={bot.id}>
-                {bot.avatarEmoji} {bot.name}
-              </option>
-            ))}
-          </select>
-
-          <select
-            aria-label="Game Mode"
-            value={gameMode}
-            onChange={(e) => {
-              const nextMode = e.target.value as ArenaGameMode;
-              setGameMode(nextMode);
-              if (nextMode !== 'vault-review') {
-                onClearVaultQueue();
-              }
-            }}
-            className="rounded-xl border border-slate-800 bg-slate-950 px-3 py-1.5 text-xs font-semibold text-slate-200 focus:border-amber-400 focus:outline-none"
-          >
-            <option value="race-to-5">🏁 Race to 5</option>
-            <option value="free-play">♾️ Endless Practice</option>
-            {vaultQueueIds && vaultQueueIds.length > 0 && (
-              <option value="vault-review">
-                🔄 Review ({vaultQueueIds.length})
-              </option>
-            )}
-          </select>
-        </div>
-
-        {/* Right: Compact Race-to-5 Dots */}
-        {gameMode === 'race-to-5' && (
-          <div className="flex items-center gap-2">
-            <span className="font-mono text-xs font-bold text-slate-400">
-              Q{roundQuestionNumber}/30
-            </span>
-            <div className="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map((pt) => (
-                <span
-                  key={pt}
-                  className={`h-3.5 w-3.5 rounded-full border transition ${
-                    pt <= roundCorrectCount
-                      ? 'border-amber-300 bg-amber-400'
-                      : 'border-slate-700 bg-slate-950'
-                  }`}
-                />
-              ))}
+    return (
+      <div className="mx-auto max-w-3xl px-4 sm:px-6 pt-8 sm:pt-12 pb-16">
+        <div className="rounded-2xl border border-stone-200/90 bg-white p-6 sm:p-8 shadow-[0_1px_2px_rgba(28,25,23,0.04)] space-y-6">
+          <div className="space-y-1.5">
+            <div className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#2F5D50]">
+              Welcome to PowerBot
             </div>
+            <h1 className="font-serif text-2xl sm:text-3xl font-normal text-stone-900">
+              Choose your study subjects
+            </h1>
+            <p className="text-sm text-stone-500">
+              Pick the 1–2+ subjects you want to specialize in. Each enrolled subject keeps its own XP, clue mode, and weekly standings.
+            </p>
+          </div>
+
+          <SubjectPickerGrid
+            subjects={subjects}
+            questions={questions}
+            selectedIds={onboardingSelection}
+            onToggle={toggleOnboarding}
+            profile={profile}
+          />
+
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-stone-100 pt-4">
+            <span className="text-xs text-stone-400">
+              You can add or change subjects anytime from Options.
+            </span>
             <button
-              onClick={() => {
-                setRoundQuestionNumber(1);
-                setRoundCorrectCount(0);
-                setRoundPointsEarned(0);
-                setRoundCapCelebration(null);
-                setCurrentDeckIndex((prev) => prev + 1);
-              }}
-              title="Reset Round"
-              className="rounded-lg p-1 text-slate-400 hover:bg-slate-800 hover:text-white"
+              type="button"
+              disabled={onboardingSelection.length === 0}
+              onClick={() => onSaveEnrollments(onboardingSelection)}
+              className="rounded-xl bg-stone-900 px-6 py-2.5 text-sm font-medium text-[#FAF9F6] transition hover:bg-stone-800 disabled:opacity-40"
             >
-              <RotateCcw className="h-3.5 w-3.5" />
+              Start studying
             </button>
           </div>
-        )}
+        </div>
+      </div>
+    );
+  }
+
+  const modeSummaryLabel =
+    gameMode === 'vault-review'
+      ? `Review (${vaultQueueIds?.length ?? 0})`
+      : clueStyle === 'bronze-only'
+      ? 'Quick Clues'
+      : 'Pyramidal';
+
+  const handleClueStyleChange = (nextStyle: ClueStyleMode) => {
+    setClueStyle(nextStyle);
+    onUpdateSettings({ ...settings, defaultClueStyle: nextStyle });
+    if (activeSubjectId !== 'ALL_ENROLLED') {
+      onUpdateSubjectClueStyle(activeSubjectId, nextStyle);
+    }
+  };
+
+  return (
+    <div className="mx-auto max-w-3xl space-y-5 px-4 sm:px-6 pt-7 sm:pt-11 pb-12">
+      {/* Whisper-quiet Context Line & Single Options Trigger */}
+      <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-stone-500">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setIsOptionsOpen(true)}
+            className="font-medium text-stone-800 hover:text-[#2F5D50] transition"
+          >
+            {subject.name}
+          </button>
+          <span className="text-stone-300">·</span>
+          <span>{modeSummaryLabel}</span>
+          {selectedCategory !== 'ALL' && (
+            <>
+              <span className="text-stone-300">·</span>
+              <span>{selectedCategory}</span>
+            </>
+          )}
+          {ghostBot.id !== 'solo' && (
+            <>
+              <span className="text-stone-300">·</span>
+              <span>vs {ghostBot.name}</span>
+            </>
+          )}
+        </div>
+
+        <div className="flex items-center gap-4">
+          {gameMode === 'race-to-5' && (
+            <div className="flex items-center gap-2">
+              <span className="font-mono text-[11px] text-stone-400">
+                Q{roundQuestionNumber}/30
+              </span>
+              <div
+                className="flex items-center gap-1"
+                aria-label={`${roundCorrectCount} of 5 correct`}
+              >
+                {[1, 2, 3, 4, 5].map((pt) => (
+                  <span
+                    key={pt}
+                    className={`h-2 w-2 rounded-full transition ${
+                      pt <= roundCorrectCount ? 'bg-[#2F5D50]' : 'bg-stone-200'
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setRoundQuestionNumber(1);
+                  setRoundCorrectCount(0);
+                  setRoundPointsEarned(0);
+                  setRoundCapCelebration(null);
+                  autoStartNextRef.current = false;
+                  setCurrentDeckIndex((prev) => prev + 1);
+                  resetToReady();
+                }}
+                title="Reset round"
+                aria-label="Reset round"
+                className="rounded p-1 text-stone-400 transition hover:bg-stone-200/60 hover:text-stone-700"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          )}
+
+          <button
+            type="button"
+            onClick={() => setIsOptionsOpen(true)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium text-stone-700 transition hover:border-stone-300 hover:bg-stone-50"
+          >
+            <SlidersHorizontal className="h-3.5 w-3.5 text-stone-500" />
+            <span>Options</span>
+          </button>
+        </div>
       </div>
 
-      {/* Compact Clue Progress Bar */}
-      <ClueHeatGauge
-        clueStyle={clueStyle}
-        currentWordIndex={activeWordIdx}
-        totalWords={activeTokens.length}
-        goldEndIndex={parsedQuestion.goldEndIndex}
-        silverEndIndex={parsedQuestion.silverEndIndex}
-        currentTier={currentTier}
-        ghostBot={ghostBot}
-        ghostHasBuzzed={ghostHasBuzzed}
-      />
-
-      {/* Main Reader Card */}
+      {/* Editorial Reading Canvas */}
       <PyramidalReader
+        subjectName={subject.name}
         question={currentQuestion}
         parsed={parsedQuestion}
         activeTokens={activeTokens}
         clueStyle={clueStyle}
+        currentTier={currentTier}
+        activeWordIndex={activeWordIdx}
         visibleWordCount={visibleWordCount}
+        isReady={phase === 'ready'}
         isRevealed={phase === 'judged'}
         buzzIndex={buzzWordIndex}
+        ghostBot={ghostBot}
+        ghostHasBuzzed={ghostHasBuzzed}
         enableTts={settings.enableTtsModerator}
         onToggleTts={() => {
           const next = !settings.enableTtsModerator;
@@ -733,7 +817,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
         }}
       />
 
-      {/* Buzzer & Answer Controls */}
+      {/* Start / Buzzer / Answer Controls */}
       <BuzzerControls
         phase={phase}
         currentTier={currentTier}
@@ -751,6 +835,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
         pointsAwarded={pointsAwarded}
         xpSummaryText={xpSummaryText}
         ghostOutcomeMessage={ghostOutcomeMessage}
+        onStartQuestion={startQuestionStream}
         onBuzz={handleBuzz}
         onPass={handlePass}
         onSubmitAnswer={handleSubmitAnswer}
@@ -759,6 +844,214 @@ export const GameArena: React.FC<GameArenaProps> = ({
         onNextQuestion={handleNextQuestion}
       />
 
+      {/* Session Options Slide-Over */}
+      {isOptionsOpen && (
+        <div
+          className="fixed inset-0 z-50 flex justify-end bg-stone-950/25 backdrop-blur-[2px]"
+          onClick={() => setIsOptionsOpen(false)}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="flex h-full w-full max-w-sm flex-col justify-between overflow-y-auto border-l border-stone-200 bg-[#FAF9F6] p-6 shadow-xl"
+          >
+            <div className="space-y-6">
+              <div className="flex items-center justify-between border-b border-stone-200 pb-4">
+                <h2 className="font-serif text-xl font-medium text-stone-900">
+                  Study Options
+                </h2>
+                <button
+                  type="button"
+                  onClick={() => setIsOptionsOpen(false)}
+                  aria-label="Close options"
+                  className="rounded-lg p-1.5 text-stone-400 hover:bg-stone-200/60 hover:text-stone-800"
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
+
+              {/* Enrolled Subject Switcher */}
+              <div className="space-y-2">
+                <div className="flex items-center justify-between">
+                  <label className="text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                    Enrolled Subject
+                  </label>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsOptionsOpen(false);
+                      onOpenEnrollModal();
+                    }}
+                    className="text-xs font-medium text-[#2F5D50] hover:underline"
+                  >
+                    Manage subjects
+                  </button>
+                </div>
+                <select
+                  aria-label="Enrolled Subject"
+                  value={activeSubjectId}
+                  onChange={(e) => onSelectSubjectId(e.target.value)}
+                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                >
+                  {enrolledSubjects.length > 1 && (
+                    <option value="ALL_ENROLLED">
+                      All Enrolled ({enrolledSubjects.length})
+                    </option>
+                  )}
+                  {enrolledSubjects.map((subj) => (
+                    <option key={subj.id} value={subj.id}>
+                      {subj.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* Clue Style */}
+              <div className="space-y-2">
+                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                  Clue Style
+                </label>
+                <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-stone-200 bg-white p-1">
+                  <button
+                    type="button"
+                    onClick={() => handleClueStyleChange('bronze-only')}
+                    className={`rounded-lg py-2 text-xs font-medium transition ${
+                      clueStyle === 'bronze-only'
+                        ? 'bg-[#2F5D50] text-white'
+                        : 'text-stone-600 hover:text-stone-900'
+                    }`}
+                  >
+                    Quick Clues
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleClueStyleChange('pyramidal')}
+                    className={`rounded-lg py-2 text-xs font-medium transition ${
+                      clueStyle === 'pyramidal'
+                        ? 'bg-[#2F5D50] text-white'
+                        : 'text-stone-600 hover:text-stone-900'
+                    }`}
+                  >
+                    Pyramidal
+                  </button>
+                </div>
+                <p className="text-[11px] leading-relaxed text-stone-400">
+                  {clueStyle === 'bronze-only'
+                    ? 'Shows only the final accessible clue — saved per subject.'
+                    : 'Progresses from harder early clues (Gold) to giveaway clues (Bronze).'}
+                </p>
+              </div>
+
+              {/* Category */}
+              <div className="space-y-1.5">
+                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                  Topic
+                </label>
+                <select
+                  aria-label="Topic"
+                  value={selectedCategory}
+                  onChange={(e) => {
+                    setSelectedCategory(e.target.value);
+                    autoStartNextRef.current = false;
+                    setCurrentDeckIndex(0);
+                    resetToReady();
+                  }}
+                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                >
+                  <option value="ALL">All Topics</option>
+                  {subject.categories.map((cat) => (
+                    <option key={cat} value={cat}>
+                      {cat}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* Session Format */}
+              <div className="space-y-1.5">
+                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                  Session Mode
+                </label>
+                <select
+                  aria-label="Game Mode"
+                  value={gameMode}
+                  onChange={(e) => {
+                    const nextMode = e.target.value as ArenaGameMode;
+                    setGameMode(nextMode);
+                    if (nextMode !== 'vault-review') {
+                      onClearVaultQueue();
+                    }
+                    autoStartNextRef.current = false;
+                    resetToReady();
+                  }}
+                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                >
+                  <option value="race-to-5">Race to 5 (5-point round)</option>
+                  <option value="free-play">Endless Practice</option>
+                  {vaultQueueIds && vaultQueueIds.length > 0 && (
+                    <option value="vault-review">
+                      Review Queue ({vaultQueueIds.length})
+                    </option>
+                  )}
+                </select>
+              </div>
+
+              {/* Practice Pace / Opponent */}
+              <div className="space-y-1.5">
+                <label className="block text-xs font-medium uppercase tracking-[0.06em] text-stone-500">
+                  Practice Opponent
+                </label>
+                <select
+                  aria-label="Opponent"
+                  value={selectedGhostId}
+                  onChange={(e) => setSelectedGhostId(e.target.value)}
+                  className="w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-stone-800 focus:border-[#2F5D50] focus:outline-none"
+                >
+                  {GHOST_BOTS.map((bot) => (
+                    <option key={bot.id} value={bot.id}>
+                      {bot.name} — {bot.title}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* Reading Speed */}
+              <div className="space-y-2 border-t border-stone-200 pt-5">
+                <div className="flex justify-between text-xs text-stone-600">
+                  <span className="font-medium uppercase tracking-[0.06em] text-stone-500">
+                    Reading Pace
+                  </span>
+                  <span className="font-mono text-stone-500">
+                    {settings.readingSpeedWpm} WPM
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min={100}
+                  max={260}
+                  step={5}
+                  value={settings.readingSpeedWpm}
+                  onChange={(e) =>
+                    onUpdateSettings({
+                      ...settings,
+                      readingSpeedWpm: Number(e.target.value),
+                    })
+                  }
+                  className="w-full accent-[#2F5D50]"
+                />
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setIsOptionsOpen(false)}
+              className="mt-8 w-full rounded-xl bg-stone-900 py-2.5 text-sm font-medium text-[#FAF9F6] transition hover:bg-stone-800"
+            >
+              Done
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Learn More Drawer */}
       <BountyDrawer
         isOpen={isBountyOpen}
@@ -766,51 +1059,45 @@ export const GameArena: React.FC<GameArenaProps> = ({
         question={currentQuestion}
       />
 
-      {/* Race to 5 Victory Modal */}
+      {/* Calm Round Completion Summary */}
       {roundCapCelebration && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-md">
-          <div className="w-full max-w-md rounded-3xl border border-amber-400 bg-slate-900 p-6 text-center shadow-2xl space-y-5">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-400 text-3xl text-slate-950">
-              🏆
-            </div>
-
-            <div className="space-y-1">
-              <h2 className="font-display text-2xl font-extrabold text-white">
-                5 Points Reached in {roundCapCelebration.questionsUsed} Questions!
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/25 p-4 backdrop-blur-[2px]">
+          <div className="w-full max-w-sm rounded-2xl border border-stone-200 bg-white p-7 text-center shadow-xl space-y-6">
+            <div className="space-y-2">
+              <div className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#2F5D50]">
+                Round complete
+              </div>
+              <h2 className="font-serif text-2xl font-medium text-stone-900">
+                5 correct in {roundCapCelebration.questionsUsed} questions
               </h2>
-              <p className="text-sm text-slate-300">
+              <p className="text-sm text-stone-500">
                 {roundCapCelebration.questionsUsed <= 8
-                  ? 'Incredible speed! You earned the maximum 5-Star bonus!'
-                  : 'Great round! Keep practicing to cap out even earlier.'}
+                  ? 'Sharp pacing — you reached 5 points early.'
+                  : 'Steady round. Ready for the next set whenever you are.'}
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 rounded-2xl border border-slate-800 bg-slate-950 p-4">
+            <div className="grid grid-cols-2 divide-x divide-stone-200 rounded-xl border border-stone-200 bg-[#FAF9F6] py-3.5">
               <div>
-                <div className="text-xs text-slate-400">Bonus Stars</div>
-                <div className="font-display text-2xl font-extrabold text-yellow-400">
-                  +{roundCapCelebration.bonusStarsEarned} ★
+                <div className="text-[11px] text-stone-400">Bonus stars</div>
+                <div className="mt-0.5 font-mono text-lg font-medium text-stone-900">
+                  +{roundCapCelebration.bonusStarsEarned}
                 </div>
               </div>
               <div>
-                <div className="text-xs text-slate-400">Points Earned</div>
-                <div className="font-display text-2xl font-extrabold text-amber-400">
-                  +{roundCapCelebration.totalPoints} pts
+                <div className="text-[11px] text-stone-400">Points</div>
+                <div className="mt-0.5 font-mono text-lg font-medium text-stone-900">
+                  +{roundCapCelebration.totalPoints}
                 </div>
               </div>
             </div>
 
             <button
-              onClick={() => {
-                setRoundCapCelebration(null);
-                setRoundQuestionNumber(1);
-                setRoundCorrectCount(0);
-                setRoundPointsEarned(0);
-                setCurrentDeckIndex((prev) => prev + 1);
-              }}
-              className="w-full rounded-xl bg-amber-400 py-3 font-display text-base font-extrabold text-slate-950 hover:bg-amber-300"
+              type="button"
+              onClick={handleNextQuestion}
+              className="w-full rounded-xl bg-stone-900 py-3 text-sm font-medium text-[#FAF9F6] transition hover:bg-stone-800"
             >
-              Play Another Round
+              Start next round
             </button>
           </div>
         </div>
