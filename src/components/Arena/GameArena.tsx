@@ -64,6 +64,51 @@ export function getBonusStarsForQuestionCount(questionNum: number): number {
   return 2;
 }
 
+function createRandomSeed(): number {
+  if (
+    typeof crypto !== 'undefined' &&
+    typeof crypto.getRandomValues === 'function'
+  ) {
+    const arr = new Uint32Array(1);
+    crypto.getRandomValues(arr);
+    return arr[0] || 1;
+  }
+  return ((Math.floor(Math.random() * 0xffffffff) ^ Date.now()) >>> 0) || 1;
+}
+
+function hashIdWithSeed(id: string, seed: number): number {
+  let h = (2166136261 ^ seed) >>> 0;
+  for (let i = 0; i < id.length; i++) {
+    h ^= id.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  // Murmur3 fmix32 avalanche so sequential IDs scatter uniformly across seeds
+  h ^= h >>> 16;
+  h = Math.imul(h, 0x85ebca6b) >>> 0;
+  h ^= h >>> 13;
+  h = Math.imul(h, 0xc2b2ae35) >>> 0;
+  h ^= h >>> 16;
+  return h >>> 0;
+}
+
+function shuffleDeckWithSeed(
+  deck: TossupQuestion[],
+  seed: number,
+  avoidFirstId?: string | null
+): TossupQuestion[] {
+  if (deck.length <= 1) return deck;
+  const ordered = [...deck].sort((a, b) => {
+    const ha = hashIdWithSeed(a.id, seed);
+    const hb = hashIdWithSeed(b.id, seed);
+    return ha !== hb ? ha - hb : a.id.localeCompare(b.id);
+  });
+  if (avoidFirstId && ordered.length > 1 && ordered[0].id === avoidFirstId) {
+    const first = ordered.shift()!;
+    ordered.push(first);
+  }
+  return ordered;
+}
+
 export const GameArena: React.FC<GameArenaProps> = ({
   subject,
   subjects,
@@ -106,6 +151,13 @@ export const GameArena: React.FC<GameArenaProps> = ({
     totalPoints: number;
   } | null>(null);
 
+  // Random seed for deterministic per-session / per-round deck shuffling
+  const [shuffleSeed, setShuffleSeed] = useState<number>(() =>
+    createRandomSeed()
+  );
+  const [pinnedQuestionId, setPinnedQuestionId] = useState<string | null>(null);
+  const avoidFirstIdRef = useRef<string | null>(null);
+
   // Explicit user-initiated "Next" streams immediately; page load / subject switch waits in 'ready'
   const autoStartNextRef = useRef<boolean>(false);
 
@@ -113,6 +165,8 @@ export const GameArena: React.FC<GameArenaProps> = ({
     if (vaultQueueIds && vaultQueueIds.length > 0) {
       setGameMode('vault-review');
       autoStartNextRef.current = false;
+      setPinnedQuestionId(null);
+      setShuffleSeed(createRandomSeed());
       setCurrentDeckIndex(0);
     }
   }, [vaultQueueIds]);
@@ -126,6 +180,9 @@ export const GameArena: React.FC<GameArenaProps> = ({
     }
     setSelectedCategory('ALL');
     autoStartNextRef.current = false;
+    setPinnedQuestionId(null);
+    avoidFirstIdRef.current = null;
+    setShuffleSeed(createRandomSeed());
     setCurrentDeckIndex(0);
     setPhase('ready');
     stopTossupSpeech();
@@ -133,28 +190,37 @@ export const GameArena: React.FC<GameArenaProps> = ({
   }, [activeSubjectId]);
 
   const activeDeck = useMemo(() => {
+    let baseDeck: TossupQuestion[];
+
     if (gameMode === 'vault-review' && vaultQueueIds && vaultQueueIds.length > 0) {
       const vaultSet = new Set(vaultQueueIds);
       const matched = questions.filter((q) => vaultSet.has(q.id));
-      if (matched.length > 0) return matched;
-    }
-
-    let bySubject: TossupQuestion[];
-    if (activeSubjectId === 'ALL_ENROLLED') {
-      const enrolledSet = new Set(profile.enrolledSubjectIds);
-      bySubject =
-        enrolledSet.size > 0
-          ? questions.filter((q) => enrolledSet.has(q.subjectId))
-          : questions;
+      baseDeck = matched.length > 0 ? matched : questions;
     } else {
-      bySubject = questions.filter((q) => q.subjectId === activeSubjectId);
+      let bySubject: TossupQuestion[];
+      if (activeSubjectId === 'ALL_ENROLLED') {
+        const enrolledSet = new Set(profile.enrolledSubjectIds);
+        bySubject =
+          enrolledSet.size > 0
+            ? questions.filter((q) => enrolledSet.has(q.subjectId))
+            : questions;
+      } else {
+        bySubject = questions.filter((q) => q.subjectId === activeSubjectId);
+      }
+
+      const byCategory =
+        selectedCategory === 'ALL'
+          ? bySubject
+          : bySubject.filter((q) => q.category === selectedCategory);
+      baseDeck =
+        byCategory.length > 0
+          ? byCategory
+          : bySubject.length > 0
+          ? bySubject
+          : questions;
     }
 
-    const byCategory =
-      selectedCategory === 'ALL'
-        ? bySubject
-        : bySubject.filter((q) => q.category === selectedCategory);
-    return byCategory.length > 0 ? byCategory : bySubject.length > 0 ? bySubject : questions;
+    return shuffleDeckWithSeed(baseDeck, shuffleSeed, avoidFirstIdRef.current);
   }, [
     questions,
     activeSubjectId,
@@ -162,11 +228,16 @@ export const GameArena: React.FC<GameArenaProps> = ({
     selectedCategory,
     gameMode,
     vaultQueueIds,
+    shuffleSeed,
   ]);
 
   const [currentDeckIndex, setCurrentDeckIndex] = useState<number>(0);
-  const currentQuestion =
+  const indexedQuestion =
     activeDeck[currentDeckIndex % Math.max(1, activeDeck.length)] || questions[0];
+  const currentQuestion =
+    (pinnedQuestionId &&
+      activeDeck.find((q) => q.id === pinnedQuestionId)) ||
+    indexedQuestion;
 
   const parsedQuestion = useMemo(
     () => parseTossupQuestion(currentQuestion),
@@ -232,6 +303,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
   const resetToReady = useCallback(() => {
     voiceInput.stopListening();
     stopTossupSpeech();
+    setPinnedQuestionId(null);
     setPhase('ready');
     setVisibleWordCount(0);
     setBuzzWordIndex(null);
@@ -250,6 +322,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
   const startQuestionStream = useCallback(() => {
     voiceInput.stopListening();
     stopTossupSpeech();
+    setPinnedQuestionId(currentQuestion.id);
     setPhase('streaming');
     setVisibleWordCount(1);
     setBuzzWordIndex(null);
@@ -273,6 +346,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
       speakTossupText(textToRead, settings.readingSpeedWpm, true);
     }
   }, [
+    currentQuestion.id,
     settings.answerTimerSeconds,
     settings.enableTtsModerator,
     settings.readingSpeedWpm,
@@ -292,7 +366,7 @@ export const GameArena: React.FC<GameArenaProps> = ({
       voiceInput.stopListening();
       stopTossupSpeech();
     };
-  }, [currentQuestion.id, clueStyle, startQuestionStream, resetToReady]);
+  }, [currentQuestion.id, clueStyle, shuffleSeed, startQuestionStream, resetToReady]);
 
   // Word-by-word streaming (pauses gently while Options panel is open)
   useEffect(() => {
@@ -587,19 +661,35 @@ export const GameArena: React.FC<GameArenaProps> = ({
   }, [phase, userAnswer, handleSubmitAnswer]);
 
   const handleNextQuestion = useCallback(() => {
+    let startingNewRound = false;
     if (gameMode === 'race-to-5') {
       if (roundQuestionNumber >= 30 || roundCorrectCount >= 5) {
         setRoundQuestionNumber(1);
         setRoundCorrectCount(0);
         setRoundPointsEarned(0);
         setRoundCapCelebration(null);
+        startingNewRound = true;
       } else {
         setRoundQuestionNumber((prev) => prev + 1);
       }
     }
     autoStartNextRef.current = true;
-    setCurrentDeckIndex((prev) => prev + 1);
-  }, [gameMode, roundQuestionNumber, roundCorrectCount]);
+    setPinnedQuestionId(null);
+    if (startingNewRound || currentDeckIndex + 1 >= activeDeck.length) {
+      avoidFirstIdRef.current = currentQuestion?.id ?? null;
+      setShuffleSeed(createRandomSeed());
+      setCurrentDeckIndex(0);
+    } else {
+      setCurrentDeckIndex((prev) => prev + 1);
+    }
+  }, [
+    gameMode,
+    roundQuestionNumber,
+    roundCorrectCount,
+    currentDeckIndex,
+    activeDeck.length,
+    currentQuestion?.id,
+  ]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -769,11 +859,13 @@ export const GameArena: React.FC<GameArenaProps> = ({
                   setRoundPointsEarned(0);
                   setRoundCapCelebration(null);
                   autoStartNextRef.current = false;
-                  setCurrentDeckIndex((prev) => prev + 1);
+                  avoidFirstIdRef.current = currentQuestion?.id ?? null;
+                  setShuffleSeed(createRandomSeed());
+                  setCurrentDeckIndex(0);
                   resetToReady();
                 }}
-                title="Reset round"
-                aria-label="Reset round"
+                title="Reset round & shuffle"
+                aria-label="Reset round and shuffle"
                 className="rounded p-1 text-stone-400 transition hover:bg-stone-200/60 hover:text-stone-700"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
@@ -952,6 +1044,9 @@ export const GameArena: React.FC<GameArenaProps> = ({
                   onChange={(e) => {
                     setSelectedCategory(e.target.value);
                     autoStartNextRef.current = false;
+                    setPinnedQuestionId(null);
+                    avoidFirstIdRef.current = null;
+                    setShuffleSeed(createRandomSeed());
                     setCurrentDeckIndex(0);
                     resetToReady();
                   }}
