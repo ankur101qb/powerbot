@@ -1,0 +1,1882 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "msnct-2026-geography",
+  "title": "2026 MSNCT Complete — Geography",
+  "description": "Pyramidal geography tossups from all 24 packets plus Prelims and Playoffs Extra Questions of the 2026 NAQT Middle School National Championship Tournament.",
+  "author": "Coach",
+  "subject": {
+    "id": "geography",
+    "name": "Geography",
+    "shortName": "Geography",
+    "categories": [
+      "World Geography",
+      "Physical Geography",
+      "Capitals & Landmarks"
+    ]
+  },
+  "questions": [
+    {
+      "id": "msnct26-p1-t09",
+      "category": "Capitals & Landmarks",
+      "answer": "St. Louis",
+      "acceptable": [
+        "Saint Louis",
+        "St. Louis, Missouri",
+        "Saint Louis, Missouri",
+        "St Louis",
+        "St Louis Missouri"
+      ],
+      "clues": {
+        "gold": "This Midwestern city's botanical garden, founded in 1859, is one of the oldest continuously operating botanical gardens in the United States.",
+        "silver": "The historic Eads Bridge crosses the Mississippi River in this Missouri city, which is home to a catenary-shaped stainless steel monument designed by architect Eero Saarinen.",
+        "bronze": "For 10 points, name this Missouri city on the Mississippi River that is home to the Gateway Arch."
+      },
+      "explainer": {
+        "summary": "St. Louis sits on the western bank of the Mississippi River in Missouri and served as a major starting point for westward U.S. expeditions, commemorated by the 630-foot-tall Gateway Arch.",
+        "funFact": "The Gateway Arch is exactly as wide at its base as it is tall—630 feet—making it the tallest monument in the United States.",
+        "articleTitle": "St. Louis — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/St._Louis",
+        "videoTitle": "How the Gateway Arch in St. Louis Was Built",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "St Louis Gateway Arch history and engineering for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t14",
+      "category": "World Geography",
+      "answer": "The Netherlands",
+      "acceptable": [
+        "Netherlands",
+        "Holland",
+        "Kingdom of the Netherlands",
+        "Koninkrijk der Nederlanden"
+      ],
+      "clues": {
+        "gold": "This European nation's Caribbean 'public bodies,' known as the BES islands, include the volcanic island of Saba.",
+        "silver": "Its kingdom also includes the Caribbean 'ABC Islands' of Aruba, Bonaire, and Curaçao.",
+        "bronze": "For 10 points, name this low-lying Western European country whose capital is Amsterdam."
+      },
+      "explainer": {
+        "summary": "The Netherlands is a Western European country famous for its canals, windmills, and land reclaimed from the sea, while its broader kingdom also includes six islands in the Caribbean.",
+        "funFact": "Although Amsterdam is the official capital of the Netherlands, the national government and parliament actually meet in The Hague.",
+        "articleTitle": "Netherlands — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Netherlands",
+        "videoTitle": "Geography of the Netherlands Explained",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Netherlands geography Amsterdam Caribbean islands for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t02",
+      "category": "World Geography",
+      "answer": "Vietnam",
+      "acceptable": [
+        "Viet Nam",
+        "Socialist Republic of Vietnam",
+        "Cộng Hòa Xã Hội Chủ Nghĩa Việt Nam"
+      ],
+      "clues": {
+        "gold": "This country's Perfume River flows past its former imperial capital. This country's current capital lies west of Haiphong near the Gulf of Tonkin.",
+        "silver": "This country's most populous city was once called Saigon.",
+        "bronze": "For 10 points, what Southeast Asian country contains Hanoi and Ho Chi Minh City?"
+      },
+      "explainer": {
+        "summary": "Vietnam is a Southeast Asian nation stretching along the South China Sea, with its capital at Hanoi in the north and its largest city, Ho Chi Minh City (formerly Saigon), in the south.",
+        "funFact": "The Perfume River in Huế got its name because aromatic blossoms from upstream orchards drop into the water each autumn.",
+        "articleTitle": "Vietnam",
+        "articleUrl": "https://en.wikipedia.org/wiki/Vietnam",
+        "videoTitle": "Geography Now! Vietnam",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Vietnam geography Hanoi Ho Chi Minh City for kids"
+      }
+    },
+    {
+      "id": "msnct26-p02-t09",
+      "category": "Capitals & Landmarks",
+      "answer": "Atlanta",
+      "acceptable": [
+        "Atlanta, Georgia",
+        "Atlanta Compromise"
+      ],
+      "clues": {
+        "gold": "In this city, Richard Jewell was wrongly blamed for a 1996 bombing.",
+        "silver": "Margaret Mitchell, who wrote Gone with the Wind, was born in this city, which names a \"compromise\" put forth by Booker T. Washington.",
+        "bronze": "For 10 points, what capital of Georgia is home to the World of Coca-Cola and the Peachtree Center?"
+      },
+      "explainer": {
+        "summary": "Atlanta is the capital and most populous city of Georgia, known for hosting the 1996 Summer Olympics, being the headquarters of Coca-Cola, and serving as a central hub of the American Civil Rights Movement.",
+        "funFact": "Atlanta originally grew as a railroad terminus and was briefly named \"Terminus\" and \"Marthasville\" before taking its modern name in 1845.",
+        "articleTitle": "Atlanta",
+        "articleUrl": "https://en.wikipedia.org/wiki/Atlanta",
+        "videoTitle": "History of Atlanta",
+        "videoChannel": "Geography By Geoff",
+        "videoSearchQuery": "Atlanta Georgia facts history landmarks for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t15",
+      "category": "World Geography",
+      "answer": "Kenya",
+      "acceptable": [
+        "Republic of Kenya",
+        "Jamhuri ya Kenya",
+        "Mount Kenya"
+      ],
+      "clues": {
+        "gold": "This country's capital, which is nicknamed the \"Green City in the Sun,\" is the only national capital with its own national park.",
+        "silver": "This country's namesake mountain is sacred to the Maasai and Kikuyu people and is the second tallest in Africa.",
+        "bronze": "For 10 points, what African country is governed from Nairobi?"
+      },
+      "explainer": {
+        "summary": "Kenya is an East African country crossed by the equator, famous for its capital Nairobi, its namesake mountain (Africa's second-highest peak after Kilimanjaro), and its rich wildlife reserves.",
+        "funFact": "In Nairobi National Park, you can spot wild giraffes, lions, and rhinos with downtown skyscrapers rising right in the background!",
+        "articleTitle": "Kenya",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kenya",
+        "videoTitle": "Geography Now! Kenya",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Kenya geography Nairobi Mount Kenya wildlife for kids"
+      }
+    },
+    {
+      "id": "msnct26-p02-t22",
+      "category": "World Geography",
+      "answer": "Virgin Islands",
+      "acceptable": [
+        "British Virgin Islands",
+        "U.S. Virgin Islands",
+        "US Virgin Islands",
+        "The Virgin Islands"
+      ],
+      "clues": {
+        "gold": "This archipelago's Beef Island is east of Tortola.",
+        "silver": "One part of this island group is governed from the town of Charlotte Amalie on Saint Thomas.",
+        "bronze": "For 10 points, what Caribbean island group, whose largest U.S.-controlled island is Saint Croix, is also partly controlled by Britain?"
+      },
+      "explainer": {
+        "summary": "The Virgin Islands form a Caribbean archipelago split politically between the United States (including Saint Thomas, Saint John, and Saint Croix) and the United Kingdom (including Tortola and Virgin Gorda).",
+        "funFact": "Even in the U.S. Virgin Islands, people drive on the left side of the road—a holdover from Danish colonial days before the U.S. bought the islands in 1917.",
+        "articleTitle": "Virgin Islands",
+        "articleUrl": "https://en.wikipedia.org/wiki/Virgin_Islands",
+        "videoTitle": "U.S. Virgin Islands Geography and History",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Virgin Islands Saint Thomas Saint Croix Tortola geography for kids"
+      }
+    },
+    {
+      "id": "msnct26-p02-t24",
+      "category": "World Geography",
+      "answer": "Sweden",
+      "acceptable": [
+        "Kingdom of Sweden",
+        "Konungariket Sverige"
+      ],
+      "clues": {
+        "gold": "Carl Mosander, a chemist from this country, isolated erbium and terbium, both named after its village of Ytterby.",
+        "silver": "A scientist from this country who invented gelignite left some of his fortune to fund a prestigious award in chemistry.",
+        "bronze": "For 10 points, name this home country of Alfred Nobel."
+      },
+      "explainer": {
+        "summary": "Sweden is a Nordic country with a rich history in chemistry: its tiny village of Ytterby gave its name to four chemical elements (yttrium, ytterbium, terbium, and erbium), and Swedish inventor Alfred Nobel established the Nobel Prizes.",
+        "funFact": "Ytterby holds the world record for the most elements named after a single place—all four were discovered in minerals mined from its local quarry!",
+        "articleTitle": "Sweden",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sweden",
+        "videoTitle": "Why Four Elements Are Named After One Swedish Village",
+        "videoChannel": "SciShow",
+        "videoSearchQuery": "Sweden Alfred Nobel Ytterby elements geography for kids"
+      }
+    },
+    {
+      "id": "msnct26-p03-t08",
+      "category": "World Geography",
+      "answer": "West Virginia",
+      "acceptable": [
+        "West Virginia",
+        "WV"
+      ],
+      "clues": {
+        "gold": "This state's highest lake is Spruce Knob Lake, which is in its Monongahela National Forest. In this state, the New and Gauley Rivers meet to form the Kanawha River.",
+        "silver": "This state lies north of the Shenandoah Valley.",
+        "bronze": "Harpers Ferry is in—for 10 points—what coal-rich state governed from Charleston?"
+      },
+      "explainer": {
+        "summary": "West Virginia is an Appalachian state governed from Charleston. Known as the Mountain State, it is famous for its coal mining heritage, forested mountain peaks, and the historic town of Harpers Ferry.",
+        "funFact": "West Virginia is the only state created by breaking away from a Confederate state (Virginia) during the U.S. Civil War, entering the Union in 1863.",
+        "articleTitle": "West Virginia",
+        "articleUrl": "https://en.wikipedia.org/wiki/West_Virginia",
+        "videoTitle": "Geography Now! West Virginia",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "West Virginia geography facts Charleston Harpers Ferry"
+      }
+    },
+    {
+      "id": "msnct26-p03-t16",
+      "category": "Capitals & Landmarks",
+      "answer": "Florence",
+      "acceptable": [
+        "Florence",
+        "Firenze"
+      ],
+      "clues": {
+        "gold": "In this city, an elevated covered walkway called the Vasari Corridor leads to the Palazzo Pitti.",
+        "silver": "This city's Ponte Vecchio bridge crosses the Arno River.",
+        "bronze": "Filippo Brunelleschi designed an octagonal dome for a cathedral in—for 10 points—what Italian city, the birthplace of the Renaissance?"
+      },
+      "explainer": {
+        "summary": "Florence (Firenze) is the capital of Italy's Tuscany region and is renowned as the birthplace of the Italian Renaissance. Its landmarks include the medieval Ponte Vecchio bridge across the Arno River and the cathedral dome engineered by Filippo Brunelleschi.",
+        "funFact": "The Vasari Corridor was built in just five months in 1565 so the ruling Medici family could walk privately between their palace and government offices.",
+        "articleTitle": "Florence",
+        "articleUrl": "https://en.wikipedia.org/wiki/Florence",
+        "videoTitle": "How Brunelleschi Built the Impossible Dome",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Florence Italy Renaissance Ponte Vecchio Brunelleschi dome"
+      }
+    },
+    {
+      "id": "msnct26-p03-t19",
+      "category": "Physical Geography",
+      "answer": "Ganges",
+      "acceptable": [
+        "Ganges",
+        "Ganges River",
+        "Ganga",
+        "Ganga River"
+      ],
+      "clues": {
+        "gold": "This river is dammed by the Farakka Barrage, a structure that helps divert its water to the Hooghly River.",
+        "silver": "One of this river's main tributaries, the Yamuna, flows past Agra and the Taj Mahal.",
+        "bronze": "For 10 points—what river that flows through Bangladesh and India is considered holy in Hindu tradition?"
+      },
+      "explainer": {
+        "summary": "The Ganges (or Ganga) flows over 1,500 miles from the Himalayas across northern India and Bangladesh into the Bay of Bengal. It is the most sacred river in Hinduism, revered as the goddess Ganga.",
+        "funFact": "Where the Ganges merges with the Brahmaputra River in Bangladesh, it forms the Sundarbans, the largest river delta on Earth.",
+        "articleTitle": "Ganges",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ganges",
+        "videoTitle": "The Ganges River Explained",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Ganges River India Bangladesh geography Hindu tradition"
+      }
+    },
+    {
+      "id": "msnct26-p03-t23",
+      "category": "World Geography",
+      "answer": "New York",
+      "acceptable": [
+        "New York",
+        "New York state",
+        "NY"
+      ],
+      "clues": {
+        "gold": "A prison in this state's city of Auburn, near Owasco Lake, was the site of the first U.S. execution by electric chair.",
+        "silver": "The southern tip of this state's Cayuga Lake is home to the Ivy League's Cornell University.",
+        "bronze": "The Finger Lakes are in—for 10 points—what state, whose cities include Buffalo?"
+      },
+      "explainer": {
+        "summary": "New York is a Northeastern and Mid-Atlantic U.S. state stretching from New York City and Long Island up to Lakes Erie and Ontario and the Finger Lakes region. Its major cities include New York City, Buffalo, Rochester, and its capital, Albany.",
+        "funFact": "The 11 long, narrow Finger Lakes in central New York were carved out by glaciers advancing and retreating during the last Ice Age.",
+        "articleTitle": "New York (state)",
+        "articleUrl": "https://en.wikipedia.org/wiki/New_York_(state)",
+        "videoTitle": "Geography Now! New York",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "New York state geography Finger Lakes Buffalo facts"
+      }
+    },
+    {
+      "id": "msnct26-p04-t03",
+      "category": "Physical Geography",
+      "answer": "Lake Superior",
+      "acceptable": [
+        "Lake Superior",
+        "Superior"
+      ],
+      "clues": {
+        "gold": "This lake extends into Agawa Bay, whose shores feature Ojibwe pictographs painted on cliffs.",
+        "silver": "The Canadian city of Thunder Bay is on this lake, which contains the Apostle Islands and Isle Royale.",
+        "bronze": "St. Marys River connects Lake Huron to—for 10 points—what largest of the Great Lakes?"
+      },
+      "explainer": {
+        "summary": "Lake Superior is the largest of the North American Great Lakes and the largest freshwater lake in the world by surface area. It borders Ontario in Canada as well as the U.S. states of Minnesota, Wisconsin, and Michigan, and drains into Lake Huron via the St. Marys River.",
+        "funFact": "Lake Superior holds about 10% of all the Earth's surface fresh water—enough to cover all of North and South America in a foot of water.",
+        "articleTitle": "Lake Superior",
+        "articleUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+        "videoTitle": "Lake Superior Facts and Geography",
+        "videoChannel": "SciShow",
+        "videoSearchQuery": "Lake Superior Great Lakes facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p04-t15",
+      "category": "World Geography",
+      "answer": "Sicily",
+      "acceptable": [
+        "Sicily",
+        "Sicilia"
+      ],
+      "clues": {
+        "gold": "A failed expedition named for this island was advocated for by the statesman Alcibiades.",
+        "silver": "The ancient philosopher Empedocles is said to have jumped into a volcano on this island.",
+        "bronze": "Syracuse, the birthplace of Archimedes, is on—for 10 points—what island separated by the Strait of Messina from Italy?"
+      },
+      "explainer": {
+        "summary": "Sicily is the largest island in the Mediterranean Sea and an autonomous region of Italy, separated from the Italian mainland by the narrow Strait of Messina. In antiquity it was a major Greek center, home to the city of Syracuse, the inventor Archimedes, and Europe's tallest active volcano, Mount Etna.",
+        "funFact": "Because of its triangular shape, the ancient Greeks called Sicily \"Trinacria,\" meaning \"three-pointed.\"",
+        "articleTitle": "Sicily",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sicily",
+        "videoTitle": "Sicily Geography and Ancient History",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Sicily Italy geography Mount Etna Syracuse for kids"
+      }
+    },
+    {
+      "id": "msnct26-p04-t18",
+      "category": "World Geography",
+      "answer": "Sri Lanka",
+      "acceptable": [
+        "Sri Lanka",
+        "Democratic Socialist Republic of Sri Lanka",
+        "Shri Lamka Prajatantrika Samajaya di Janarajaya",
+        "Ilankai Jananayaka Choshalichak Kutiyarachu"
+      ],
+      "clues": {
+        "gold": "The colonial-era name of this country denotes so-called \"true\" cinnamon, which originated there.",
+        "silver": "Broadly, this country has a Sinhalese-speaking south and a Tamil-speaking north.",
+        "bronze": "Colombo is the most populous city in—for 10 points—what island country, once called Ceylon, that lies south of India?"
+      },
+      "explainer": {
+        "summary": "Sri Lanka is a teardrop-shaped island nation in the Indian Ocean just southeast of India, known as Ceylon until 1972. Its two main linguistic groups are the Sinhalese and the Tamil, and it is world-famous for producing Ceylon tea and \"true\" cinnamon.",
+        "funFact": "Although Colombo is Sri Lanka's largest city and commercial hub, its official legislative capital is the nearby suburb of Sri Jayawardenepura Kotte.",
+        "articleTitle": "Sri Lanka",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sri_Lanka",
+        "videoTitle": "Sri Lanka Geography and Culture",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Sri Lanka geography Colombo Ceylon cinnamon for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t04",
+      "category": "World Geography",
+      "answer": "Kansas",
+      "acceptable": [
+        "KS"
+      ],
+      "clues": {
+        "gold": "This state is the site of the oldest army fort west of the Mississippi River, Fort Leavenworth.",
+        "silver": "This state's town of Lebanon is near the geographic center of the contiguous U.S.",
+        "bronze": "For 10 points, what U.S. state has its flagship university in Lawrence and Wichita as its most populous city?"
+      },
+      "explainer": {
+        "summary": "Kansas is a Midwestern Great Plains state nicknamed the Sunflower State; its largest city is Wichita, its capital is Topeka, and the University of Kansas is located in Lawrence.",
+        "funFact": "A stone monument just outside Lebanon, Kansas marks the geographic center of the 48 contiguous United States, calculated in 1918 by balancing a cardboard cutout of the country on a point.",
+        "articleTitle": "Kansas — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kansas",
+        "videoTitle": "Geography and History of Kansas",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Kansas geography Wichita Lawrence Fort Leavenworth for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t08",
+      "category": "World Geography",
+      "answer": "Oklahoma",
+      "acceptable": [
+        "OK"
+      ],
+      "clues": {
+        "gold": "In what is now this state, the Battle of the Washita River was fought in 1868 by troops led by George Custer.",
+        "silver": "The busiest commercial airport in this state is named for humorist Will Rogers.",
+        "bronze": "For 10 points, what U.S. state is governed by Kevin Stitt and includes the city of Tulsa?"
+      },
+      "explainer": {
+        "summary": "Oklahoma is a South Central U.S. state known as the Sooner State, with Oklahoma City as its capital and Tulsa as its second-largest city, and it is home to 39 federally recognized Native American tribes.",
+        "funFact": "The name 'Oklahoma' comes from two Choctaw words—okla (people) and humma (red)—and was proposed in 1866 by Choctaw Chief Allen Wright.",
+        "articleTitle": "Oklahoma — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Oklahoma",
+        "videoTitle": "Geography and History of Oklahoma",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Oklahoma geography history Tulsa Oklahoma City for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t16",
+      "category": "World Geography",
+      "answer": "Belgium",
+      "acceptable": [
+        "Kingdom of Belgium",
+        "Royaume de Belgique",
+        "Koninkrijk België",
+        "Koninkrijk Belgie"
+      ],
+      "clues": {
+        "gold": "A World's Fair held in this country produced a monument consisting of nine connected spheres, the Atomium.",
+        "silver": "The European Parliament meets in this country's Espace Léopold, which is named for one of its former kings.",
+        "bronze": "For 10 points, what Western European country has Brussels as its capital and has parts where Flemish is spoken?"
+      },
+      "explainer": {
+        "summary": "Belgium is a Western European country bordered by France, the Netherlands, Germany, and Luxembourg; its capital, Brussels, hosts major institutions of the European Union and NATO.",
+        "funFact": "The iconic Atomium in Brussels was built for the 1958 World's Fair to represent a single unit cell of an iron crystal magnified 165 billion times!",
+        "articleTitle": "Belgium — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Belgium",
+        "videoTitle": "Geography and Culture of Belgium",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Belgium geography Brussels Atomium Flemish Wallonia for students"
+      }
+    },
+    {
+      "id": "msnct26-p06-t08",
+      "category": "Physical Geography",
+      "answer": "Death Valley National Park",
+      "acceptable": [
+        "Death Valley"
+      ],
+      "clues": {
+        "gold": "In this national park, oxidized minerals produce colorful rock formations known as \"Artists Palette.\"",
+        "silver": "In 1913, at the town of Furnace Creek in this park, a temperature of 134 degrees was recorded.",
+        "bronze": "For 10 points, what national park in California and Nevada contains the lowest point in North America?"
+      },
+      "explainer": {
+        "summary": "Death Valley National Park straddles the border of California and Nevada and is famous for being the hottest, driest, and lowest national park in the United States, with Badwater Basin sitting 282 feet below sea level.",
+        "funFact": "Even though it averages less than two inches of rain per year, rare heavy rainfall can trigger a \"superbloom\" that blankets the desert floor in colorful wildflowers.",
+        "articleTitle": "Death Valley National Park",
+        "articleUrl": "https://en.wikipedia.org/wiki/Death_Valley_National_Park",
+        "videoTitle": "Exploring Death Valley National Park",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Death Valley National Park lowest point hottest place geography"
+      }
+    },
+    {
+      "id": "msnct26-p06-t16",
+      "category": "Capitals & Landmarks",
+      "answer": "Delaware",
+      "acceptable": [
+        "DE"
+      ],
+      "clues": {
+        "gold": "This state's oldest town, Lewes, lies at the southern end of a popular ferry route.",
+        "silver": "This state was once led by Caesar Rodney, the horseman depicted on its state quarter.",
+        "bronze": "As a senator, Joe Biden served—for 10 points—what state whose most populous city is Wilmington and whose capital is Dover?"
+      },
+      "explainer": {
+        "summary": "Delaware is a Mid-Atlantic U.S. state whose capital is Dover and largest city is Wilmington; it was represented in the U.S. Senate by Joe Biden for 36 years.",
+        "funFact": "Delaware is nicknamed \"The First State\" because on December 7, 1787, it became the very first state to ratify the United States Constitution.",
+        "articleTitle": "Delaware",
+        "articleUrl": "https://en.wikipedia.org/wiki/Delaware",
+        "videoTitle": "Delaware State Geography and Facts",
+        "videoChannel": "National Geographic Kids",
+        "videoSearchQuery": "Delaware state geography capital Dover Wilmington facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p06-t19",
+      "category": "World Geography",
+      "answer": "Indian Ocean",
+      "acceptable": [
+        "Indian"
+      ],
+      "clues": {
+        "gold": "This body of water contains the Chagos Archipelago, whose only inhabited island is Diego Garcia. Other archipelagos in this body of water include the Comoros and the Seychelles.",
+        "silver": "Mombasa and Dar es Salaam are cities on this body of water's Swahili Coast.",
+        "bronze": "For 10 points, what ocean is east of Africa?"
+      },
+      "explainer": {
+        "summary": "The Indian Ocean is the world's third-largest ocean, bounded by Africa to the west, Asia to the north, and Australia to the east, and dotted with island nations like the Seychelles, Comoros, and Maldives.",
+        "funFact": "For over a thousand years, sailors used the predictable reversing monsoon winds of the Indian Ocean to trade spices, gold, and textiles between East Africa, Arabia, and India.",
+        "articleTitle": "Indian Ocean",
+        "articleUrl": "https://en.wikipedia.org/wiki/Indian_Ocean",
+        "videoTitle": "The Indian Ocean Trade Network and Geography",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Indian Ocean geography islands Swahili Coast for kids"
+      }
+    },
+    {
+      "id": "msnct26-p06-t23",
+      "category": "World Geography",
+      "answer": "Tibet",
+      "acceptable": [
+        "Tibet Autonomous Region",
+        "Bod",
+        "Xizang",
+        "Xizang Autonomous Region"
+      ],
+      "clues": {
+        "gold": "This region provides the usual English name for an antelope called the chiru.",
+        "silver": "Until 1959 the leader of this region lived in the Potala Palace in the city of Lhasa, which now serves as its capital.",
+        "bronze": "For 10 points, what mountainous region now controlled by China was once led by the Dalai Lama?"
+      },
+      "explainer": {
+        "summary": "Tibet is a high-altitude region on the Tibetan Plateau in East Asia, centered on its capital Lhasa and historically governed by the Dalai Lama before coming under the control of the People's Republic of China.",
+        "funFact": "Often called the \"Roof of the World,\" the Tibetan Plateau has an average elevation of over 14,000 feet and borders the Himalayas, including Mount Everest.",
+        "articleTitle": "Tibet",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tibet",
+        "videoTitle": "Geography of Tibet and the Himalayas",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Tibet Lhasa Potala Palace geography for kids"
+      }
+    },
+    {
+      "id": "msnct26-p07-t06",
+      "category": "Capitals & Landmarks",
+      "answer": "Dublin",
+      "acceptable": [
+        "Dublin",
+        "Baile Átha Cliath",
+        "Baile Atha Cliath"
+      ],
+      "clues": {
+        "gold": "This city's name references a dark tidal pool formed where the River Poddle enters the River Liffey.",
+        "silver": "The library of this city's Trinity College houses the 9th-century Book of Kells.",
+        "bronze": "St. James's Gate was the site of the original Guinness brewery in—for 10 points—what capital of Ireland?"
+      },
+      "explainer": {
+        "summary": "Dublin is the capital and largest city of Ireland, located at the mouth of the River Liffey. Its English name comes from the Irish \"Dubh Linn\" (black pool), while its modern Irish name, Baile Átha Cliath, means \"town of the hurdled ford.\"",
+        "funFact": "In 1759, Arthur Guinness signed a 9,000-year lease on the St. James's Gate brewery in Dublin for just £45 per year.",
+        "articleTitle": "Dublin",
+        "articleUrl": "https://en.wikipedia.org/wiki/Dublin",
+        "videoTitle": "Geography Now! Ireland and Dublin",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Dublin Ireland history landmarks River Liffey Book of Kells"
+      }
+    },
+    {
+      "id": "msnct26-p07-t10",
+      "category": "Physical Geography",
+      "answer": "Tundra",
+      "acceptable": [
+        "Tundra",
+        "Tundras",
+        "Arctic tundra",
+        "Arctic tundras"
+      ],
+      "clues": {
+        "gold": "This biome contains large conical hills called pingos, many of which are collapsing due to climate change.",
+        "silver": "Low-growing plants such as mosses and lichens dominate the flora of this biome, as it lacks trees.",
+        "bronze": "Permafrost covers the ground of—for 10 points—what biome that is colder than the taiga?"
+      },
+      "explainer": {
+        "summary": "The Arctic tundra is a frigid, treeless biome found across the northernmost regions of North America, Europe, and Asia. Its permanently frozen subsoil—permafrost—prevents deep tree roots from growing, leaving mosses, lichens, and low shrubs to dominate the landscape.",
+        "funFact": "The word \"tundra\" comes from a Kildin Sámi word meaning \"uplands\" or \"treeless mountain tract,\" and pingos are earth-covered mounds with giant cores of ice inside.",
+        "articleTitle": "Tundra",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tundra",
+        "videoTitle": "Biomes of the World: The Tundra",
+        "videoChannel": "FreeSchool",
+        "videoSearchQuery": "Arctic tundra biome permafrost pingos explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p07-t18",
+      "category": "World Geography",
+      "answer": "Mongolia",
+      "acceptable": [
+        "Mongolia",
+        "Mongol Uls"
+      ],
+      "clues": {
+        "gold": "Most of this country's fresh water is in Lake Khövsgöl, which is drained by a tributary of the Selenga River.",
+        "silver": "This country's Flaming Cliffs, which were the site of the first discovered dinosaur eggs, are in the Gobi Desert.",
+        "bronze": "For 10 points, name this landlocked country whose capital is Ulaanbaatar."
+      },
+      "explainer": {
+        "summary": "Mongolia is a vast, landlocked East Asian country bordered by Russia and China, known for its grassy steppes, the Gobi Desert, and nomadic herding traditions. Its capital, Ulaanbaatar, is home to nearly half of the country's population.",
+        "funFact": "Mongolia is the most sparsely populated sovereign nation in the world, and in the 1920s paleontologist Roy Chapman Andrews discovered the first scientifically recognized dinosaur eggs at its Gobi Desert Flaming Cliffs.",
+        "articleTitle": "Mongolia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mongolia",
+        "videoTitle": "Geography Now! Mongolia",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Mongolia geography Gobi Desert Ulaanbaatar Flaming Cliffs"
+      }
+    },
+    {
+      "id": "msnct26-p08-t03",
+      "category": "World Geography",
+      "answer": "Brazil",
+      "acceptable": [
+        "Brazil",
+        "Federative Republic of Brazil",
+        "República Federativa do Brasil",
+        "Brasil"
+      ],
+      "clues": {
+        "gold": "This country's state of Bahia contains its first colonial capital of Salvador.",
+        "silver": "This country's most populous city is served by the port of Santos and is the most populous city in the Southern Hemisphere.",
+        "bronze": "For 10 points, cities in what South American country include São Paulo and Rio de Janeiro?"
+      },
+      "explainer": {
+        "summary": "Brazil is the largest country in South America by both area and population, with Portuguese as its official language. Its capital is Brasília, while São Paulo is the largest city in the Southern Hemisphere and Rio de Janeiro is famous for its harbor and Carnival.",
+        "funFact": "Brazil borders every South American country except Chile and Ecuador, and it contains about 60 percent of the Amazon rainforest.",
+        "articleTitle": "Brazil - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Brazil",
+        "videoTitle": "Geography of Brazil",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Brazil geography São Paulo Rio de Janeiro for kids"
+      }
+    },
+    {
+      "id": "msnct26-p08-t08",
+      "category": "World Geography",
+      "answer": "Liberia",
+      "acceptable": [
+        "Liberia",
+        "Republic of Liberia"
+      ],
+      "clues": {
+        "gold": "This country's town of Harbel was founded by Firestone as a rubber production hub.",
+        "silver": "This country was formerly led by soccer player George Weah, who succeeded Ellen Johnson Sirleaf in 2018.",
+        "bronze": "For 10 points, the American Colonization Society founded what African country governed from Monrovia?"
+      },
+      "explainer": {
+        "summary": "Liberia is a West African country founded in the 1820s by the American Colonization Society as a settlement for freed African Americans, declaring independence in 1847. Its capital, Monrovia, is named after U.S. President James Monroe, and in 2006 Ellen Johnson Sirleaf became Africa's first elected female head of state there.",
+        "funFact": "Liberia's national flag closely resembles the U.S. flag, featuring red and white stripes and a single white star on a blue square.",
+        "articleTitle": "Liberia - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Liberia",
+        "videoTitle": "Geography and History of Liberia",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Liberia Monrovia history and geography for students"
+      }
+    },
+    {
+      "id": "msnct26-p08-t16",
+      "category": "Capitals & Landmarks",
+      "answer": "South Dakota",
+      "acceptable": [
+        "South Dakota",
+        "SD"
+      ],
+      "clues": {
+        "gold": "This state contains Buffalo Gap National Grassland, where the endangered black-footed ferret has been reintroduced to the wild.",
+        "silver": "Large bronze statues of U.S. presidents are in this state's Rapid City, which is near Badlands National Park.",
+        "bronze": "For 10 points, Mount Rushmore is in what Great Plains state?"
+      },
+      "explainer": {
+        "summary": "South Dakota is a Great Plains state in the north-central United States whose capital is Pierre. Its Black Hills region is home to Mount Rushmore National Memorial, Crazy Horse Memorial, and nearby Badlands National Park.",
+        "funFact": "Rapid City is nicknamed the \"City of Presidents\" because life-size bronze statues of past U.S. presidents line its downtown street corners.",
+        "articleTitle": "South Dakota - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/South_Dakota",
+        "videoTitle": "South Dakota Geography and Landmarks",
+        "videoChannel": "Homeschool Pop",
+        "videoSearchQuery": "South Dakota Mount Rushmore Badlands facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p09-t05",
+      "category": "Capitals & Landmarks",
+      "answer": "Bangkok",
+      "acceptable": [
+        "Bangkok",
+        "Krung Thep Maha Nakhon",
+        "Krung Thep"
+      ],
+      "clues": {
+        "gold": "This capital city's full ceremonial name has 168 letters, making it the world's longest place name.",
+        "silver": "Khaosan Road and the Wat Arun are popular tourist attractions in this city, which was made a capital in the 18th century by King Rama I.",
+        "bronze": "For 10 points—name this capital of Thailand."
+      },
+      "explainer": {
+        "summary": "Bangkok is the capital and most populous city of Thailand, located along the Chao Phraya River near the Gulf of Thailand. King Rama I established it as the royal capital in 1782, and today it is famous for ornate temples like Wat Arun and bustling street markets.",
+        "funFact": "Locals usually shorten Bangkok's 168-letter ceremonial name to \"Krung Thep,\" which means \"City of Angels.\"",
+        "articleTitle": "Bangkok — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bangkok",
+        "videoTitle": "Geography Now! Thailand and Bangkok",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Bangkok Thailand capital geography and landmarks for kids"
+      }
+    },
+    {
+      "id": "msnct26-p09-t09",
+      "category": "Capitals & Landmarks",
+      "answer": "Budapest",
+      "acceptable": [
+        "Budapest"
+      ],
+      "clues": {
+        "gold": "This city's Fisherman's Bastion is a former fortification with seven stone towers. This city's many geothermal springs power the Széchenyi baths.",
+        "silver": "Most residents of this capital city are of Magyar ethnicity.",
+        "bronze": "For 10 points—what city along the Danube River is the capital of Hungary?"
+      },
+      "explainer": {
+        "summary": "Budapest is the capital of Hungary, situated on both banks of the Danube River in Central Europe. It is famous for its thermal baths, historic castles like Fisherman's Bastion, and striking bridges connecting its hilly and flat halves.",
+        "funFact": "Budapest became a single city in 1873 when the western hilly city of Buda (plus Óbuda) united with the eastern flat city of Pest across the Danube.",
+        "articleTitle": "Budapest — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Budapest",
+        "videoTitle": "Geography Now! Hungary and Budapest",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Budapest Hungary Danube River geography and landmarks"
+      }
+    },
+    {
+      "id": "msnct26-p10-t09",
+      "category": "World Geography",
+      "answer": "Milwaukee",
+      "acceptable": [
+        "Milwaukee, Wisconsin",
+        "Milwaukee, WI"
+      ],
+      "clues": {
+        "gold": "The TV show Happy Days was set in this city. This city was once led by Emil Seidel, who was the first socialist mayor of a major U.S. city.",
+        "silver": "This city's large German immigrant populations founded the Pabst and Miller brewing companies.",
+        "bronze": "For 10 points, name this Midwest home city of the NBA's Bucks."
+      },
+      "explainer": {
+        "summary": "Milwaukee is the largest city in Wisconsin, situated on the western shore of Lake Michigan; it is famous for its German brewing heritage, Harley-Davidson motorcycles, and the NBA's Milwaukee Bucks.",
+        "funFact": "Milwaukee's iconic Art Museum features a huge wing-like sunshade designed by Santiago Calatrava that actually opens and closes like a giant bird's wings.",
+        "articleTitle": "Milwaukee — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Milwaukee",
+        "videoTitle": "History and Geography of Milwaukee",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Milwaukee Wisconsin history geography Lake Michigan for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t10",
+      "category": "Physical Geography",
+      "answer": "dunes",
+      "acceptable": [
+        "dune",
+        "sand dunes",
+        "sand dune",
+        "dune fields",
+        "dune complexes"
+      ],
+      "clues": {
+        "gold": "Ralph Bagnold studied the formation of these features, which include linear seifs and crescent-shaped barchans.",
+        "silver": "These features have a slip face slope of 34 degrees, which is the angle of repose for their granular material.",
+        "bronze": "For 10 points, name these piles of wind-blown sand found in desert ergs."
+      },
+      "explainer": {
+        "summary": "Sand dunes are hills or ridges of wind-blown sand that slowly migrate across deserts and coastlines, taking distinct shapes such as crescent barchans and long linear seifs.",
+        "funFact": "Some giant desert dunes are called 'singing sands' because when sand grains slide down their 34-degree slip faces, they can produce a deep humming sound heard miles away.",
+        "articleTitle": "Dune — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Dune",
+        "videoTitle": "How Sand Dunes Form and Move",
+        "videoChannel": "Educational Earth Science",
+        "videoSearchQuery": "how sand dunes form barchans desert ergs explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t14",
+      "category": "World Geography",
+      "answer": "Tunisia",
+      "acceptable": [
+        "Tunisian Republic",
+        "Republic of Tunisia",
+        "al-Jumhuriyya al-Tunisiyya"
+      ],
+      "clues": {
+        "gold": "This country contains the ruins of the Baths of Antoninus. A city in this country witnessed a 2010 self-immolation that sparked the Arab Spring.",
+        "silver": "This country's Cape Angela contains the northernmost point of mainland Africa.",
+        "bronze": "For 10 points, name this small North African country that lies between Libya and Algeria."
+      },
+      "explainer": {
+        "summary": "Tunisia is the northernmost country in Africa, tucked along the Mediterranean coast between Algeria and Libya; it is home to the ancient ruins of Carthage and was the birthplace of the 2011 Arab Spring.",
+        "funFact": "Several desert scenes from the Star Wars planet Tatooine were filmed in southern Tunisia, and the fictional planet was even named after the Tunisian town of Tataouine.",
+        "articleTitle": "Tunisia — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tunisia",
+        "videoTitle": "Geography and History of Tunisia",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Tunisia geography Carthage North Africa explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t17",
+      "category": "Capitals & Landmarks",
+      "answer": "Madrid",
+      "acceptable": [
+        "Madrid, Spain"
+      ],
+      "clues": {
+        "gold": "In the center of this city, a massive ad for Schweppes overlooks the Gran Vía thoroughfare. Its Bridge of Segovia crosses the Manzanares River.",
+        "silver": "The 'Golden Triangle of Art' is in this city, where Diego Velázquez's Las Meninas is displayed at the Prado.",
+        "bronze": "For 10 points, name this capital of Spain."
+      },
+      "explainer": {
+        "summary": "Madrid is the capital and most populous city of Spain, located near the geographic center of the Iberian Peninsula and famed for its 'Golden Triangle of Art': the Prado, Reina Sofía, and Thyssen-Bornemisza museums.",
+        "funFact": "At about 2,100 feet above sea level, Madrid is one of the highest major capital cities in Europe.",
+        "articleTitle": "Madrid — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Madrid",
+        "videoTitle": "Exploring Madrid, Capital of Spain",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Madrid Spain Prado Museum geography landmarks explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t02",
+      "category": "World Geography",
+      "answer": "Gibraltar",
+      "acceptable": [
+        "Bay of Gibraltar"
+      ],
+      "clues": {
+        "gold": "This territory's namesake bay separates it from the city of Algeciras.",
+        "silver": "The only wild monkeys in Europe are in this territory, which borders the province of Cádiz.",
+        "bronze": "A large rock occupies much of—for 10 points—what British Overseas Territory in the southern part of the Iberian Peninsula?"
+      },
+      "explainer": {
+        "summary": "Gibraltar is a small British Overseas Territory at the southern tip of Spain, famous for the towering limestone Rock of Gibraltar that guards the narrow strait between the Atlantic Ocean and the Mediterranean Sea.",
+        "funFact": "Gibraltar is home to Europe's only wild monkey population—the Barbary macaques—and local legend says that if the monkeys ever leave the Rock, British rule will end.",
+        "articleTitle": "Gibraltar - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Gibraltar",
+        "videoTitle": "Why Does the UK Own Gibraltar?",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Rock of Gibraltar geography history explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p11-t07",
+      "category": "World Geography",
+      "answer": "Rhode Island",
+      "acceptable": [
+        "RI",
+        "State of Rhode Island"
+      ],
+      "clues": {
+        "gold": "This present-day state is where, in 1772, William Duddingston's ship was burned during the Gaspée affair.",
+        "silver": "The Breakers, once owned by the Vanderbilts, is one of the Gilded Age mansions in this state's city of Newport.",
+        "bronze": "For 10 points, what smallest American state by area is governed from Providence?"
+      },
+      "explainer": {
+        "summary": "Rhode Island is the smallest U.S. state by land area, located in New England with Providence as its capital. It played an early role in the American Revolution with the 1772 burning of the British ship Gaspée and later became famous for the opulent Gilded Age mansions of Newport.",
+        "funFact": "Despite its tiny size, Rhode Island's nickname is \"The Ocean State\" because it has over 400 miles of coastline along Narragansett Bay and the Atlantic Ocean.",
+        "articleTitle": "Rhode Island - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Rhode_Island",
+        "videoTitle": "Rhode Island Facts for Kids",
+        "videoChannel": "Homeschool Pop",
+        "videoSearchQuery": "Rhode Island history geography facts for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t10",
+      "category": "Capitals & Landmarks",
+      "answer": "Kyiv",
+      "acceptable": [
+        "Kiev"
+      ],
+      "clues": {
+        "gold": "This city's Church of the Tithes collapsed while sheltering refugees during a 1240 siege by the Golden Horde.",
+        "silver": "After converting to Christianity, Prince Vladimir of this city ordered a mass baptism in the Dnieper River.",
+        "bronze": "The medieval \"Rus\" state began at—for 10 points—what now-capital of Ukraine?"
+      },
+      "explainer": {
+        "summary": "Kyiv is the capital and largest city of Ukraine, located along the Dnieper River. More than a thousand years old, it was the cultural and political heart of Kievan Rus', the medieval federation where Prince Vladimir adopted Eastern Orthodox Christianity in 988.",
+        "funFact": "Kyiv is home to the Arsenalna metro station, one of the deepest subway stations in the world at over 105 meters (346 feet) underground.",
+        "articleTitle": "Kyiv - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kyiv",
+        "videoTitle": "History of Kyiv and Kievan Rus",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Kyiv Ukraine history Kievan Rus explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p12-t15",
+      "category": "World Geography",
+      "answer": "United Arab Emirates",
+      "acceptable": [
+        "UAE",
+        "U.A.E.",
+        "Emirates",
+        "al-Imarat al-Arabiyah al-Muttahidah"
+      ],
+      "clues": {
+        "gold": "This country borders, but does not control, the exclave of Musandam. It contains luxury resorts on its Palm Jumeirah islands.",
+        "silver": "This country's most populous city is the site of the world's tallest building, the Burj Khalifa.",
+        "bronze": "For 10 points, what Middle Eastern country contains Abu Dhabi and Dubai?"
+      },
+      "explainer": {
+        "summary": "The United Arab Emirates (UAE) is a federation of seven emirates on the Arabian Peninsula, known for its capital Abu Dhabi and the futuristic metropolis of Dubai.",
+        "funFact": "Dubai's Burj Khalifa stands 2,717 feet (828 meters) tall—more than twice the height of the Empire State Building.",
+        "articleTitle": "United Arab Emirates",
+        "articleUrl": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+        "videoTitle": "Geography Now! United Arab Emirates",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "United Arab Emirates Dubai Abu Dhabi geography facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t16",
+      "category": "World Geography",
+      "answer": "Iceland",
+      "acceptable": [
+        "Republic of Iceland",
+        "Ísland",
+        "Island",
+        "Lýðveldið Ísland",
+        "Lydveldid Island"
+      ],
+      "clues": {
+        "gold": "This country was the homeland of the author of Independent People, Halldór Laxness.",
+        "silver": "This victor in the Cod Wars is governed in part by the world's oldest still-operating parliament, the Althing.",
+        "bronze": "For 10 points, what island country, which lies just below the Arctic Circle, is governed from Reykjavík?"
+      },
+      "explainer": {
+        "summary": "Iceland is a volcanic Nordic island nation in the North Atlantic whose capital, Reykjavík, is the world's northernmost capital of a sovereign state.",
+        "funFact": "Iceland's parliament, the Althing, was founded in 930 CE at Thingvellir, where the North American and Eurasian tectonic plates pull apart.",
+        "articleTitle": "Iceland",
+        "articleUrl": "https://en.wikipedia.org/wiki/Iceland",
+        "videoTitle": "Geography Now! Iceland",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Iceland geography Reykjavik Althing facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t24",
+      "category": "World Geography",
+      "answer": "South Sudan",
+      "acceptable": [
+        "Republic of South Sudan"
+      ],
+      "clues": {
+        "gold": "This East-Central African nation has long considered relocating its capital to the planned city of Ramciel.",
+        "silver": "Throughout the 2010s, it endured a devastating civil war centered on conflict involving the Dinka and Nuer peoples.",
+        "bronze": "For 10 points, name this African country governed from Juba that gained independence from its northern neighbor in 2011."
+      },
+      "explainer": {
+        "summary": "South Sudan gained independence from Sudan on July 9, 2011, becoming the world's youngest internationally recognized sovereign nation, with its capital at Juba.",
+        "funFact": "South Sudan is home to the Sudd, one of the largest tropical wetlands on Earth, fed by the White Nile.",
+        "articleTitle": "South Sudan — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/South_Sudan",
+        "videoTitle": "South Sudan: The World's Newest Country",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "South Sudan geography Juba independence 2011 explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t09",
+      "category": "World Geography",
+      "answer": "Sweden",
+      "acceptable": [
+        "Kingdom of Sweden",
+        "Konungariket Sverige",
+        "Sverige"
+      ],
+      "clues": {
+        "gold": "This country's capital is connected by the Göta Canal to its second most populous city of Gothenburg.",
+        "silver": "This country, whose capital contains the Vasa Museum, lies on the western shores of the Gulf of Bothnia.",
+        "bronze": "For 10 points, Finland is east of what Scandinavian country whose capital is Stockholm?"
+      },
+      "explainer": {
+        "summary": "Sweden is the largest Nordic country by population and area in Scandinavia, bordered by Norway to the west and the Gulf of Bothnia and Finland to the east, with Stockholm as its capital.",
+        "funFact": "Stockholm's Vasa Museum houses a nearly intact 17th-century warship that sank in the harbor minutes into its maiden voyage in 1628 and was salvaged 333 years later.",
+        "articleTitle": "Sweden — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sweden",
+        "videoTitle": "Geography of Sweden Explained",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Sweden geography Stockholm Gothenburg facts for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t14",
+      "category": "World Geography",
+      "answer": "Puerto Rico",
+      "acceptable": [
+        "Commonwealth of Puerto Rico",
+        "Estado Libre Asociado de Puerto Rico"
+      ],
+      "clues": {
+        "gold": "This island's El Yunque National Forest is home to the notoriously loud coquí, a type of frog, as well as petroglyphs created by the Taíno people.",
+        "silver": "The Mona Passage separates this island from Hispaniola to its west.",
+        "bronze": "For 10 points, the U.S. controls what \"commonwealth\" governed from San Juan?"
+      },
+      "explainer": {
+        "summary": "Puerto Rico is a Caribbean island and self-governing U.S. commonwealth located east of Hispaniola, with its capital at San Juan.",
+        "funFact": "El Yunque in Puerto Rico is the only tropical rainforest in the entire United States National Forest System.",
+        "articleTitle": "Puerto Rico — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Puerto_Rico",
+        "videoTitle": "Geography and Culture of Puerto Rico",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Puerto Rico geography El Yunque San Juan facts for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t07",
+      "category": "World Geography",
+      "answer": "Cuba",
+      "acceptable": [
+        "Cuba",
+        "Republic of Cuba",
+        "República de Cuba",
+        "Republica de Cuba"
+      ],
+      "clues": {
+        "gold": "This country's Escambray Mountains were the site of a six-year counter-revolutionary guerrilla campaign. This country's Oriente Province is the site of the Sierra Maestra mountains, the regrouping area for surviving attackers from a 1953 attack on the Moncada Barracks.",
+        "silver": "In 1961, a CIA-backed invasion failed after three days at this country's Bay of Pigs.",
+        "bronze": "For 10 points, name this island country whose capital is Havana."
+      },
+      "explainer": {
+        "summary": "Cuba is the largest island nation in the Caribbean, with its capital at Havana. Its mountainous Sierra Maestra region was the stronghold of Fidel Castro's revolutionaries in the 1950s, and it later became a focal point of the Cold War during events like the 1961 Bay of Pigs Invasion.",
+        "funFact": "Cuba is home to the bee hummingbird, the smallest bird in the world, which is roughly the size of a large bumblebee.",
+        "articleTitle": "Cuba",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cuba",
+        "videoTitle": "Geography and History of Cuba",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Cuba geography history Havana Bay of Pigs explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t11",
+      "category": "Capitals & Landmarks",
+      "answer": "Indianapolis",
+      "acceptable": [
+        "Indianapolis",
+        "Indianapolis, Indiana",
+        "Indianapolis 500"
+      ],
+      "clues": {
+        "gold": "This city's White River State Park contains a \"Hall of Champions\" that houses the headquarters of the NCAA. Crown Hill Cemetery in this city is the final resting place of 19th-century poet James Whitcomb Riley.",
+        "silver": "An event named for this city takes place at the \"Brickyard\" each Memorial Day weekend and ends when a checkered flag is waved after 500 miles of driving.",
+        "bronze": "For 10 points, name this capital of the Hoosier State."
+      },
+      "explainer": {
+        "summary": "Indianapolis is the capital and largest city of Indiana, known as the Hoosier State. It is home to the NCAA headquarters and hosts the famous Indianapolis 500 automobile race every Memorial Day weekend at the Indianapolis Motor Speedway.",
+        "funFact": "The speedway is nicknamed 'The Brickyard' because its entire 2.5-mile track was paved with 3.2 million bricks in 1909, and one yard of original bricks still remains at the start/finish line.",
+        "articleTitle": "Indianapolis",
+        "articleUrl": "https://en.wikipedia.org/wiki/Indianapolis",
+        "videoTitle": "Indianapolis and the History of the Indy 500",
+        "videoChannel": "Smithsonian Channel",
+        "videoSearchQuery": "Indianapolis Indiana capital Indy 500 Brickyard facts"
+      }
+    },
+    {
+      "id": "msnct26-p14-t14",
+      "category": "World Geography",
+      "answer": "Wisconsin",
+      "acceptable": [
+        "Wisconsin",
+        "WI"
+      ],
+      "clues": {
+        "gold": "This state's Aztalan State Park contains Native American mounds shaped like birds and bears near the Crawfish River. Aldo Leopold set A Sand County Almanac on his farm near this state's city of Baraboo.",
+        "silver": "Reforms like direct primaries were championed by a Progressive senator from this state, Robert La Follette.",
+        "bronze": "For 10 points, Door County is in what Midwestern state that contains Green Bay and Madison?"
+      },
+      "explainer": {
+        "summary": "Wisconsin is a Midwestern U.S. state bordered by Lake Superior and Lake Michigan, with its capital at Madison and famous cities including Milwaukee and Green Bay. It is known for its dairy industry, conservation heritage through Aldo Leopold, and Progressive-era political reforms.",
+        "funFact": "Wisconsin has over 15,000 inland lakes and produces more cheese than any other U.S. state, earning its fans the nickname 'Cheeseheads.'",
+        "articleTitle": "Wisconsin",
+        "articleUrl": "https://en.wikipedia.org/wiki/Wisconsin",
+        "videoTitle": "Wisconsin Geography and History",
+        "videoChannel": "Homeschool Pop",
+        "videoSearchQuery": "Wisconsin state geography history facts for students"
+      }
+    },
+    {
+      "id": "msnct26-p15-t03",
+      "category": "World Geography",
+      "answer": "Jamaica",
+      "acceptable": [],
+      "clues": {
+        "gold": "This country is the home of the red-billed streamertail, a kind of hummingbird called the \"doctor bird.\" This nation's \"Cockpit Country\" is a mountainous region where escaped slaves fought the British during the 18th-century Maroon Wars.",
+        "silver": "The tourist resort of Montego Bay is in this country, where the musical genre of reggae was created.",
+        "bronze": "For 10 points, name this Caribbean island nation whose capital is Kingston."
+      },
+      "explainer": {
+        "summary": "Jamaica is the third-largest island in the Greater Antilles of the Caribbean Sea, with Kingston as its capital. It is famous worldwide as the birthplace of reggae music and for its rich wildlife, mountainous interior, and coastal resorts like Montego Bay.",
+        "funFact": "Jamaica's flag is the only national flag in the world that does not contain any red, white, or blue.",
+        "articleTitle": "Jamaica",
+        "articleUrl": "https://en.wikipedia.org/wiki/Jamaica",
+        "videoTitle": "Geography Now! Jamaica",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Jamaica geography and culture for kids"
+      }
+    },
+    {
+      "id": "msnct26-p15-t15",
+      "category": "Physical Geography",
+      "answer": "Orange River",
+      "acceptable": [
+        "Orange",
+        "Oranjerivier"
+      ],
+      "clues": {
+        "gold": "This river's headwaters are the Senqu River, which since 2002 has been partly diverted via a series of tunnels to its Vaal River tributary to the south. This river, which flows west to the Atlantic, forms part of Namibia's southern border.",
+        "silver": "Explorer Robert Jacob Gordon named this river after the ruling house of the Netherlands, not after a color.",
+        "bronze": "For 10 points, name this longest river in South Africa."
+      },
+      "explainer": {
+        "summary": "The Orange River is the longest river in South Africa, originating as the Senqu River in the Drakensberg mountains of Lesotho and flowing roughly 2,432 kilometers west into the Atlantic Ocean. It forms much of the international border between South Africa and Namibia.",
+        "funFact": "In 1867, South Africa's first major diamond—the 21-carat Eureka Diamond—was discovered by a teenager along the banks of the Orange River.",
+        "articleTitle": "Orange River",
+        "articleUrl": "https://en.wikipedia.org/wiki/Orange_River",
+        "videoTitle": "Rivers of Africa: The Orange River",
+        "videoChannel": "Geography Made Easy",
+        "videoSearchQuery": "Orange River South Africa geography facts"
+      }
+    },
+    {
+      "id": "msnct26-p15-t21",
+      "category": "Capitals & Landmarks",
+      "answer": "Moscow",
+      "acceptable": [
+        "Moskva"
+      ],
+      "clues": {
+        "gold": "Since the 1950s this city's skyline has been defined by a group of skyscrapers called the \"Seven Sisters.\" According to legend, the architect of a cathedral in this city was blinded so that he could never build anything so beautiful again.",
+        "silver": "The world's largest bell is found in a fortress complex with red-brick walls in this city.",
+        "bronze": "St. Basil's Cathedral and the Kremlin are in—for 10 points—what capital of Russia?"
+      },
+      "explainer": {
+        "summary": "Moscow is the capital and largest city of Russia, situated along the Moskva River in western Russia. Its historic center revolves around Red Square, featuring the colorful onion domes of St. Basil's Cathedral and the walled Kremlin fortress, which houses the giant Tsar Bell.",
+        "funFact": "The Tsar Bell inside the Moscow Kremlin weighs over 200 metric tons, but it has never been rung—a huge 11.5-ton chunk cracked off during a fire in 1737 while it was still in its casting pit.",
+        "articleTitle": "Moscow",
+        "articleUrl": "https://en.wikipedia.org/wiki/Moscow",
+        "videoTitle": "Moscow Landmarks: The Kremlin and St. Basil's Cathedral",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Moscow Russia Kremlin St Basils Cathedral geography for kids"
+      }
+    },
+    {
+      "id": "msnct26-p16-t03",
+      "category": "World Geography",
+      "answer": "Galápagos Islands",
+      "acceptable": [
+        "Galápagos Islands",
+        "Galapagos Islands",
+        "Galápagos",
+        "Galapagos",
+        "Archipiélago de Colón",
+        "Archipelago de Colon",
+        "Islas de Colón",
+        "Islas de Colon",
+        "Islas Galápagos",
+        "Islas Galapagos"
+      ],
+      "clues": {
+        "gold": "This archipelago's island of Floreana was the home of self-declared \"Baroness\" Eloise von Wagner Bosquet, whose life was dramatized in the 2024 film Eden.",
+        "silver": "This archipelago's Wall of Tears is a 100-meter-long volcanic rock wall built by prisoners as punishment on its Isabela Island.",
+        "bronze": "In 1835 the HMS Beagle visited—for 10 points—what Ecuadorian archipelago whose finches were examined by Charles Darwin?"
+      },
+      "explainer": {
+        "summary": "The Galápagos Islands are a volcanic archipelago in the Pacific Ocean belonging to Ecuador, located roughly 600 miles off the coast of South America. Charles Darwin's observations of unique wildlife there—including giant tortoises and differently beaked finches—helped inspire his theory of evolution by natural selection.",
+        "funFact": "The islands are named after an old Spanish word for saddle, referring to the saddle-shaped shells of some Galápagos giant tortoises.",
+        "articleTitle": "Galápagos Islands",
+        "articleUrl": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+        "videoTitle": "Why Are the Galápagos Islands So Unique?",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Galapagos Islands Charles Darwin wildlife geography for kids"
+      }
+    },
+    {
+      "id": "msnct26-p16-t11",
+      "category": "World Geography",
+      "answer": "Hokkaido",
+      "acceptable": [
+        "Hokkaido",
+        "Hokkaidō"
+      ],
+      "clues": {
+        "gold": "Building-sized sculptures in this island's Odori Park attract millions of tourists to its annual Snow Festival. This island's city of Hakodate is near the north end of the world's longest undersea tunnel, the Seikan Tunnel.",
+        "silver": "This island's indigenous Ainu people were forcibly assimilated into Japanese society.",
+        "bronze": "Sapporo is the capital of—for 10 points—what second largest and northernmost of Japan's main islands?"
+      },
+      "explainer": {
+        "summary": "Hokkaido is the northernmost and second-largest of Japan's four main islands, famous for its snowy winters, volcanoes, national parks, and capital city of Sapporo. It is linked to the main island of Honshu by the 33-mile-long Seikan Tunnel beneath the Tsugaru Strait.",
+        "funFact": "Every February, the Sapporo Snow Festival turns Odori Park into an outdoor museum featuring hundreds of towering snow and ice sculptures—some over 50 feet tall.",
+        "articleTitle": "Hokkaido",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hokkaido",
+        "videoTitle": "Exploring Hokkaido: Japan's Northern Island",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Hokkaido Japan geography Sapporo Snow Festival Seikan Tunnel"
+      }
+    },
+    {
+      "id": "msnct26-p17-t15",
+      "category": "World Geography",
+      "answer": "Cincinnati",
+      "acceptable": [
+        "Cincinnati",
+        "Cincinnati Reds"
+      ],
+      "clues": {
+        "gold": "In the 1970s a baseball team in this city featured Dave Concepción and Johnny Bench on a formidable lineup nicknamed for a \"Machine.\"",
+        "silver": "This city on the Licking River is where Greek immigrant Nicholas Lambrinides developed a chili often served atop pasta called Skyline Chili.",
+        "bronze": "This city, which lies on its state's border with Kentucky, is home to the MLB's Reds. For 10 points, name this city in southwestern Ohio."
+      },
+      "explainer": {
+        "summary": "Cincinnati is a major city in southwestern Ohio along the Ohio River across from Kentucky, famous for the MLB's Cincinnati Reds and its distinctive cinnamon-spiced chili served over spaghetti.",
+        "funFact": "The city was named after the Society of the Cincinnati, an organization of Revolutionary War officers honoring the Roman general Cincinnatus, who gave up power to return to his farm.",
+        "articleTitle": "Cincinnati",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cincinnati",
+        "videoTitle": "Cincinnati History and Geography",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Cincinnati Ohio geography history Skyline Chili explained"
+      }
+    },
+    {
+      "id": "msnct26-p17-t17",
+      "category": "Capitals & Landmarks",
+      "answer": "Acadia National Park",
+      "acceptable": [
+        "Acadia National Park",
+        "Acadia"
+      ],
+      "clues": {
+        "gold": "Over 45 miles of crushed-stone carriage roads in this park are called \"Rockefeller's teeth.\" Tourists eat popovers with tea at this park's Jordan Pond House. This park preserves parts of the Schoodic Peninsula and much of Mount Desert Island.",
+        "silver": "Cadillac Mountain, the tallest peak on the U.S. Atlantic coast, is in this park.",
+        "bronze": "The oldest national park east of the Mississippi River is—for 10 points—what park in Maine?"
+      },
+      "explainer": {
+        "summary": "Acadia National Park protects rugged granite coastlines, forests, and mountains on Maine's Mount Desert Island and nearby islands, including Cadillac Mountain.",
+        "funFact": "From October to early March, the summit of Cadillac Mountain in Acadia is the very first place in the United States to see the sunrise.",
+        "articleTitle": "Acadia National Park",
+        "articleUrl": "https://en.wikipedia.org/wiki/Acadia_National_Park",
+        "videoTitle": "Exploring Acadia National Park in Maine",
+        "videoChannel": "National Park Service",
+        "videoSearchQuery": "Acadia National Park Maine Cadillac Mountain geography"
+      }
+    },
+    {
+      "id": "msnct26-p17-t22",
+      "category": "World Geography",
+      "answer": "Canary Islands",
+      "acceptable": [
+        "Canary Islands",
+        "Canaries",
+        "Islas Canarias"
+      ],
+      "clues": {
+        "gold": "Mummification was practiced by this archipelago's indigenous Guanche people. Thousands of homes were destroyed by a 2021 volcanic eruption on this archipelago's island of La Palma.",
+        "silver": "Lanzarote and Tenerife are among the seven main islands of this archipelago, which is actually named after a word for dogs.",
+        "bronze": "For 10 points, name this Atlantic archipelago governed by Spain, which shares its name with a bird."
+      },
+      "explainer": {
+        "summary": "The Canary Islands are a volcanic Spanish archipelago in the Atlantic Ocean off the northwest coast of Africa, known for Mount Teide on Tenerife and dramatic volcanic landscapes.",
+        "funFact": "Despite sharing a name with the yellow songbird, the islands were named first—from the Latin \"Insulae Canariae\" (Islands of Dogs), and the bird was later named after the islands!",
+        "articleTitle": "Canary Islands",
+        "articleUrl": "https://en.wikipedia.org/wiki/Canary_Islands",
+        "videoTitle": "Canary Islands Geography and Volcanoes",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Canary Islands Spain Tenerife geography facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t05",
+      "category": "Capitals & Landmarks",
+      "answer": "Buenos Aires",
+      "acceptable": [
+        "Buenos Aires"
+      ],
+      "clues": {
+        "gold": "Dante's Divine Comedy inspired an eccentric early skyscraper in this city called the Palacio Barolo. This city's neighborhood of La Boca is home to an iconic soccer team. A white obelisk-like monument commemorates an 1810 revolution in this city's Plaza de Mayo.",
+        "silver": "A presidential estate in this city is known as the Casa Rosada.",
+        "bronze": "For 10 points, what city on the Río de la Plata is the capital of Argentina?"
+      },
+      "explainer": {
+        "summary": "Buenos Aires is the capital and largest city of Argentina, located on the western shore of the Río de la Plata estuary and famous for its Casa Rosada, tango culture, and La Boca neighborhood.",
+        "funFact": "The name Buenos Aires comes from Spanish meaning \"fair winds\" or \"good airs,\" originally honoring a patron saint of sailors.",
+        "articleTitle": "Buenos Aires",
+        "articleUrl": "https://en.wikipedia.org/wiki/Buenos_Aires",
+        "videoTitle": "Geography Now! Argentina and Buenos Aires",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Buenos Aires Argentina capital geography landmarks for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t06",
+      "category": "World Geography",
+      "answer": "Tasmania",
+      "acceptable": [
+        "Tasmania",
+        "State of Tasmania"
+      ],
+      "clues": {
+        "gold": "The last fully indigenous inhabitant of this island, Truganini, died in 1876. On this island, George Arthur and Sholto Douglas organized a human chain to drive out the native population to nearby Flinders Island in the genocidal Black War.",
+        "silver": "This island was originally named after the governor-general of the Dutch East Indies, Anthony van Diemen.",
+        "bronze": "For 10 points, name the island state of Australia."
+      },
+      "explainer": {
+        "summary": "Tasmania is Australia's only island state, separated from the Australian mainland by the Bass Strait and renamed in 1856 after Dutch explorer Abel Tasman.",
+        "funFact": "Tasmania is home to the Tasmanian devil, the largest carnivorous marsupial alive today, and has some of the cleanest air measured on Earth.",
+        "articleTitle": "Tasmania",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tasmania",
+        "videoTitle": "Discovering Tasmania, Australia's Island State",
+        "videoChannel": "National Geographic Kids",
+        "videoSearchQuery": "Tasmania Australia island state geography facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t09",
+      "category": "Capitals & Landmarks",
+      "answer": "Virginia",
+      "acceptable": [
+        "Virginia",
+        "Commonwealth of Virginia",
+        "VA"
+      ],
+      "clues": {
+        "gold": "A house in this state features a \"Great Clock\" that displays both the time and day of the week, and is so large that the clock's pendulum descends into the basement.",
+        "silver": "Oak Hill, a presidential mansion in this state, is near Leesburg in Loudoun County.",
+        "bronze": "For 10 points, enslaved woman Sally Hemings once lived in a presidential home in the Piedmont region of what state where Monticello is located near Charlottesville?"
+      },
+      "explainer": {
+        "summary": "Virginia is home to several historic presidential estates, including Thomas Jefferson's Monticello near Charlottesville and James Monroe's Oak Hill in Loudoun County.",
+        "funFact": "Eight U.S. presidents were born in Virginia—more than any other state—earning it the nickname \"Mother of Presidents.\"",
+        "articleTitle": "Virginia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Virginia",
+        "videoTitle": "Tour of Thomas Jefferson's Monticello in Virginia",
+        "videoChannel": "Monticello",
+        "videoSearchQuery": "Monticello Virginia Thomas Jefferson history tour for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t18",
+      "category": "World Geography",
+      "answer": "Philippines",
+      "acceptable": [
+        "Philippines",
+        "The Philippines",
+        "Republic of the Philippines",
+        "Republika ng Pilipinas"
+      ],
+      "clues": {
+        "gold": "This country's language of Waray, whose name comes from a word meaning \"nothing,\" is spoken on Samar and in the city of Tacloban. This country's second most common language, Cebuano, was likely spoken by the victor of the Battle of Mactan, Lapu-Lapu.",
+        "silver": "In the 20th century, this country's government established a national language based on Tagalog.",
+        "bronze": "For 10 points, name the Asian country whose capital is Manila."
+      },
+      "explainer": {
+        "summary": "The Philippines is a Southeast Asian archipelago nation of more than 7,000 islands whose capital is Manila and whose national language, Filipino, is based on Tagalog.",
+        "funFact": "Over 170 languages are spoken across the Philippine islands, including Tagalog, Cebuano, Ilocano, and Waray.",
+        "articleTitle": "Philippines",
+        "articleUrl": "https://en.wikipedia.org/wiki/Philippines",
+        "videoTitle": "Geography Now! Philippines",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Philippines geography Manila islands languages for kids"
+      }
+    },
+    {
+      "id": "msnct26-p19-t12",
+      "category": "Capitals & Landmarks",
+      "answer": "Uluru",
+      "acceptable": [
+        "Ayers Rock",
+        "Uluru-Kata Tjuta National Park"
+      ],
+      "clues": {
+        "gold": "In 1873, this landmark was named for a premier who made his fortune in the \"Monster Mine\" at Burra Burra. Photographing parts of this landmark is prohibited by the Anangu, who in 2019 issued a ban on climbing this landmark.",
+        "silver": "This landmark names a national park with Kata Tjuta and is located 200 miles from Alice Springs in the Northern Territory.",
+        "bronze": "For 10 points, name this red sandstone monolith in the Australian Outback."
+      },
+      "explainer": {
+        "summary": "Uluru, also historically known as Ayers Rock, is a massive red sandstone monolith rising over 1,100 feet above the flat plains of central Australia's Northern Territory. It is deeply sacred to the local Anangu Aboriginal people, who permanently closed the climb to tourists in 2019.",
+        "funFact": "Like an iceberg, most of Uluru is actually underground—geologists estimate the rock formation extends several kilometers beneath the desert surface.",
+        "articleTitle": "Uluru",
+        "articleUrl": "https://en.wikipedia.org/wiki/Uluru",
+        "videoTitle": "Uluru: The Sacred Heart of Australia",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Uluru Ayers Rock geology and Anangu culture"
+      }
+    },
+    {
+      "id": "msnct26-p19-t16",
+      "category": "Physical Geography",
+      "answer": "Rhine River",
+      "acceptable": [
+        "Rhine",
+        "Rhin",
+        "Rhein",
+        "High Rhine",
+        "Hochrhein"
+      ],
+      "clues": {
+        "gold": "This river's \"high\" section contains the largest waterfall by average flow rate in Europe. This river's namesake \"gorge\" contains a 400-foot-tall slate rock called the Lorelei, which titles a poem by Heinrich Heine.",
+        "silver": "Coal and steel are produced in the Ruhr Valley east of this river, which flows past Düsseldorf.",
+        "bronze": "Strasbourg and Cologne are cities on—for 10 points—what river that forms part of the France-Germany border?"
+      },
+      "explainer": {
+        "summary": "The Rhine is one of Europe's longest and most economically vital rivers, flowing roughly 760 miles from the Swiss Alps through Germany and the Netherlands into the North Sea. It forms part of the border between France and Germany and passes famous cities like Strasbourg, Cologne, and Rotterdam.",
+        "funFact": "German legend says a siren named the Lorelei sat atop a steep cliff overlooking a narrow, treacherous bend of the Rhine, luring sailors onto the rocks with her singing.",
+        "articleTitle": "Rhine",
+        "articleUrl": "https://en.wikipedia.org/wiki/Rhine",
+        "videoTitle": "Geography of the Rhine River",
+        "videoChannel": "Geo History",
+        "videoSearchQuery": "Rhine River Europe geography and history"
+      }
+    },
+    {
+      "id": "msnct26-p19-t22",
+      "category": "World Geography",
+      "answer": "Guyana",
+      "acceptable": [
+        "Cooperative Republic of Guyana",
+        "Co-operative Republic of Guyana"
+      ],
+      "clues": {
+        "gold": "During this country's independence movement, Cheddi Jagan and Forbes Burnham were political rivals. Gunmen at this country's Port Kaituma airstrip killed congressman Leo Ryan, who was investigating abuse claims.",
+        "silver": "The Essequibo River is the longest river in this country, where the Peoples Temple set up Jonestown.",
+        "bronze": "The only English-speaking nation in South America is—for 10 points—what country whose capital is Georgetown?"
+      },
+      "explainer": {
+        "summary": "Guyana is a country on the northern coast of South America whose capital is Georgetown and whose official language is English, reflecting its history as the colony of British Guiana. Much of the country is covered by dense rainforest drained by the Essequibo River.",
+        "funFact": "The name \"Guyana\" comes from an Indigenous word meaning \"land of many waters,\" and it is home to Kaieteur Falls, one of the world's tallest single-drop waterfalls.",
+        "articleTitle": "Guyana",
+        "articleUrl": "https://en.wikipedia.org/wiki/Guyana",
+        "videoTitle": "Geography Now: Guyana",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Guyana geography Georgetown South America"
+      }
+    },
+    {
+      "id": "msnct26-p20-t08",
+      "category": "World Geography",
+      "answer": "Bhutan",
+      "acceptable": [
+        "Bhutan",
+        "Kingdom of Bhutan",
+        "Druk Yul",
+        "Druk Gyalkhap"
+      ],
+      "clues": {
+        "gold": "This country's political elite largely belongs to the Ngalop ethnicity. Gangkhar Puensum, the world's tallest unclimbed peak, is in this country and has a name derived from the local Dzongkha language.",
+        "silver": "This country's yellow-and-white flag depicts a dragon and its monarchs are called \"thunder dragon kings.\"",
+        "bronze": "The government measures \"gross national happiness\" in—for 10 points—what Himalayan country whose capital is Thimphu?"
+      },
+      "explainer": {
+        "summary": "Bhutan is a small, mountainous kingdom in the eastern Himalayas located between China and India, with Thimphu as its capital. It is famous for measuring 'Gross National Happiness' alongside economic growth and for preserving its forests and culture.",
+        "funFact": "Bhutan's constitution requires that at least 60 percent of the country remain covered by forest, making it one of the world's few carbon-negative nations.",
+        "articleTitle": "Bhutan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bhutan",
+        "videoTitle": "Geography Now! Bhutan",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Bhutan geography gross national happiness explained"
+      }
+    },
+    {
+      "id": "msnct26-p20-t20",
+      "category": "World Geography",
+      "answer": "Mexico",
+      "acceptable": [
+        "Mexico",
+        "United Mexican States",
+        "Estados Unidos Mexicanos"
+      ],
+      "clues": {
+        "gold": "Irrigation from this country's Nazas River boosts dairy production in its Comarca Lagunera, whose most populous city is Torreón. Companies headquartered in this country's capital include the bakery and snack giant Bimbo and América Móvil.",
+        "silver": "This country's state of Michoacán is the origin of much of the U.S. avocado supply.",
+        "bronze": "For 10 points, name this country whose state of Jalisco is a top producer of tequila."
+      },
+      "explainer": {
+        "summary": "Mexico is a North American country bordered by the United States to the north and Guatemala and Belize to the south. Its diverse regions include major agricultural centers like Michoacán, famous for avocados, and Jalisco, the birthplace of tequila.",
+        "funFact": "Grupo Bimbo, founded in Mexico City in 1945, is the largest baking company in the world.",
+        "articleTitle": "Mexico",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mexico",
+        "videoTitle": "Geography Now! Mexico",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Mexico geography states economy explained"
+      }
+    },
+    {
+      "id": "msnct26-p21-t03",
+      "category": "World Geography",
+      "answer": "Chad",
+      "acceptable": [
+        "Chad",
+        "Republic of Chad",
+        "Tchad",
+        "République du Tchad",
+        "Tshad",
+        "Jumhuriyat Tshad",
+        "Lake Chad"
+      ],
+      "clues": {
+        "gold": "This country's Ennedi Plateau contains the Guelta d'Archei, a canyon waterhole home to a tiny population of crocodiles hundreds of miles from other populations. This country's Tibesti Mountains contains the Emi Koussi, the highest point in the Sahara.",
+        "silver": "Due to drought and irrigation, this country's namesake lake has shrunk 90 percent since the 1960s.",
+        "bronze": "For 10 points, name this African country governed from N'Djamena."
+      },
+      "explainer": {
+        "summary": "Chad is a landlocked country in north-central Africa spanning the Sahara Desert in the north and savanna in the south, with N'Djamena as its capital. Its namesake Lake Chad has dramatically shrunk over the past several decades.",
+        "funFact": "The isolated West African crocodiles living in Chad's Guelta d'Archei are tiny desert survivors left behind from thousands of years ago when the Sahara was green and wet.",
+        "articleTitle": "Chad",
+        "articleUrl": "https://en.wikipedia.org/wiki/Chad",
+        "videoTitle": "Geography Now! Chad",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Chad geography N'Djamena Lake Chad explained"
+      }
+    },
+    {
+      "id": "msnct26-p21-t07",
+      "category": "World Geography",
+      "answer": "Kazakhstan",
+      "acceptable": [
+        "Kazakhstan",
+        "Republic of Kazakhstan",
+        "Qazaqstan",
+        "Qazaqstan Respublikasy"
+      ],
+      "clues": {
+        "gold": "This country's eastern city of Semey has high rates of leukemia due to Cold War-era nuclear tests. This country contains the half saltwater and half freshwater Lake Balkhash. Sputnik 1 was launched from its Baikonur Cosmodrome.",
+        "silver": "In 2019, this country briefly renamed its capital city Nur-Sultan.",
+        "bronze": "The world's largest landlocked nation is—for 10 points—what former Soviet Central Asian republic whose capital is Astana?"
+      },
+      "explainer": {
+        "summary": "Kazakhstan is a vast Central Asian republic and the largest landlocked country on Earth, with its capital at Astana. It is home to Lake Balkhash and the Baikonur Cosmodrome, where both Sputnik 1 and Yuri Gagarin launched into space.",
+        "funFact": "Kazakhstan is the birthplace of the modern domestic apple—wild apple forests still grow in the mountains near its largest city, Almaty.",
+        "articleTitle": "Kazakhstan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kazakhstan",
+        "videoTitle": "Geography Now! Kazakhstan",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Kazakhstan geography Astana Baikonur Cosmodrome"
+      }
+    },
+    {
+      "id": "msnct26-p21-t14",
+      "category": "World Geography",
+      "answer": "British Columbia",
+      "acceptable": [
+        "British Columbia",
+        "BC",
+        "B.C.",
+        "Colombie-Britannique"
+      ],
+      "clues": {
+        "gold": "This province's Okanagan Valley, which is famous for its vineyards, is centered on the city of Kelowna. The longest river entirely in this province, the Fraser, is vital for salmon spawning.",
+        "silver": "The city of Victoria lies on an island separated from this province's mainland by the Juan de Fuca Strait.",
+        "bronze": "Washington State is south of—for 10 points—what westernmost province of Canada, which contains Vancouver?"
+      },
+      "explainer": {
+        "summary": "British Columbia is Canada's westernmost province, bordered by the Pacific Ocean and the U.S. state of Washington. Its largest city is Vancouver, while its capital, Victoria, is located on Vancouver Island.",
+        "funFact": "British Columbia is home to the rare \"spirit bear,\" a white-furred subspecies of the American black bear found in the Great Bear Rainforest.",
+        "articleTitle": "British Columbia",
+        "articleUrl": "https://en.wikipedia.org/wiki/British_Columbia",
+        "videoTitle": "British Columbia Geography and Cities Explained",
+        "videoChannel": "Geography By Geoff",
+        "videoSearchQuery": "British Columbia geography Vancouver Victoria explained"
+      }
+    },
+    {
+      "id": "msnct26-p22-t02",
+      "category": "Capitals & Landmarks",
+      "answer": "Tower of London",
+      "acceptable": [
+        "Tower of London",
+        "The Tower of London"
+      ],
+      "clues": {
+        "gold": "The bishop Gundulf used Caen stone to build this place's central structure, which is white in color. This place is guarded by a group called the Yeoman Warders.",
+        "silver": "According to legend, this place will fall if its resident ravens ever depart.",
+        "bronze": "Richard of Shrewsbury and his brother, the young Edward V, were known as \"the princes in\"—for 10 points—what historic fortress on the River Thames in England's capital?"
+      },
+      "explainer": {
+        "summary": "The Tower of London is a historic castle on the north bank of the River Thames founded by William the Conqueror in 1066. Over the centuries it has served as a royal palace, fortress, prison, and the home of the British Crown Jewels.",
+        "funFact": "To make sure the resident ravens never leave—and supposedly doom the kingdom—a special Yeoman Warder called the Ravenmaster cares for at least six ravens at all times.",
+        "articleTitle": "Tower of London",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tower_of_London",
+        "videoTitle": "The History of the Tower of London",
+        "videoChannel": "Historic Royal Palaces",
+        "videoSearchQuery": "Tower of London history ravens beefeaters for kids"
+      }
+    },
+    {
+      "id": "msnct26-p22-t09",
+      "category": "World Geography",
+      "answer": "Namibia",
+      "acceptable": [
+        "Namibia",
+        "Republic of Namibia"
+      ],
+      "clues": {
+        "gold": "This country's ghost town of Kolmanskop, near Lüderitz, was once a booming diamond mining settlement but was buried by shifting dunes after its abandonment in the 1950s. Fog caused by the Benguela Current has been responsible for many shipwrecks along this country's Skeleton Coast.",
+        "silver": "This former German colony is directly south of Angola.",
+        "bronze": "For 10 points—name this southwestern African country whose capital is Windhoek."
+      },
+      "explainer": {
+        "summary": "Namibia is a sparsely populated country in southwestern Africa bordered by Angola, Botswana, South Africa, and the Atlantic Ocean. Its capital is Windhoek, and it is home to the ancient Namib Desert and the treacherous, fog-shrouded Skeleton Coast.",
+        "funFact": "Namibia's Namib Desert is considered the oldest desert on Earth, with towering red sand dunes at Sossusvlei reaching over 1,000 feet tall.",
+        "articleTitle": "Namibia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Namibia",
+        "videoTitle": "Geography Now! Namibia",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Namibia geography Skeleton Coast Namib Desert for kids"
+      }
+    },
+    {
+      "id": "msnct26-p22-t23",
+      "category": "World Geography",
+      "answer": "Eritrea",
+      "acceptable": [
+        "Eritrea",
+        "State of Eritrea",
+        "Hagere Ertra"
+      ],
+      "clues": {
+        "gold": "This present-day country contains a former part of the Dahlak Sultanate built on the coral islands of Taulud and Massawa. This is the less populous of two countries in which Tigrinya is an official language.",
+        "silver": "This country has been governed by Isaias Afwerki since it gained independence in 1993 by splitting off from Ethiopia.",
+        "bronze": "For 10 points—name this country on the Horn of Africa whose capital is Asmara."
+      },
+      "explainer": {
+        "summary": "Eritrea is a country in northeastern Africa along the Red Sea coast, bordered by Sudan, Ethiopia, and Djibouti. Its capital is Asmara, and it formally gained independence from Ethiopia in 1993 after a decades-long struggle.",
+        "funFact": "Asmara is nicknamed \"Little Rome\" because of its remarkable collection of early-20th-century Italian modernist architecture, which is now a UNESCO World Heritage Site.",
+        "articleTitle": "Eritrea",
+        "articleUrl": "https://en.wikipedia.org/wiki/Eritrea",
+        "videoTitle": "Geography Now! Eritrea",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Eritrea geography Asmara Horn of Africa explained"
+      }
+    },
+    {
+      "id": "msnct26-p23-t07",
+      "category": "World Geography",
+      "answer": "Luxembourg",
+      "acceptable": [
+        "Luxembourg",
+        "Grand Duchy of Luxembourg",
+        "Grand Duché de Luxembourg",
+        "Grand Duche de Luxembourg",
+        "Luxemburg"
+      ],
+      "clues": {
+        "gold": "This country's capital was originally built atop the Bock cliffs as a fortress overlooking the Alzette River. The treaty allowing free travel within EU member states is named for this country's town of Schengen.",
+        "silver": "The smallest member of the European Coal and Steel Community, a precursor to the EU, was this Grand Duchy.",
+        "bronze": "For 10 points, name the small European country located between France, Germany, and Belgium."
+      },
+      "explainer": {
+        "summary": "Luxembourg is a small, wealthy landlocked country in Western Europe bordered by Belgium, France, and Germany. It is the world's only remaining sovereign Grand Duchy and a founding member of the European Union.",
+        "funFact": "In 2020, Luxembourg became the first country in the world to make all public transportation—trains, trams, and buses—completely free for everyone.",
+        "articleTitle": "Luxembourg",
+        "articleUrl": "https://en.wikipedia.org/wiki/Luxembourg",
+        "videoTitle": "Geography Now! Luxembourg",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Luxembourg geography facts Schengen for kids"
+      }
+    },
+    {
+      "id": "msnct26-p23-t13",
+      "category": "World Geography",
+      "answer": "Afghanistan",
+      "acceptable": [
+        "Afghanistan",
+        "Islamic Republic of Afghanistan",
+        "Islamic Emirate of Afghanistan",
+        "Jomhuri-ye Eslami-ye Afghanistan",
+        "Imarat-e Islami-e Afghanistan"
+      ],
+      "clues": {
+        "gold": "This present-day country contains the ancient site of Balkh near the city of Mazar-i-Sharif. This country's northeastern extreme extends to the Wakhan Corridor in its portion of the Hindu Kush mountains.",
+        "silver": "The Helmand River drains much of this country's south, including the area around its second most populous city, Kandahar.",
+        "bronze": "Pashto and Dari are the two main languages of—for 10 points—what country led by the Taliban from Kabul?"
+      },
+      "explainer": {
+        "summary": "Afghanistan is a mountainous, landlocked country at the crossroads of Central and South Asia whose capital is Kabul. Its main languages are Pashto and Dari, and its rugged landscape is dominated by the Hindu Kush mountains.",
+        "funFact": "The narrow Wakhan Corridor in northeastern Afghanistan was created in the 1890s as a buffer strip between the British and Russian Empires and even gives Afghanistan a tiny border with China.",
+        "articleTitle": "Afghanistan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Afghanistan",
+        "videoTitle": "Geography Now! Afghanistan",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Afghanistan geography Hindu Kush Kabul facts for students"
+      }
+    },
+    {
+      "id": "msnct26-p23-t17",
+      "category": "Capitals & Landmarks",
+      "answer": "California",
+      "acceptable": [
+        "California",
+        "CA",
+        "State of California"
+      ],
+      "clues": {
+        "gold": "A much-photographed light-filled atrium is at the center of this state's Bradbury Building. In this state, the widow of William Winchester supposedly tried to appease the ghosts of people killed by Winchester rifles by building a strange, sprawling \"Mystery House.\"",
+        "silver": "A Frank Gehry concert hall in this state with stainless steel curves is named for Walt Disney.",
+        "bronze": "For 10 points, in what U.S. state is the Hollywood Bowl located?"
+      },
+      "explainer": {
+        "summary": "California is the most populous U.S. state and is home to famous architectural and cultural landmarks including San Jose's Winchester Mystery House and Los Angeles's Bradbury Building, Walt Disney Concert Hall, and Hollywood Bowl.",
+        "funFact": "The Winchester Mystery House in San Jose has 160 rooms, staircases that lead straight into ceilings, and doors that open onto blank walls.",
+        "articleTitle": "California",
+        "articleUrl": "https://en.wikipedia.org/wiki/California",
+        "videoTitle": "California Geography and Landmarks",
+        "videoChannel": "National Geographic Kids",
+        "videoSearchQuery": "California famous landmarks Hollywood Bowl Disney Concert Hall"
+      }
+    },
+    {
+      "id": "msnct26-p24-t06",
+      "category": "World Geography",
+      "answer": "Zimbabwe",
+      "acceptable": [
+        "Zimbabwe",
+        "Republic of Zimbabwe"
+      ],
+      "clues": {
+        "gold": "This present-day country is the site of an enigmatic structure referred to as the \"Conical Tower\" that may have been used as a granary. The name of this country is derived from a \"Great\" Shona-speaking city with many dry-stone buildings.",
+        "silver": "Much of this country's northern border is formed by the Zambezi River, which separates it from Zambia.",
+        "bronze": "For 10 points, what country in southern Africa has its capital at Harare?"
+      },
+      "explainer": {
+        "summary": "Zimbabwe is a landlocked country in southern Africa with its capital at Harare and the Zambezi River along its northern border. It is named after Great Zimbabwe, a medieval Shona stone city whose massive mortarless walls still stand today.",
+        "funFact": "In the Shona language, the word \"dzimba dza mabwe\" means \"houses of stone,\" which inspired the name of both the ancient ruins and the modern nation.",
+        "articleTitle": "Zimbabwe",
+        "articleUrl": "https://en.wikipedia.org/wiki/Zimbabwe",
+        "videoTitle": "Geography and Ancient Ruins of Zimbabwe",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Zimbabwe geography Harare Great Zimbabwe ruins explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t11",
+      "category": "Capitals & Landmarks",
+      "answer": "Milan",
+      "acceptable": [
+        "Milan",
+        "Milano",
+        "Milan Cathedral",
+        "Duomo di Milano",
+        "Milan Fashion Week",
+        "Settimana della Moda di Milano"
+      ],
+      "clues": {
+        "gold": "In this city, a huge iron and glass dome lies above the central octagonal area of an arcade designed by Giuseppe Mengoni. A gilded statue of Mary called the Madonnina tops a spire of this city's huge Gothic cathedral.",
+        "silver": "A wall in this city's convent of Santa Maria delle Grazie displays Leonardo da Vinci's painting The Last Supper.",
+        "bronze": "For 10 points, what northern Italian city hosts one of the four main fashion weeks?"
+      },
+      "explainer": {
+        "summary": "Milan is Italy's financial powerhouse and a global capital of fashion and design, located in the northern region of Lombardy. Its famous landmarks include the ornate Gothic Duomo cathedral, the glass-domed Galleria Vittorio Emanuele II, and Leonardo da Vinci's mural The Last Supper.",
+        "funFact": "Milan's massive Gothic cathedral, the Duomo di Milano, took nearly 600 years to finish—construction began in 1386 and the final details were completed in 1965.",
+        "articleTitle": "Milan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Milan",
+        "videoTitle": "Exploring Milan: Landmarks, Art, and History",
+        "videoChannel": "Rick Steves' Europe",
+        "videoSearchQuery": "Milan Italy landmarks Duomo Last Supper fashion capital"
+      }
+    },
+    {
+      "id": "msnct26-p24-t20",
+      "category": "World Geography",
+      "answer": "Massachusetts",
+      "acceptable": [
+        "Massachusetts",
+        "Commonwealth of Massachusetts",
+        "MA",
+        "University of Massachusetts"
+      ],
+      "clues": {
+        "gold": "To provide water for a city in this state, the towns of Dana and Enfield were abandoned to create the Quabbin Reservoir. This state's Pioneer Valley hosts the Five College Consortium, whose members include Hampshire, Mount Holyoke, and Smith Colleges.",
+        "silver": "The Basketball Hall of Fame is in Springfield in this state.",
+        "bronze": "Amherst hosts the flagship state university campus in—for 10 points—what most populous New England state?"
+      },
+      "explainer": {
+        "summary": "Massachusetts is the most populous state in New England, known for its historic cities, major universities, and capital at Boston. Western Massachusetts includes the Pioneer Valley college hub around Amherst and Springfield, where basketball was invented in 1891.",
+        "funFact": "Four entire towns were disincorporated and flooded in the 1930s to create the Quabbin Reservoir, which still supplies drinking water to Greater Boston today.",
+        "articleTitle": "Massachusetts",
+        "articleUrl": "https://en.wikipedia.org/wiki/Massachusetts",
+        "videoTitle": "Massachusetts Geography and History Overview",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Massachusetts geography Springfield Basketball Hall of Fame New England"
+      }
+    },
+    {
+      "id": "msnct26-p24-t23",
+      "category": "World Geography",
+      "answer": "Georgia",
+      "acceptable": [
+        "Georgia",
+        "Republic of Georgia",
+        "Sak'art'velo",
+        "Sakartvelo"
+      ],
+      "clues": {
+        "gold": "A billionaire in this country built a \"Glass House\" on a hill after leading a coalition named for this country's \"Dream\" to victory in 2012 parliamentary elections. In 2008 this country fought a five-day war with Russia over the separatist regions of South Ossetia and Abkhazia.",
+        "silver": "This country's 2003 Rose Revolution ousted Eduard Shevardnadze in favor of Mikheil Saakashvili.",
+        "bronze": "For 10 points, what country is governed from Tbilisi?"
+      },
+      "explainer": {
+        "summary": "Georgia is a mountainous country at the crossroads of Eastern Europe and Western Asia in the Caucasus region, with its capital at Tbilisi. Since gaining independence from the Soviet Union in 1991, its modern history has included the 2003 Rose Revolution and a 2008 conflict with Russia.",
+        "funFact": "Archaeologists have found 8,000-year-old clay wine jars in Georgia, making it the oldest known winemaking region in the world.",
+        "articleTitle": "Georgia (country)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Georgia_(country)",
+        "videoTitle": "Geography and History of the Country of Georgia",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Georgia country Tbilisi Caucasus geography history explained"
+      }
+    },
+    {
+      "id": "msnct26-pe-t07",
+      "category": "Physical Geography",
+      "answer": "Mount Fuji",
+      "acceptable": [
+        "Fuji",
+        "Fujisan",
+        "Mt. Fuji",
+        "Mt Fuji"
+      ],
+      "clues": {
+        "gold": "This is the tallest of the \"Three Holy Mountains,\" one of which is Mount Tate.",
+        "silver": "This mountain, which is seen in the background of The Great Wave off Kanagawa, last erupted in 1707, depositing ash in the provinces of Sagami and Izu.",
+        "bronze": "For 10 points—what mountain on Honshu is the tallest in Japan?"
+      },
+      "explainer": {
+        "summary": "Mount Fuji (Fujisan) is an iconic, snow-capped stratovolcano on Japan's main island of Honshu, rising 3,776 meters (12,389 feet) as the country's highest peak and a celebrated subject in Japanese art.",
+        "funFact": "Even though Mount Fuji has not erupted since the Hoei eruption of 1707, geologists still classify it as an active volcano.",
+        "articleTitle": "Mount Fuji — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mount_Fuji",
+        "videoTitle": "Mount Fuji: Japan's Iconic Volcano",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "Mount Fuji Japan geography volcano facts for students"
+      }
+    },
+    {
+      "id": "msnct26-xe-t01",
+      "category": "World Geography",
+      "answer": "New Hampshire",
+      "acceptable": [
+        "NH"
+      ],
+      "clues": {
+        "gold": "Geological formations called “monadnocks” take their name from an isolated peak in this state. A 2003 rockfall in this state’s Franconia Notch State Park destroyed a granite formation known as the “Great Stone Face” or “Old Man of the Mountain.”",
+        "silver": "This state’s Presidential Range contains the highest peak in the northeastern U.S., Mount Washington.",
+        "bronze": "For 10 points, what New England state borders both Maine and Vermont?"
+      },
+      "explainer": {
+        "summary": "New Hampshire is a New England state known for the White Mountains, including Mount Washington, the tallest peak in the northeastern United States. Its famous Old Man of the Mountain rock profile appeared on the state quarter before collapsing in 2003.",
+        "funFact": "Mount Washington once recorded a surface wind speed of 231 miles per hour in 1934, which stood as the world record for over 60 years.",
+        "articleTitle": "New Hampshire",
+        "articleUrl": "https://en.wikipedia.org/wiki/New_Hampshire",
+        "videoTitle": "New Hampshire State Facts and Geography",
+        "videoChannel": "Homeschool Pop",
+        "videoSearchQuery": "New Hampshire geography Mount Washington Old Man of the Mountain for kids"
+      }
+    },
+    {
+      "id": "msnct26-xe-t06",
+      "category": "World Geography",
+      "answer": "Cyprus",
+      "acceptable": [
+        "Republic of Cyprus",
+        "Kypros",
+        "Kipriaki Dimokratia",
+        "Kibris Cumhuriyeti"
+      ],
+      "clues": {
+        "gold": "This island secured its sovereignty in 1960 through the London and Zürich Agreements. Another country’s Regime of the Colonels toppled this country’s president Makarios III.",
+        "silver": "The rival taksim and enosis movements divide this island, where a 1974 invasion spawned the creation of the Green Line.",
+        "bronze": "A republic recognized only by Turkey occupies the north of, for 10 points, what Mediterranean island whose capital is Nicosia?"
+      },
+      "explainer": {
+        "summary": "Cyprus is the third-largest island in the Mediterranean Sea, located south of Turkey. Since 1974, a U.N.-patrolled buffer zone called the Green Line has divided the island and its capital, Nicosia, between the internationally recognized Republic of Cyprus and Turkish-backed Northern Cyprus.",
+        "funFact": "Nicosia is the world’s last divided capital city, with checkpoints allowing pedestrians to walk between the Greek Cypriot south and Turkish Cypriot north.",
+        "articleTitle": "Cyprus",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cyprus",
+        "videoTitle": "Geography Now! Cyprus",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Cyprus geography history Nicosia Green Line explained"
+      }
+    },
+    {
+      "id": "msnct26-xe-t12",
+      "category": "World Geography",
+      "answer": "Portugal",
+      "acceptable": [
+        "Portuguese Republic",
+        "República Portuguesa",
+        "Republica Portuguesa"
+      ],
+      "clues": {
+        "gold": "A 2007 treaty signed in this country’s capital streamlined the decision making process in the European Union. Mariza, a contemporary musician from this country, sings in its melancholic fado style.",
+        "silver": "A Nobel Laureate from this country wrote the novels The Stone Raft and Blindness.",
+        "bronze": "José Saramago and soccer star Cristiano Ronaldo both hail, for 10 points, from what country whose capital is Lisbon?"
+      },
+      "explainer": {
+        "summary": "Portugal is a southwestern European country on the Atlantic coast of the Iberian Peninsula, with Lisbon as its capital. It is celebrated for its soulful fado music, maritime heritage, Nobel-winning author José Saramago, and soccer icon Cristiano Ronaldo.",
+        "funFact": "Portugal produces about half of the world’s natural cork, harvested sustainably from the bark of cork oak trees without cutting the trees down.",
+        "articleTitle": "Portugal",
+        "articleUrl": "https://en.wikipedia.org/wiki/Portugal",
+        "videoTitle": "Geography Now! Portugal",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Portugal geography Lisbon fado culture facts for students"
+      }
+    }
+  ]
+}

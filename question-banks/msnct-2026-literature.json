@@ -1,0 +1,1925 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "msnct-2026-literature",
+  "title": "2026 MSNCT Complete — Literature",
+  "description": "Pyramidal literature tossups from all 24 packets plus Prelims and Playoffs Extra Questions of the 2026 NAQT Middle School National Championship Tournament.",
+  "author": "Coach",
+  "subject": {
+    "id": "literature",
+    "name": "Literature",
+    "shortName": "Literature",
+    "categories": [
+      "World Literature",
+      "Authors & Poetry",
+      "Classic Stories"
+    ]
+  },
+  "questions": [
+    {
+      "id": "msnct26-p1-t05",
+      "category": "World Literature",
+      "answer": "The Metamorphosis",
+      "acceptable": [
+        "Metamorphosis",
+        "The Transformation",
+        "Die Verwandlung"
+      ],
+      "clues": {
+        "gold": "In this novella, a 'chief clerk' makes an early morning visit to the home of a traveling salesman who has not shown up for work.",
+        "silver": "Its protagonist shocks three lodgers by creeping out of his bedroom to listen to a violin performance by his sister Grete.",
+        "bronze": "For 10 points, name this Franz Kafka novella in which Gregor Samsa wakes up transformed into a giant bug."
+      },
+      "explainer": {
+        "summary": "Published in 1915, Franz Kafka's German-language novella 'The Metamorphosis' explores alienation and family duty after traveling salesman Gregor Samsa mysteriously turns into an insect.",
+        "funFact": "Kafka specifically asked his publisher not to draw the insect on the book's cover so readers would have to imagine Gregor's form themselves.",
+        "articleTitle": "The Metamorphosis — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Metamorphosis",
+        "videoTitle": "Why Should You Read Kafka's 'The Metamorphosis'?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Franz Kafka The Metamorphosis summary explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t12",
+      "category": "World Literature",
+      "answer": "The Merchant of Venice",
+      "acceptable": [
+        "Merchant of Venice"
+      ],
+      "clues": {
+        "gold": "In a subplot of this play, Nerissa and her lady Portia disguise themselves and trick their husbands into giving away their wedding rings.",
+        "silver": "In its main plot, Antonio agrees to a 3,000-ducat loan whose penalty for nonpayment is a pound of his own flesh.",
+        "bronze": "For 10 points, name this William Shakespeare play featuring the moneylender Shylock."
+      },
+      "explainer": {
+        "summary": "William Shakespeare's 'The Merchant of Venice' follows the merchant Antonio, who borrows money from the moneylender Shylock to help his friend Bassanio, leading to a dramatic courtroom showdown.",
+        "funFact": "The famous phrase 'All that glisters is not gold' comes from a riddle inside one of the three caskets in this play.",
+        "articleTitle": "The Merchant of Venice — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Merchant_of_Venice",
+        "videoTitle": "The Merchant of Venice Summary and Themes",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Shakespeare The Merchant of Venice summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t16",
+      "category": "Classic Stories",
+      "answer": "Bridge to Terabithia",
+      "acceptable": [
+        "The Bridge to Terabithia"
+      ],
+      "clues": {
+        "gold": "In this Newbery Medal-winning novel, Principal Turner insists that 'God Bless America' be included in music classes taught by the free-spirited Miss Edmunds.",
+        "silver": "Its fifth-grade protagonist practices running all summer only to lose a schoolyard race to the new girl next door.",
+        "bronze": "For 10 points, name this Katherine Paterson novel in which friends Jess Aarons and Leslie Burke create an imaginary forest kingdom."
+      },
+      "explainer": {
+        "summary": "Katherine Paterson's 1977 novel 'Bridge to Terabithia' tells the moving story of fifth-graders Jess and Leslie, who swing on a rope across a creek to reach their secret imaginary kingdom.",
+        "funFact": "Paterson wrote the book to help her young son David cope after his real-life best friend was tragically struck by lightning.",
+        "articleTitle": "Bridge to Terabithia (novel) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(novel)",
+        "videoTitle": "Bridge to Terabithia Book Summary",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Bridge to Terabithia Katherine Paterson book summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t19",
+      "category": "Authors & Poetry",
+      "answer": "Albert Camus",
+      "acceptable": [
+        "Camus"
+      ],
+      "clues": {
+        "gold": "This Nobel Prize-winning author wrote about a schoolteacher named Daru who offers a prisoner the chance to go free in 'The Guest,' from his collection Exile and the Kingdom.",
+        "silver": "In his best-known novel, an unnamed man is killed on a sun-drenched beach after bright glare blinds the narrator Meursault.",
+        "bronze": "For 10 points, name this French-Algerian author and philosopher who wrote The Stranger."
+      },
+      "explainer": {
+        "summary": "Albert Camus (1913–1960) was a French-Algerian writer and philosopher associated with absurdism who won the 1957 Nobel Prize in Literature for works such as 'The Stranger' and 'The Plague.'",
+        "funFact": "Before becoming famous as a writer, Camus loved soccer and played goalkeeper for his university team in Algeria.",
+        "articleTitle": "Albert Camus — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Albert_Camus",
+        "videoTitle": "Introduction to Albert Camus and The Stranger",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Albert Camus The Stranger explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t22",
+      "category": "Authors & Poetry",
+      "answer": "Henry David Thoreau",
+      "acceptable": [
+        "Thoreau",
+        "Henry Thoreau"
+      ],
+      "clues": {
+        "gold": "This author described an 1839 boating trip he took with his brother John in a book partly set on the Merrimack River.",
+        "silver": "He wrote that he wished to 'live deliberately' in a famous book recounting his two-year stay in a small cabin by a pond near Concord, Massachusetts.",
+        "bronze": "For 10 points, name this American transcendentalist author who wrote Walden."
+      },
+      "explainer": {
+        "summary": "Henry David Thoreau (1817–1862) was an American naturalist, essayist, and transcendentalist best known for 'Walden' and his influential essay 'Civil Disobedience.'",
+        "funFact": "Thoreau's family ran a pencil factory in Concord, and he helped invent a better mixture of graphite and clay that made smoother American pencils.",
+        "articleTitle": "Henry David Thoreau — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+        "videoTitle": "Henry David Thoreau and Walden Explained",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Henry David Thoreau Walden transcendentalist explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t01",
+      "category": "Authors & Poetry",
+      "answer": "George Orwell",
+      "acceptable": [
+        "Orwell",
+        "Eric Arthur Blair",
+        "Eric Blair",
+        "Blair"
+      ],
+      "clues": {
+        "gold": "This author compared himself to a \"puppet\" pushed by the will of a crowd in an essay named for an act of violence undertaken \"to avoid looking a fool.\"",
+        "silver": "In a novel by this author, leaders of Oceania claim \"war is peace.\"",
+        "bronze": "For 10 points, what Englishman wrote \"Shooting an Elephant\" and Nineteen Eighty-Four?"
+      },
+      "explainer": {
+        "summary": "George Orwell (born Eric Arthur Blair) was an English novelist and essayist famous for critiquing totalitarianism and imperialism in works like Animal Farm, Nineteen Eighty-Four, and \"Shooting an Elephant.\"",
+        "funFact": "He chose the pen name \"George Orwell\" after King George V and the River Orwell in Suffolk, England, where he lived as a young man.",
+        "articleTitle": "George Orwell",
+        "articleUrl": "https://en.wikipedia.org/wiki/George_Orwell",
+        "videoTitle": "Why should you read \"1984\"?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "George Orwell 1984 Shooting an Elephant explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t06",
+      "category": "Classic Stories",
+      "answer": "Holes",
+      "acceptable": [
+        "Holes"
+      ],
+      "clues": {
+        "gold": "In this novel, an ex-smoker who compulsively eats sunflower seeds goes into spasms after being hit by a woman wearing nail polish made with rattlesnake venom.",
+        "silver": "In this novel, Mr. Sir helps the Warden look for treasure at Camp Green Lake.",
+        "bronze": "For 10 points, what Louis Sachar novel follows Stanley Yelnats as he is forced to dig every day at Camp Green Lake?"
+      },
+      "explainer": {
+        "summary": "Holes is a 1998 Newbery Medal-winning novel by Louis Sachar about Stanley Yelnats, a boy wrongly sent to Camp Green Lake where campers are forced to dig in the dry desert lakebed so the Warden can secretly search for buried outlaw treasure.",
+        "funFact": "Stanley Yelnats's full name is a palindrome—spelled the same forwards and backwards—a tradition passed down through his family.",
+        "articleTitle": "Holes (novel)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Holes_(novel)",
+        "videoTitle": "Holes by Louis Sachar Book Summary",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Holes Louis Sachar summary Stanley Yelnats for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t11",
+      "category": "Authors & Poetry",
+      "answer": "Langston Hughes",
+      "acceptable": [
+        "Hughes",
+        "James Mercer Langston Hughes"
+      ],
+      "clues": {
+        "gold": "A poem by this author that imagines a time when \"Abe Lincoln went down to New Orleans\" depicts natural phenomena \"older than the flow of human blood.\"",
+        "silver": "This poet asked \"does it dry up / like a raisin in the sun?\" in a poem about a \"dream deferred.\"",
+        "bronze": "For 10 points, name this African-American poet of \"Harlem.\""
+      },
+      "explainer": {
+        "summary": "Langston Hughes was a leading writer of the Harlem Renaissance whose jazz-influenced poems, including \"Harlem\" and \"The Negro Speaks of Rivers,\" celebrated Black life and voiced hopes for equality.",
+        "funFact": "Lorraine Hansberry took the title of her famous play A Raisin in the Sun directly from a line in Hughes's poem \"Harlem.\"",
+        "articleTitle": "Langston Hughes",
+        "articleUrl": "https://en.wikipedia.org/wiki/Langston_Hughes",
+        "videoTitle": "Langston Hughes and the Harlem Renaissance",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Langston Hughes Harlem Renaissance poetry for students"
+      }
+    },
+    {
+      "id": "msnct26-p03-t05",
+      "category": "Classic Stories",
+      "answer": "Boo Radley",
+      "acceptable": [
+        "Boo Radley",
+        "Arthur Radley",
+        "Boo",
+        "Radley",
+        "Arthur"
+      ],
+      "clues": {
+        "gold": "This character places a blanket over a girl's shoulders as Maudie Atkinson's house burns down.",
+        "silver": "This character, who is rumored to have stabbed his father with scissors, lives with his brother Nathan in Maycomb.",
+        "bronze": "For 10 points—what shy man is feared by the neighborhood kids in To Kill a Mockingbird?"
+      },
+      "explainer": {
+        "summary": "Arthur \"Boo\" Radley is the reclusive neighbor in Harper Lee's novel To Kill a Mockingbird. Although Scout, Jem, and Dill initially fear him because of town gossip, he secretly leaves them gifts in a tree knothole and later saves their lives.",
+        "funFact": "Boo Radley represents one of the novel's symbolic \"mockingbirds\"—a gentle soul who harms no one and only helps others.",
+        "articleTitle": "To Kill a Mockingbird",
+        "articleUrl": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird",
+        "videoTitle": "To Kill a Mockingbird Character Analysis: Boo Radley",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Boo Radley To Kill a Mockingbird explained"
+      }
+    },
+    {
+      "id": "msnct26-p03-t15",
+      "category": "Authors & Poetry",
+      "answer": "William Shakespeare",
+      "acceptable": [
+        "William Shakespeare",
+        "Shakespeare"
+      ],
+      "clues": {
+        "gold": "A poem by this author observes that he has seen \"roses damasked,\" though he sees \"no such roses\" in the \"cheeks\" of the woman he loves.",
+        "silver": "About 30 of this man's poems depict his relationship with a \"Dark Lady.\"",
+        "bronze": "\"My mistress' eyes are nothing like the sun\" begins one of—for 10 points—what poet's 154 sonnets?"
+      },
+      "explainer": {
+        "summary": "William Shakespeare published 154 sonnets in 1609, including Sonnet 130 (\"My mistress' eyes are nothing like the sun\"), which playfully pokes fun at exaggerated love-poetry clichés while expressing real affection.",
+        "funFact": "Scholars still debate the true identities of the \"Fair Youth\" and the \"Dark Lady\" featured throughout Shakespeare's sonnet sequence.",
+        "articleTitle": "Shakespeare's sonnets",
+        "articleUrl": "https://en.wikipedia.org/wiki/Shakespeare%27s_sonnets",
+        "videoTitle": "Why Shakespeare Loved Iambic Pentameter",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "William Shakespeare Sonnet 130 Dark Lady explained"
+      }
+    },
+    {
+      "id": "msnct26-p04-t02",
+      "category": "Classic Stories",
+      "answer": "Are You My Mother?",
+      "acceptable": [
+        "Are You My Mother?",
+        "Are You My Mother"
+      ],
+      "clues": {
+        "gold": "In this book, a construction machine called a \"Snort\" carries the main character home.",
+        "silver": "A kitten, a hen, a dog, and a cow are approached by this book's newly hatched protagonist.",
+        "bronze": "P. D. Eastman wrote—for 10 points—what picture book in which a bird asks the title question while searching for a parent?"
+      },
+      "explainer": {
+        "summary": "Are You My Mother? is a 1960 children's picture book written and illustrated by P. D. Eastman. A baby bird hatches while its mother is away finding food and asks various animals and vehicles—including a steam shovel it calls a \"Snort\"—whether they are its mother.",
+        "funFact": "P. D. Eastman worked closely with Theodor Geisel (Dr. Seuss) as part of Random House's Beginner Books series, which used simple vocabulary to help young children learn to read.",
+        "videoTitle": "Are You My Mother? Read Aloud",
+        "videoChannel": "StoryTime",
+        "videoSearchQuery": "Are You My Mother P. D. Eastman read aloud"
+      }
+    },
+    {
+      "id": "msnct26-p04-t10",
+      "category": "Classic Stories",
+      "answer": "Ebenezer Scrooge",
+      "acceptable": [
+        "Ebenezer Scrooge",
+        "Scrooge",
+        "Ebenezer"
+      ],
+      "clues": {
+        "gold": "This man is accused of having a \"golden idol\" in his heart by his fiancée Belle.",
+        "silver": "Near the end of the novella in which he appears, this man buys a large turkey for the Cratchit family's celebration.",
+        "bronze": "For 10 points, what selfish old man is visited by ghosts in Charles Dickens's A Christmas Carol?"
+      },
+      "explainer": {
+        "summary": "Ebenezer Scrooge is the miserly protagonist of Charles Dickens's 1843 novella A Christmas Carol. After being visited on Christmas Eve by his former partner Jacob Marley and the Ghosts of Christmas Past, Present, and Yet to Come, he transforms into a generous, kind-hearted man.",
+        "funFact": "Scrooge became so famous as a symbol of stinginess that \"scrooge\" entered everyday English dictionaries as a word for a greedy or grumpy person.",
+        "articleTitle": "Ebenezer Scrooge",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ebenezer_Scrooge",
+        "videoTitle": "A Christmas Carol Summary and Analysis",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Ebenezer Scrooge A Christmas Carol summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p04-t14",
+      "category": "Authors & Poetry",
+      "answer": "Trees",
+      "acceptable": [
+        "Trees"
+      ],
+      "clues": {
+        "gold": "The subject of this poem \"intimately lives with rain\" and has \"a nest of robins in her hair.\"",
+        "silver": "This poem written in rhyming couplets claims that \"poems are made by fools like me,\" while \"only God\" can make the title objects.",
+        "bronze": "For 10 points, name this lyric poem by Joyce Kilmer about the title \"leafy\" plants."
+      },
+      "explainer": {
+        "summary": "\"Trees\" is a famous 12-line lyric poem written by American poet Joyce Kilmer in 1913. Opening with \"I think that I shall never see / A poem lovely as a tree,\" it uses rhyming couplets to personify a tree and praise nature's beauty.",
+        "funFact": "Joyce Kilmer was killed in action in France during World War I in 1918, and a memorial forest in North Carolina is named in his honor.",
+        "articleTitle": "Trees (poem)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Trees_(poem)",
+        "videoTitle": "Trees by Joyce Kilmer Poem Reading",
+        "videoChannel": "Poetry Foundation",
+        "videoSearchQuery": "Trees poem Joyce Kilmer reading analysis"
+      }
+    },
+    {
+      "id": "msnct26-p05-t11",
+      "category": "Authors & Poetry",
+      "answer": "John Milton",
+      "acceptable": [
+        "Milton"
+      ],
+      "clues": {
+        "gold": "This author wrote about people who \"serve\" although they \"only stand and wait\" in a sonnet that begins \"when I consider how my light is spent.\"",
+        "silver": "A poem by this author depicts the temptation of Eve by Satan, who builds a city in Hell with other rebel angels.",
+        "bronze": "For 10 points, what English poet wrote Paradise Lost?"
+      },
+      "explainer": {
+        "summary": "John Milton was a 17th-century English poet and political writer whose blank-verse epic Paradise Lost retells the biblical fall of humanity and the rebellion of Satan.",
+        "funFact": "Milton had gone completely blind by 1652, so he composed the more than 10,000 lines of Paradise Lost in his head and dictated them aloud to assistants and his daughters.",
+        "articleTitle": "John Milton — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Milton",
+        "videoTitle": "John Milton and Paradise Lost Explained",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "John Milton Paradise Lost biography explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t18",
+      "category": "Authors & Poetry",
+      "answer": "Stephen Crane",
+      "acceptable": [
+        "Crane",
+        "Stephen Townley Crane"
+      ],
+      "clues": {
+        "gold": "A story by this man that opens \"none of them knew the color of the sky\" depicts the death of an \"oiler\" named Billie.",
+        "silver": "The 304th New York Infantry Regiment fights an unnamed battle in a novel by this man about Henry Fleming.",
+        "bronze": "For 10 points, what author of The Red Badge of Courage wrote the short story \"The Open Boat\"?"
+      },
+      "explainer": {
+        "summary": "Stephen Crane was a pioneering American realist and naturalist author best known for his Civil War novel The Red Badge of Courage and his shipwreck survival story 'The Open Boat.'",
+        "funFact": "Even though The Red Badge of Courage was praised by Civil War veterans for its vivid combat realism, Crane was born six years after the war ended and had never seen a battle when he wrote it!",
+        "articleTitle": "Stephen Crane — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Stephen_Crane",
+        "videoTitle": "Stephen Crane and The Red Badge of Courage",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Stephen Crane Red Badge of Courage The Open Boat summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t22",
+      "category": "Classic Stories",
+      "answer": "The Giver",
+      "acceptable": [
+        "Giver"
+      ],
+      "clues": {
+        "gold": "In this novel, knowledge that elephants mourn the dead leads the protagonist to comment on a \"comfort object\" used by Lily.",
+        "silver": "Characters in this book describe death as a \"release\" into \"Elsewhere.\"",
+        "bronze": "For 10 points, in what novel by Lois Lowry does Jonas become the Receiver of Memory at the Ceremony of Twelve?"
+      },
+      "explainer": {
+        "summary": "Lois Lowry's 1993 Newbery Medal-winning dystopian novel The Giver follows twelve-year-old Jonas, who is selected to hold his tightly controlled community's memories of color, emotion, pain, and history.",
+        "funFact": "Lois Lowry was inspired to write The Giver after visiting her aging father, who had lost many of his memories, which made her wonder what a society would look like if it deliberately erased painful memories.",
+        "articleTitle": "The Giver — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Giver",
+        "videoTitle": "The Giver by Lois Lowry — Summary and Themes",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "The Giver Lois Lowry summary Jonas Receiver of Memory for students"
+      }
+    },
+    {
+      "id": "msnct26-p06-t03",
+      "category": "Classic Stories",
+      "answer": "Ramona Quimby",
+      "acceptable": [
+        "Ramona",
+        "Quimby",
+        "Ramona Geraldine Quimby",
+        "Ramona the Pest"
+      ],
+      "clues": {
+        "gold": "This character has to get a haircut after making a crown out of burrs. Picky-picky the cat is wary of this loud character, who plays with Howie Kemp on Portland's Klickitat Street.",
+        "silver": "This girl is called a \"pest\" by her sister Beezus.",
+        "bronze": "For 10 points, name this title girl of novels by Beverly Cleary."
+      },
+      "explainer": {
+        "summary": "Ramona Quimby is the spirited, imaginative young heroine of a beloved series of children's novels by Beverly Cleary, including Ramona the Pest and Ramona Quimby, Age 8.",
+        "funFact": "Beverly Cleary named Klickitat Street after a real street in Portland, Oregon, where she grew up, and the city now has bronze statues of Ramona, Henry Huggins, and Ribsy in Grant Park.",
+        "articleTitle": "Ramona Quimby",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ramona_Quimby",
+        "videoTitle": "Beverly Cleary and the World of Ramona Quimby",
+        "videoChannel": "PBS Books",
+        "videoSearchQuery": "Ramona Quimby Beverly Cleary books summary"
+      }
+    },
+    {
+      "id": "msnct26-p06-t06",
+      "category": "Authors & Poetry",
+      "answer": "Ralph Waldo Emerson",
+      "acceptable": [
+        "Emerson"
+      ],
+      "clues": {
+        "gold": "This author declared that \"beauty is its own excuse for being\" in his poem \"The Rhodora.\"",
+        "silver": "A work by this man that urges readers to reject conformity describes a \"foolish consistency\" as the \"hobgoblin of little minds.\"",
+        "bronze": "For 10 points, what transcendentalist thinker wrote the essay \"Self-Reliance\"?"
+      },
+      "explainer": {
+        "summary": "Ralph Waldo Emerson was a 19th-century American essayist, poet, and leader of the Transcendentalist movement who championed individualism and connection with nature in essays like \"Self-Reliance.\"",
+        "funFact": "Emerson mentored fellow writer Henry David Thoreau and even let Thoreau build his famous cabin on land Emerson owned beside Walden Pond.",
+        "articleTitle": "Ralph Waldo Emerson",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+        "videoTitle": "Ralph Waldo Emerson and Transcendentalism",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Ralph Waldo Emerson Self-Reliance transcendentalism explained"
+      }
+    },
+    {
+      "id": "msnct26-p06-t10",
+      "category": "World Literature",
+      "answer": "Don Quixote",
+      "acceptable": [
+        "The Ingenious Gentleman Don Quixote de la Mancha",
+        "Don Quixote de la Mancha",
+        "El ingenioso hidalgo don Quijote de la Mancha",
+        "Don Quijote"
+      ],
+      "clues": {
+        "gold": "In this novel, a curate and a barber participate in an \"inquisition of the books\" at a nobleman's house.",
+        "silver": "This novel's title character, who is mocked by stable boys at an inn, rides a horse named Rocinante.",
+        "bronze": "For 10 points, what 17th-century novel about an aspiring knight is by Miguel de Cervantes?"
+      },
+      "explainer": {
+        "summary": "Don Quixote, published in two parts in 1605 and 1615 by Miguel de Cervantes, follows an aging Spanish nobleman who reads too many tales of chivalry and sets off on comical adventures as a self-proclaimed knight with his squire Sancho Panza.",
+        "funFact": "The famous scene where Don Quixote charges at windmills thinking they are giants gave English the idiom \"tilting at windmills,\" meaning fighting imaginary enemies.",
+        "articleTitle": "Don Quixote",
+        "articleUrl": "https://en.wikipedia.org/wiki/Don_Quixote",
+        "videoTitle": "Why Should You Read Don Quixote?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Why should you read Don Quixote TED-Ed summary"
+      }
+    },
+    {
+      "id": "msnct26-p07-t02",
+      "category": "Classic Stories",
+      "answer": "Frankenstein",
+      "acceptable": [
+        "Frankenstein",
+        "Frankenstein; or, The Modern Prometheus",
+        "The Modern Prometheus"
+      ],
+      "clues": {
+        "gold": "A character in this novel calls himself a \"fallen angel\" while lamenting that he \"ought to be\" an \"Adam.\"",
+        "silver": "This novel's events are recorded by Robert Walton, who meets the protagonist during an Arctic expedition.",
+        "bronze": "A scientist creates a sentient creature in—for 10 points—what Gothic novel by Mary Shelley?"
+      },
+      "explainer": {
+        "summary": "Published in 1818 by Mary Shelley, Frankenstein tells the story of scientist Victor Frankenstein, who brings a stitched-together creature to life and then abandons it. Framed through the Arctic letters of explorer Robert Walton, it is widely considered one of the first science fiction novels.",
+        "funFact": "Mary Shelley began writing Frankenstein at age 18 during a rainy summer ghost-story contest in Switzerland with Percy Bysshe Shelley and Lord Byron.",
+        "articleTitle": "Frankenstein",
+        "articleUrl": "https://en.wikipedia.org/wiki/Frankenstein",
+        "videoTitle": "Everything You Need to Know to Read Frankenstein",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Mary Shelley Frankenstein summary themes explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t08",
+      "category": "Classic Stories",
+      "answer": "Death of a Salesman",
+      "acceptable": [
+        "Death of a Salesman"
+      ],
+      "clues": {
+        "gold": "The protagonist of this play is preoccupied with being \"well liked,\" leading him to idolize his brother Ben and disparage bookish neighbor boy Bernard.",
+        "silver": "Linda is the mother of Biff and Happy, who worry about their aging father in this play.",
+        "bronze": "For 10 points, what tragic play by Arthur Miller centers on the aging father Willy Loman?"
+      },
+      "explainer": {
+        "summary": "Arthur Miller's 1949 Pulitzer Prize-winning tragedy follows Willy Loman, an aging man struggling with fading career prospects, strained relationships with his sons Biff and Happy, and the illusion of the American Dream.",
+        "funFact": "Miller originally considered titling the play \"The Inside of His Head\" because its staging blends Willy's present life with vivid flashbacks from his memories.",
+        "articleTitle": "Death of a Salesman",
+        "articleUrl": "https://en.wikipedia.org/wiki/Death_of_a_Salesman",
+        "videoTitle": "Death of a Salesman Summary & Themes",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Arthur Miller Death of a Salesman Willy Loman summary explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t19",
+      "category": "Classic Stories",
+      "answer": "Twelfth Night",
+      "acceptable": [
+        "Twelfth Night",
+        "Twelfth Night, or What You Will",
+        "Twelfth Night; or, What You Will",
+        "What You Will"
+      ],
+      "clues": {
+        "gold": "In this play, men hide in a \"box tree\" to watch another man read a fake love letter they left for him.",
+        "silver": "Sea captain Antonio saves a young man in this play but is arrested for his past crimes by Duke Orsino's men.",
+        "bronze": "Sebastian and Viola are shipwrecked twins in—for 10 points—what Shakespearean comedy?"
+      },
+      "explainer": {
+        "summary": "William Shakespeare's romantic comedy Twelfth Night follows shipwrecked twins Viola and Sebastian in the land of Illyria. Disguised as a young man named Cesario, Viola works for Duke Orsino, sparking a hilarious love triangle alongside a prank played on the pompous steward Malvolio.",
+        "funFact": "The play's title refers to the Twelfth Night of Christmas (Epiphany Eve), a medieval festival of feasting, music, and role-reversal pranks.",
+        "articleTitle": "Twelfth Night",
+        "articleUrl": "https://en.wikipedia.org/wiki/Twelfth_Night",
+        "videoTitle": "Twelfth Night Summary & Characters",
+        "videoChannel": "Overly Sarcastic Productions",
+        "videoSearchQuery": "Shakespeare Twelfth Night Viola Sebastian Malvolio summary explained"
+      }
+    },
+    {
+      "id": "msnct26-p08-t05",
+      "category": "Classic Stories",
+      "answer": "The Secret Garden",
+      "acceptable": [
+        "The Secret Garden",
+        "Secret Garden"
+      ],
+      "clues": {
+        "gold": "In this novel's first chapter, \"There Is No One Left,\" a cholera outbreak kills an \"Ayah\" at an Indian bungalow.",
+        "silver": "Exercise in this novel's title setting improves the health of Colin Craven.",
+        "bronze": "For 10 points, Frances Hodgson Burnett wrote what novel named for a hidden space where Mary Lennox grows plants?"
+      },
+      "explainer": {
+        "summary": "Published in 1911 by Frances Hodgson Burnett, The Secret Garden follows Mary Lennox, a spoiled orphan sent from India to live at her uncle's Yorkshire estate. With her friend Dickon and her sickly cousin Colin Craven, Mary restores a locked, neglected garden and transforms all of their lives.",
+        "funFact": "Burnett was inspired to write the novel after she moved to Great Maytham Hall in England, where she discovered and restored a walled rose garden of her own.",
+        "articleTitle": "The Secret Garden - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Secret_Garden",
+        "videoTitle": "The Secret Garden Summary and Themes",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "The Secret Garden Frances Hodgson Burnett summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p08-t09",
+      "category": "World Literature",
+      "answer": "Great Expectations",
+      "acceptable": [
+        "Great Expectations"
+      ],
+      "clues": {
+        "gold": "This novel describes the Blue Boar hotel, where a waiter shames the protagonist for ingratitude to Mr. Pumblechook.",
+        "silver": "A moldering wedding cake is preserved at Satis House by the jilted Miss Havisham in this novel.",
+        "bronze": "For 10 points, Pip unexpectedly comes into wealth in what novel by Charles Dickens?"
+      },
+      "explainer": {
+        "summary": "Charles Dickens's 1861 novel Great Expectations tells the coming-of-age story of an orphan named Pip who receives a mysterious fortune to become a gentleman in London. Although Pip assumes his benefactor is the wealthy, eccentric Miss Havisham, he later learns the money came from Abel Magwitch, a convict he once helped.",
+        "funFact": "Dickens originally wrote a sadder ending in which Pip and Estella stay apart, but he revised it to a more hopeful ending at the suggestion of fellow novelist Edward Bulwer-Lytton.",
+        "articleTitle": "Great Expectations - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Great_Expectations",
+        "videoTitle": "Great Expectations by Charles Dickens Summary",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Great Expectations Charles Dickens Pip Miss Havisham summary"
+      }
+    },
+    {
+      "id": "msnct26-p08-t15",
+      "category": "Classic Stories",
+      "answer": "Jim",
+      "acceptable": [
+        "Jim"
+      ],
+      "clues": {
+        "gold": "This character regrets slapping his daughter Elizabeth before he realized that she was deaf.",
+        "silver": "This character, who carries a hairball from an ox's stomach as a charm, hides in a cave on Jackson's Island.",
+        "bronze": "For 10 points, Miss Watson owns what enslaved man who accompanies Huckleberry Finn on a raft?"
+      },
+      "explainer": {
+        "summary": "Jim is a central character in Mark Twain's 1884 novel Adventures of Huckleberry Finn. After escaping slavery to avoid being sold away from his family, he travels down the Mississippi River on a raft with Huck, becoming a loyal friend and father figure to the boy.",
+        "funFact": "In 2024, author Percival Everett won the Pulitzer Prize for Fiction for James, a retelling of Huckleberry Finn told entirely from Jim's perspective.",
+        "articleTitle": "Jim (Huckleberry Finn) - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Jim_(Huckleberry_Finn)",
+        "videoTitle": "Adventures of Huckleberry Finn Summary and Analysis",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Huckleberry Finn Jim Mark Twain character analysis for students"
+      }
+    },
+    {
+      "id": "msnct26-p09-t01",
+      "category": "Authors & Poetry",
+      "answer": "O Captain! My Captain!",
+      "acceptable": [
+        "O Captain! My Captain!",
+        "O Captain My Captain",
+        "Oh Captain! My Captain!",
+        "Oh Captain My Captain"
+      ],
+      "clues": {
+        "gold": "The speaker of this poem declares that \"the bugle trills\" for the title figure, who is urged to \"rise up.\"",
+        "silver": "This poem contrasts the joy of a \"voyage closed and done\" with a leader who has \"fallen cold and dead.\"",
+        "bronze": "The assassination of Abraham Lincoln inspired—for 10 points—what poem by Walt Whitman?"
+      },
+      "explainer": {
+        "summary": "\"O Captain! My Captain!\" is an 1865 elegy by Walt Whitman mourning the assassination of President Abraham Lincoln. The poem uses an extended metaphor comparing the United States to a ship returning safely from the storm of the Civil War while its captain lies dead on the deck.",
+        "funFact": "Unlike most of Whitman's famous free-verse poetry, \"O Captain! My Captain!\" uses a regular rhyme scheme and meter, which helped make it his most popular poem during his lifetime.",
+        "articleTitle": "O Captain! My Captain! — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/O_Captain!_My_Captain!",
+        "videoTitle": "O Captain! My Captain! Poem Summary and Analysis",
+        "videoChannel": "TED-Ed / Literature",
+        "videoSearchQuery": "O Captain My Captain Walt Whitman poem explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p09-t04",
+      "category": "World Literature",
+      "answer": "Ophelia",
+      "acceptable": [
+        "Ophelia"
+      ],
+      "clues": {
+        "gold": "A monologue describes how this character's \"clothes spread wide\" and made her seem \"mermaid-like.\"",
+        "silver": "This character hands out rue, rosemary, and other symbolic flowers while Horatio looks on.",
+        "bronze": "For 10 points—what daughter of Polonius drowns after being driven to madness by Prince Hamlet?"
+      },
+      "explainer": {
+        "summary": "Ophelia is a tragic character in William Shakespeare's play Hamlet, the daughter of the royal counselor Polonius and sister of Laertes. After Hamlet rejects her and accidentally kills her father, she loses her mind and drowns in a brook, an event described in a famous speech by Queen Gertrude.",
+        "funFact": "One of the moons of Uranus is named Ophelia, continuing the tradition of naming Uranus's moons after characters from Shakespeare and Alexander Pope.",
+        "articleTitle": "Ophelia — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ophelia",
+        "videoTitle": "Hamlet Summary and Characters: Who Is Ophelia?",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Ophelia Hamlet Shakespeare character summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p09-t19",
+      "category": "Classic Stories",
+      "answer": "A Wrinkle in Time",
+      "acceptable": [
+        "A Wrinkle in Time",
+        "Wrinkle in Time"
+      ],
+      "clues": {
+        "gold": "In this novel, the phrase \"caught in the act\" is said in several languages, in reference to sheets stolen from Mrs. Buncombe.",
+        "silver": "In this novel, the characters talk to a \"Happy Medium\" about a cloud called the \"Dark Thing.\"",
+        "bronze": "Charles Wallace is saved from the brain IT by Meg Murry in—for 10 points—what novel by Madeleine L'Engle?"
+      },
+      "explainer": {
+        "summary": "A Wrinkle in Time is a 1962 science fantasy novel by Madeleine L'Engle that won the Newbery Medal. It follows Meg Murry, her gifted younger brother Charles Wallace, and their friend Calvin O'Keefe as they travel through space using a \"tesseract\" to rescue Meg's father and defeat the evil disembodied brain IT.",
+        "funFact": "Madeleine L'Engle's manuscript was rejected by at least 26 publishers before Farrar, Straus and Giroux finally printed it—because editors weren't sure if it was for children or adults.",
+        "articleTitle": "A Wrinkle in Time — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time",
+        "videoTitle": "A Wrinkle in Time Book Summary and Themes",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "A Wrinkle in Time Madeleine L'Engle book summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t03",
+      "category": "Classic Stories",
+      "answer": "The Monkey's Paw",
+      "acceptable": [
+        "Monkey's Paw"
+      ],
+      "clues": {
+        "gold": "A well-dressed stranger in this short story represents a firm named Maw and Meggins.",
+        "silver": "A man insists that the title object of this story 'twisted in my hand like a snake' after he declared his wish for 200 pounds.",
+        "bronze": "For 10 points, name this W. W. Jacobs short story about a cursed body part of an animal."
+      },
+      "explainer": {
+        "summary": "Published in 1902 by W. W. Jacobs, 'The Monkey's Paw' is a classic horror story in which the White family receives three wishes from a mummified talisman, each granted with tragic consequences.",
+        "funFact": "The story gave rise to the popular trope of the 'monkey's paw wish,' where getting exactly what you asked for turns out horribly wrong.",
+        "articleTitle": "The Monkey's Paw — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Monkey%27s_Paw",
+        "videoTitle": "The Monkey's Paw Summary and Analysis",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "The Monkey's Paw W W Jacobs summary themes explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t08",
+      "category": "Classic Stories",
+      "answer": "12 Angry Men",
+      "acceptable": [
+        "Twelve Angry Men"
+      ],
+      "clues": {
+        "gold": "A character in this play recalls seeing telltale marks on a woman's nose that only eyeglasses make.",
+        "silver": "In this Reginald Rose play, a duplicate of a supposedly unique switchblade is stabbed into a table.",
+        "bronze": "For 10 points, name this play about a jury in which only one vote of 'not guilty' is read near the start."
+      },
+      "explainer": {
+        "summary": "Written by Reginald Rose in 1954, '12 Angry Men' follows twelve jurors deliberating a murder trial in a sweltering room as Juror 8 slowly persuades the others to examine reasonable doubt.",
+        "funFact": "Almost none of the jurors' real names are ever mentioned—only Juror 8 (Davis) and Juror 9 (McCardle) introduce themselves at the very end.",
+        "videoTitle": "12 Angry Men Summary and Themes",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "12 Angry Men Reginald Rose summary reasonable doubt explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t16",
+      "category": "World Literature",
+      "answer": "Around the World in Eighty Days",
+      "acceptable": [
+        "Around the World in 80 Days",
+        "Le tour du monde en quatre-vingts jours"
+      ],
+      "clues": {
+        "gold": "In this novel, whist players Stuart and Ralph discuss the theft of 55,000 pounds from a bank.",
+        "silver": "After being mistaken for robber James Strand, this book's protagonist is rushed to the Reform Club by his valet Passepartout.",
+        "bronze": "For 10 points, name this Jules Verne novel that depicts Phileas Fogg's global journey."
+      },
+      "explainer": {
+        "summary": "Jules Verne's 1872 adventure novel 'Around the World in Eighty Days' follows punctual English gentleman Phileas Fogg and his French valet Passepartout as they race across the globe to win a 20,000-pound wager.",
+        "funFact": "Fogg thinks he has arrived back in London a day late—until he realizes that traveling eastward across the International Date Line gained him an extra day!",
+        "articleTitle": "Around the World in Eighty Days — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days",
+        "videoTitle": "Around the World in Eighty Days Summary",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Around the World in Eighty Days Jules Verne Phileas Fogg summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t21",
+      "category": "Classic Stories",
+      "answer": "The Phantom Tollbooth",
+      "acceptable": [
+        "Phantom Tollbooth"
+      ],
+      "clues": {
+        "gold": "In this novel, a box of ideas terrifies the Gelatinous Giant in the Mountains of Ignorance.",
+        "silver": "Words are literally eaten by King Azaz of Dictionopolis in this novel.",
+        "bronze": "For 10 points, name this Norton Juster novel named for a magical highway structure in which Milo rescues the princesses Rhyme and Reason."
+      },
+      "explainer": {
+        "summary": "Published in 1961 by Norton Juster and illustrated by Jules Feiffer, 'The Phantom Tollbooth' follows a bored boy named Milo who drives through a magic tollbooth into a whimsical world full of wordplay and math puns.",
+        "funFact": "Milo's loyal canine companion is a literal 'watchdog' named Tock, who has a giant ticking alarm clock built right into his side.",
+        "articleTitle": "The Phantom Tollbooth — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Phantom_Tollbooth",
+        "videoTitle": "The Phantom Tollbooth Book Summary and Wordplay",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "The Phantom Tollbooth Norton Juster summary Milo Dictionopolis for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t13",
+      "category": "Classic Stories",
+      "answer": "Percy Jackson",
+      "acceptable": [
+        "Percy",
+        "Jackson",
+        "Perseus Jackson",
+        "Perseus",
+        "Percy Jackson and the Olympians"
+      ],
+      "clues": {
+        "gold": "In a wrestling match, this character secures the return of a chalice by embracing Geras. While suffering amnesia, he joins the Fifth Cohort.",
+        "silver": "This wielder of the sword Riptide is called \"Seaweed Brain\" by Thalia and Annabeth.",
+        "bronze": "For 10 points, name this demigod son of Poseidon in books by Rick Riordan."
+      },
+      "explainer": {
+        "summary": "Percy Jackson is the main hero of Rick Riordan's Percy Jackson & the Olympians and The Heroes of Olympus fantasy series. As the demigod son of Poseidon, he battles Greek and Roman monsters alongside friends like Annabeth Chase using his celestial bronze sword, Riptide (Anaklusmos).",
+        "funFact": "Rick Riordan originally invented Percy Jackson as bedtime stories for his son Haley, who had ADHD and dyslexia—which is why demigods in the books have those traits as battle-ready superpowers.",
+        "articleTitle": "Percy Jackson - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Percy_Jackson",
+        "videoTitle": "Rick Riordan on Creating Percy Jackson",
+        "videoChannel": "Read Riordan",
+        "videoSearchQuery": "Percy Jackson Greek mythology Rick Riordan explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p11-t16",
+      "category": "Authors & Poetry",
+      "answer": "Ozymandias",
+      "acceptable": [],
+      "clues": {
+        "gold": "This poem depicts a figure whose \"visage\" displays a \"sneer of cold command\" and a \"wrinkled lip.\"",
+        "silver": "In this poem, a \"traveller from an antique land\" describes the \"colossal wreck\" of a statue of a pharaoh.",
+        "bronze": "For 10 points, what sonnet by Percy Bysshe Shelley features a pharaoh's statue proclaiming, \"Look on my works, ye mighty, and despair\"?"
+      },
+      "explainer": {
+        "summary": "\"Ozymandias\" is a famous 1818 sonnet by Romantic poet Percy Bysshe Shelley about the shattered desert ruins of a once-mighty king's statue. The poem highlights the irony that even the greatest empires and proudest rulers eventually crumble to dust.",
+        "funFact": "Shelley wrote \"Ozymandias\" as part of a friendly sonnet-writing contest with his friend Horace Smith after news broke that the British Museum was acquiring a huge statue of Pharaoh Ramesses II—whose Greek name was Ozymandias.",
+        "articleTitle": "Ozymandias - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ozymandias",
+        "videoTitle": "Ozymandias by Percy Bysshe Shelley - Poem Analysis",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Ozymandias Percy Bysshe Shelley poem analysis for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t19",
+      "category": "Authors & Poetry",
+      "answer": "Emily Dickinson",
+      "acceptable": [
+        "Dickinson",
+        "Emily Elizabeth Dickinson"
+      ],
+      "clues": {
+        "gold": "A numbering system named for Thomas H. Johnson identifies this author's untitled poems.",
+        "silver": "A poem by this author opens, \"Success is counted sweetest / By those who ne'er succeed.\"",
+        "bronze": "The \"Belle of Amherst\" was—for 10 points—what poet of \"I heard a Fly buzz—when I died\" and \"Because I could not stop for death\"?"
+      },
+      "explainer": {
+        "summary": "Emily Dickinson (1830–1886) was an American poet who lived a quiet, reclusive life in Amherst, Massachusetts, writing nearly 1,800 brief, vivid poems known for their dashes, slant rhymes, and themes of nature, immortality, and death.",
+        "funFact": "Fewer than a dozen of Dickinson's poems were published during her lifetime; after she died, her sister Lavinia discovered hundreds of hand-sewn booklets of poems tucked away in a bedroom drawer.",
+        "articleTitle": "Emily Dickinson - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Emily_Dickinson",
+        "videoTitle": "The Poetry of Emily Dickinson: Crash Course Literature #208",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Emily Dickinson biography poetry Crash Course Literature"
+      }
+    },
+    {
+      "id": "msnct26-p12-t08",
+      "category": "Classic Stories",
+      "answer": "Robinson Crusoe",
+      "acceptable": [
+        "Crusoe",
+        "Robinson",
+        "Robinson Kreutznaer",
+        "Kreutznaer",
+        "The Life and Strange Surprising Adventures of Robinson Crusoe"
+      ],
+      "clues": {
+        "gold": "This character escapes captivity with a boy named Xury, whom he later sells to a Portuguese captain.",
+        "silver": "While living near the mouth of the Orinoco, this character rescues a man he re-names \"Friday.\"",
+        "bronze": "For 10 points, what title character spends 28 years stranded on an island in a novel by Daniel Defoe?"
+      },
+      "explainer": {
+        "summary": "Robinson Crusoe is the shipwrecked protagonist of Daniel Defoe's 1719 adventure novel who survives for 28 years on a remote tropical island.",
+        "funFact": "Defoe's story was partly inspired by Alexander Selkirk, a real Scottish sailor who survived alone on a Pacific island for over four years.",
+        "articleTitle": "Robinson Crusoe",
+        "articleUrl": "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+        "videoTitle": "Robinson Crusoe Summary and Analysis",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Robinson Crusoe Daniel Defoe book summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p12-t18",
+      "category": "Authors & Poetry",
+      "answer": "John Green",
+      "acceptable": [
+        "Green",
+        "John Michael Green"
+      ],
+      "clues": {
+        "gold": "In a novel by this author, a car nicknamed \"Harold\" is crashed as Daisy fights with the narrator Aza, who drinks hand sanitizer to soothe her OCD.",
+        "silver": "This author of Turtles All the Way Down also wrote a 2012 novel about the teenage cancer patient Hazel.",
+        "bronze": "For 10 points, who wrote The Fault in Our Stars?"
+      },
+      "explainer": {
+        "summary": "John Green is a bestselling American young-adult author known for emotional novels like The Fault in Our Stars, Looking for Alaska, and Turtles All the Way Down.",
+        "funFact": "Along with his brother Hank Green, John co-created the popular educational YouTube channel CrashCourse.",
+        "articleTitle": "John Green",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Green",
+        "videoTitle": "John Green Talks About Writing The Fault in Our Stars",
+        "videoChannel": "Vlogbrothers",
+        "videoSearchQuery": "John Green author biography The Fault in Our Stars"
+      }
+    },
+    {
+      "id": "msnct26-p12-t21",
+      "category": "Classic Stories",
+      "answer": "The Last of the Mohicans",
+      "acceptable": [
+        "Last of the Mohicans"
+      ],
+      "clues": {
+        "gold": "This novel depicts a music teacher named David Gamut who sings to beavers.",
+        "silver": "In this novel, the Munro sisters are captured after being betrayed by a scout named Magua.",
+        "bronze": "For 10 points, what novel by James Fenimore Cooper features Chingachgook, who is a member of the title Native American tribe?"
+      },
+      "explainer": {
+        "summary": "Set in 1757 during the French and Indian War, James Fenimore Cooper's 1826 novel The Last of the Mohicans follows frontiersman Hawkeye and his Mohican allies Chingachgook and Uncas.",
+        "funFact": "It is the second and most famous book in Cooper's five-novel Leatherstocking Tales series.",
+        "articleTitle": "The Last of the Mohicans",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Last_of_the_Mohicans",
+        "videoTitle": "The Last of the Mohicans Summary",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "The Last of the Mohicans James Fenimore Cooper summary"
+      }
+    },
+    {
+      "id": "msnct26-p13-t01",
+      "category": "Authors & Poetry",
+      "answer": "Benjamin Franklin",
+      "acceptable": [
+        "Ben Franklin",
+        "Franklin"
+      ],
+      "clues": {
+        "gold": "In an essay by this author, Father Abraham claims that sloth \"absolutely shortens life.\"",
+        "silver": "This man wrote about his childhood apprenticeship with his brother James, who published the New-England Courant, in his 1791 autobiography.",
+        "bronze": "For 10 points, what Founding Father wrote Poor Richard's Almanack?"
+      },
+      "explainer": {
+        "summary": "Benjamin Franklin was an American Founding Father, inventor, and writer whose annual Poor Richard's Almanack popularized witty proverbs alongside weather forecasts and calendars.",
+        "funFact": "As a teenager apprenticed to his brother James, Franklin secretly slipped essays under the print shop door under the pen name \"Silence Dogood\" so they would be published.",
+        "articleTitle": "Benjamin Franklin — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+        "videoTitle": "Benjamin Franklin: Writer, Inventor, and Founding Father",
+        "videoChannel": "Educational History & Literature",
+        "videoSearchQuery": "Benjamin Franklin Poor Richard's Almanack biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t17",
+      "category": "World Literature",
+      "answer": "Lady Macbeth",
+      "acceptable": [
+        "Lady Macbeth"
+      ],
+      "clues": {
+        "gold": "This character states \"'tis the eye of childhood / that fears a painted devil\" after an accomplice recounts fearful visions.",
+        "silver": "This woman tells spirits to \"unsex me here\" upon learning Duncan will stay at her castle.",
+        "bronze": "For 10 points, what Shakespearean character gets her husband to become king of Scotland?"
+      },
+      "explainer": {
+        "summary": "Lady Macbeth is one of William Shakespeare's most famous tragic characters, persuading her husband to murder King Duncan so he can seize the Scottish throne before guilt drives her to sleepwalking and madness.",
+        "funFact": "Her famous sleepwalking line \"Out, damned spot!\" refers to imaginary bloodstains on her hands that she desperately tries to wash away.",
+        "articleTitle": "Lady Macbeth — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Lady_Macbeth",
+        "videoTitle": "Lady Macbeth Character Analysis",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Lady Macbeth Shakespeare character summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t23",
+      "category": "Classic Stories",
+      "answer": "Wonder",
+      "acceptable": [
+        "Wonder"
+      ],
+      "clues": {
+        "gold": "Part of this novel is narrated by the zydeco violinist Justin, who dates Olivia.",
+        "silver": "Mr. Browne shares \"precepts\" with Beecher Prep students in this book.",
+        "bronze": "For 10 points, Jack confronts the bully Julian in what R. J. Palacio novel whose title refers to Auggie Pullman, a boy with a craniofacial disorder?"
+      },
+      "explainer": {
+        "summary": "Wonder is a 2012 novel by R. J. Palacio about August \"Auggie\" Pullman, a fifth-grader with Treacher Collins syndrome navigating his first year at Beecher Prep, told from multiple perspectives.",
+        "funFact": "Mr. Browne's very first monthly precept in Wonder—\"When given the choice between being right or being kind, choose kind\"—inspired a real-world #ChooseKind anti-bullying movement in schools.",
+        "articleTitle": "Wonder (Palacio novel) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Wonder_(Palacio_novel)",
+        "videoTitle": "Wonder by R. J. Palacio Book Summary",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "Wonder RJ Palacio Auggie Pullman summary and themes for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t06",
+      "category": "Classic Stories",
+      "answer": "Heathcliff",
+      "acceptable": [
+        "Heathcliff",
+        "Mr. Heathcliff"
+      ],
+      "clues": {
+        "gold": "As a child, this character crams a stone into the mouth of a bulldog named Skulker. This character is surmised to be a \"Spanish castaway\" or a \"Lascar\" after he is found speaking \"gibberish\" on the streets of Liverpool.",
+        "silver": "He exploits Hindley's alcoholism to acquire the house where he met servant Nelly Dean, and fell in love with Catherine Earnshaw.",
+        "bronze": "For 10 points, name this antihero of Emily Brontë's novel Wuthering Heights."
+      },
+      "explainer": {
+        "summary": "Heathcliff is the brooding, vengeful antihero of Emily Brontë's 1847 gothic novel Wuthering Heights. Taken in as an orphan by Mr. Earnshaw, his obsessive love for Catherine Earnshaw and bitterness toward Hindley drive the novel's multi-generational tragedy.",
+        "funFact": "Heathcliff has only one name throughout the entire novel—it was the name of an Earnshaw son who died in childhood.",
+        "articleTitle": "Heathcliff (Wuthering Heights)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Heathcliff_(Wuthering_Heights)",
+        "videoTitle": "Wuthering Heights Summary and Heathcliff Analysis",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Wuthering Heights Heathcliff summary analysis for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t16",
+      "category": "Authors & Poetry",
+      "answer": "John Steinbeck",
+      "acceptable": [
+        "John Steinbeck",
+        "Steinbeck",
+        "John Ernst Steinbeck Jr.",
+        "John Ernst Steinbeck"
+      ],
+      "clues": {
+        "gold": "In a novel by this author, characters obtain supplies by trading frogs to store owner Lee Chong. In that novel by this man, \"Mack and the boys\" throw a party for Doc, who is a marine biologist.",
+        "silver": "A stable hand named Crooks appears in a novella by this author about a farm worker named George and his strong, but mentally challenged, friend Lennie.",
+        "bronze": "For 10 points, who wrote Cannery Row and Of Mice and Men?"
+      },
+      "explainer": {
+        "summary": "John Steinbeck was a Nobel Prize-winning American author best known for realistic, sympathetic stories about working-class people in California during the Great Depression. His classic works include Of Mice and Men, Cannery Row, and The Grapes of Wrath.",
+        "funFact": "The character Doc in Cannery Row was modeled after Steinbeck's real-life best friend, marine biologist Ed Ricketts, who ran a laboratory in Monterey, California.",
+        "articleTitle": "John Steinbeck",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Steinbeck",
+        "videoTitle": "John Steinbeck Biography and Major Works",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "John Steinbeck Of Mice and Men Cannery Row biography explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t22",
+      "category": "World Literature",
+      "answer": "Jorge Luis Borges",
+      "acceptable": [
+        "Jorge Luis Borges",
+        "Borges",
+        "Jorge Francisco Isidoro Luis Borges"
+      ],
+      "clues": {
+        "gold": "This author created a fictional language that has no nouns, resulting in sentences like \"upward behind the onstreaming it mooned.\" This author depicted his real-life friend Adolfo Bioy Casares discovering a reference in an encyclopedia in \"Tlön, Uqbar, Orbis Tertius.\"",
+        "silver": "In another of his stories, Carlos Daneri's cellar houses a point containing all other points in space.",
+        "bronze": "For 10 points, \"The Aleph\" is by what Argentine author?"
+      },
+      "explainer": {
+        "summary": "Jorge Luis Borges was an Argentine short-story writer, essayist, and poet famed for mind-bending stories about infinity, labyrinths, mirrors, and imaginary books. His celebrated collections Ficciones and The Aleph helped shape modern Latin American and speculative fiction.",
+        "funFact": "Borges served as the director of Argentina's National Library even after going completely blind, joking about the irony of being given both books and darkness at once.",
+        "articleTitle": "Jorge Luis Borges",
+        "articleUrl": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges",
+        "videoTitle": "Why Should You Read Jorge Luis Borges?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Jorge Luis Borges The Aleph Ficciones explained TED-Ed"
+      }
+    },
+    {
+      "id": "msnct26-p15-t01",
+      "category": "Classic Stories",
+      "answer": "tree houses",
+      "acceptable": [
+        "tree house",
+        "treehouses",
+        "treehouse",
+        "The 13-Story Treehouse",
+        "The 13-Story Treehouse: Monkey Mayhem!",
+        "Magic Tree House"
+      ],
+      "clues": {
+        "gold": "One of these title structures contains a \"vegetable vaporizer\" and is thirteen stories tall in a book by Andy Griffiths. Jack Sullivan uses one of these structures as an \"impenetrable fortress\" in Max Brallier's The Last Kids on Earth.",
+        "silver": "The Swiss Family Robinson calls one of these structures \"Falcon's Nest.\"",
+        "bronze": "In books by Mary Pope Osborne, Jack and Annie time travel in a \"magic\" version of—for 10 points—what arboreal structures?"
+      },
+      "explainer": {
+        "summary": "Tree houses are elevated platforms or cabins built around the trunks or branches of trees, and they serve as iconic hideouts and settings across children's literature, including Mary Pope Osborne's Magic Tree House series and Johann David Wyss's The Swiss Family Robinson.",
+        "funFact": "Andy Griffiths's comedy series starts with The 13-Story Treehouse and adds 13 new stories in every sequel, all the way up to 169 stories!",
+        "articleTitle": "Tree house",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tree_house",
+        "videoTitle": "Magic Tree House Series Overview & Author Interview",
+        "videoChannel": "Random House Kids",
+        "videoSearchQuery": "Magic Tree House Mary Pope Osborne books for kids"
+      }
+    },
+    {
+      "id": "msnct26-p15-t11",
+      "category": "Authors & Poetry",
+      "answer": "Frederick Douglass",
+      "acceptable": [
+        "Douglass",
+        "Frederick Augustus Washington Bailey",
+        "Bailey",
+        "Narrative of the Life of Frederick Douglass, an American Slave",
+        "Narrative of the Life of Frederick Douglass"
+      ],
+      "clues": {
+        "gold": "In a book by this author, the narrator almost loses his left eye after being attacked at a shipyard, which angers Hugh Auld. A book by this man that describes a two-hour-long fight he had with Edward Covey includes a preface by William Lloyd Garrison.",
+        "silver": "A book by this man ends when he reaches New Bedford after escaping Baltimore.",
+        "bronze": "For 10 points, what author wrote an 1845 \"narrative\" about his escape from slavery?"
+      },
+      "explainer": {
+        "summary": "Frederick Douglass (c. 1818–1895) was an escaped enslaved person who became a leading abolitionist, statesman, and writer. His 1845 memoir, Narrative of the Life of Frederick Douglass, an American Slave, became a bestseller and powerful argument against slavery in the United States.",
+        "funFact": "Douglass was the most photographed American of the 19th century—even more than Abraham Lincoln—because he believed dignified portraits helped combat racist stereotypes.",
+        "articleTitle": "Frederick Douglass",
+        "articleUrl": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+        "videoTitle": "Frederick Douglass Biography for Students",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Frederick Douglass biography and narrative for students"
+      }
+    },
+    {
+      "id": "msnct26-p15-t14",
+      "category": "World Literature",
+      "answer": "Night",
+      "acceptable": [
+        "La Nuit",
+        "Un di Velt Hot Geshvign"
+      ],
+      "clues": {
+        "gold": "In a 1997 preface to this literary work, its author stated \"if in my lifetime I was to write only one book, this would be the one.\"",
+        "silver": "\"Eight simple, short words\" spoken by a man wielding a club permanently separate this book's narrator from his mother and his sister Tzipora.",
+        "bronze": "Villagers in Sighet ignore the desperate warnings of Moshe the Beadle in—for 10 points—what 1960 memoir about the Holocaust experiences of Elie Wiesel?"
+      },
+      "explainer": {
+        "summary": "Night is a 1960 memoir by Nobel Peace Prize laureate Elie Wiesel recounting his survival with his father in the Nazi concentration camps of Auschwitz and Buchenwald as a teenager. It is one of the most widely read testimonies of the Holocaust.",
+        "funFact": "Wiesel originally wrote an 862-page Yiddish manuscript titled Un di Velt Hot Geshvign (\"And the World Remained Silent\") before condensing it into the haunting, much shorter French edition La Nuit.",
+        "videoTitle": "Elie Wiesel and Night Historical Context",
+        "videoChannel": "United States Holocaust Memorial Museum",
+        "videoSearchQuery": "Elie Wiesel Night memoir summary and history"
+      }
+    },
+    {
+      "id": "msnct26-p15-t18",
+      "category": "World Literature",
+      "answer": "The Handmaid's Tale",
+      "acceptable": [
+        "Handmaid's Tale"
+      ],
+      "clues": {
+        "gold": "This novel notes that bad times \"can't last forever,\" but can last \"all the forever\" that someone gets. This novel ends as a woman goes \"into the hands of strangers\" by boarding a van controlled either by Mayday or the Eyes.",
+        "silver": "This novel's protagonist is assigned to the Commander, who tries to impregnate her during \"the Ceremony.\"",
+        "bronze": "Offred is forced to bear children in Gilead in—for 10 points—what dystopian Margaret Atwood novel?"
+      },
+      "explainer": {
+        "summary": "The Handmaid's Tale is a 1985 dystopian novel by Canadian author Margaret Atwood set in Gilead, a totalitarian theocracy that has overthrown the U.S. government. Told from the perspective of a woman called Offred, the novel explores themes of personal freedom, power, and resistance.",
+        "funFact": "Margaret Atwood stated that she included nothing in the novel that had not already happened somewhere in human history, keeping a box of newspaper clippings as inspiration.",
+        "articleTitle": "The Handmaid's Tale",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Handmaid%27s_Tale",
+        "videoTitle": "The Handmaid's Tale Summary & Themes",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "The Handmaid's Tale Margaret Atwood literary overview"
+      }
+    },
+    {
+      "id": "msnct26-p16-t02",
+      "category": "World Literature",
+      "answer": "Gustave Flaubert",
+      "acceptable": [
+        "Gustave Flaubert",
+        "Flaubert"
+      ],
+      "clues": {
+        "gold": "This author wrote about a priestess who infiltrates a mercenary camp to steal back a sacred veil in a novel about ancient Carthage titled Salammbô.",
+        "silver": "Another novel by this author describes a break-up note concealed in a basket of apricots, which Rodolphe sends to the bored wife of a doctor named Charles.",
+        "bronze": "For 10 points, what French author wrote about an adulterous woman who swallows arsenic in his 1857 novel Madame Bovary?"
+      },
+      "explainer": {
+        "summary": "Gustave Flaubert was a 19th-century French novelist famous for pioneering literary realism in his masterpiece Madame Bovary. He was obsessed with finding le mot juste—the exact right word—and often spent days perfecting a single paragraph.",
+        "funFact": "When Madame Bovary was first published in 1857, the French government put Flaubert on trial for offending public morals, but his acquittal only made the novel an instant bestseller.",
+        "articleTitle": "Gustave Flaubert",
+        "articleUrl": "https://en.wikipedia.org/wiki/Gustave_Flaubert",
+        "videoTitle": "Gustave Flaubert and Madame Bovary Explained",
+        "videoChannel": "The School of Life",
+        "videoSearchQuery": "Gustave Flaubert Madame Bovary biography summary"
+      }
+    },
+    {
+      "id": "msnct26-p16-t19",
+      "category": "Classic Stories",
+      "answer": "Oh, the Places You'll Go!",
+      "acceptable": [
+        "Oh, the Places You'll Go!",
+        "Oh, the Places You'll Go",
+        "Oh the Places You'll Go!",
+        "Oh the Places You'll Go"
+      ],
+      "clues": {
+        "gold": "This book describes \"lonely games\" that \"you can't win,\" because \"you'll play against you.\" According to this book, \"Bang-ups\" and \"Hang-ups\" may be followed by a \"Slump,\" and an enervating stay in the \"useless\" Waiting Place.",
+        "silver": "This book that begins \"congratulations! Today is your day\" is often bought as a graduation gift.",
+        "bronze": "For 10 points, what inspirational picture book by Dr. Seuss has a title referring to the reader's future journeys?"
+      },
+      "explainer": {
+        "summary": "Oh, the Places You'll Go! was the final book published by Dr. Seuss (Theodor Seuss Geisel) during his lifetime in 1990. Written in the second person, it encourages readers to embrace life's adventures while staying resilient through setbacks, slumps, and moments of waiting.",
+        "funFact": "Every spring, sales of Oh, the Places You'll Go! skyrocket back onto bestseller lists because it has become one of America's favorite graduation gifts from kindergarten through college.",
+        "articleTitle": "Oh, the Places You'll Go!",
+        "articleUrl": "https://en.wikipedia.org/wiki/Oh,_the_Places_You%27ll_Go!",
+        "videoTitle": "Oh, the Places You'll Go! by Dr. Seuss — Themes and Story",
+        "videoChannel": "PBS Books",
+        "videoSearchQuery": "Oh the Places You'll Go Dr Seuss book summary history"
+      }
+    },
+    {
+      "id": "msnct26-p16-t22",
+      "category": "Authors & Poetry",
+      "answer": "William Faulkner",
+      "acceptable": [
+        "William Faulkner",
+        "Faulkner",
+        "William Cuthbert Faulkner",
+        "William Falkner",
+        "William Cuthbert Falkner",
+        "Falkner"
+      ],
+      "clues": {
+        "gold": "In a story by this author, a dog named Lion is employed by a hunting party trying to kill the huge bear Old Ben. In another of this author's stories, a pillow next to the corpse of Homer Barron bears a single telltale strand of gray hair.",
+        "silver": "The Compson family appears in multiple works by this author.",
+        "bronze": "The story \"A Rose for Emily\" is by—for 10 points—what southern author of the novel The Sound and the Fury?"
+      },
+      "explainer": {
+        "summary": "William Faulkner was a Nobel Prize–winning American author from Mississippi who set most of his novels and short stories in the fictional Yoknapatawpha County. Famous for stream-of-consciousness storytelling in books like The Sound and the Fury and haunting tales like 'A Rose for Emily,' he explored the history and legacy of the American South.",
+        "funFact": "Faulkner's family originally spelled their surname 'Falkner,' and he added the 'u' early in his writing career—possibly after a publisher made a typo on his first book!",
+        "articleTitle": "William Faulkner",
+        "articleUrl": "https://en.wikipedia.org/wiki/William_Faulkner",
+        "videoTitle": "William Faulkner and Yoknapatawpha County",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "William Faulkner The Sound and the Fury A Rose for Emily biography"
+      }
+    },
+    {
+      "id": "msnct26-p17-t05",
+      "category": "World Literature",
+      "answer": "Things Fall Apart",
+      "acceptable": [
+        "Things Fall Apart"
+      ],
+      "clues": {
+        "gold": "A girl in this novel, whose mother allows her to eat eggs despite her father forbidding it, is revealed to be a type of being that continually re-enters their mothers' womb to be reborn called an ogbanje.",
+        "silver": "This novel's protagonist, who is exiled after his gun explodes at a funeral, kills his own adopted son Ikemefuna.",
+        "bronze": "Umuofia clan leader Okonkwo is the protagonist of—for 10 points—what Chinua Achebe novel?"
+      },
+      "explainer": {
+        "summary": "Published in 1958 by Nigerian author Chinua Achebe, Things Fall Apart tells the tragic story of Okonkwo, a respected Igbo warrior whose community is disrupted by British colonialism and missionaries.",
+        "funFact": "Achebe borrowed the novel's title from a line in William Butler Yeats's famous 1919 poem \"The Second Coming\": \"Things fall apart; the centre cannot hold.\"",
+        "articleTitle": "Things Fall Apart",
+        "articleUrl": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+        "videoTitle": "Things Fall Apart Summary and Analysis",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Things Fall Apart Chinua Achebe summary explained"
+      }
+    },
+    {
+      "id": "msnct26-p17-t10",
+      "category": "Authors & Poetry",
+      "answer": "Agatha Christie",
+      "acceptable": [
+        "Agatha Christie",
+        "Christie",
+        "Agatha Mary Clarissa Christie",
+        "Agatha Mary Clarissa Miller",
+        "Lady Mallowan"
+      ],
+      "clues": {
+        "gold": "This author described an electrocution on a train track in The Man in the Brown Suit, a novel that introduced Colonel Johnnie Race.",
+        "silver": "The owner of a scarlet kimono is sought in a novel by this author that describes a blizzard in the Balkans, where the death of Samuel Ratchett is investigated by Belgian detective Hercule Poirot aboard the title train.",
+        "bronze": "For 10 points, what Englishwoman wrote Murder on the Orient Express?"
+      },
+      "explainer": {
+        "summary": "Agatha Christie was a British mystery writer known as the \"Queen of Crime\" who created famous detectives Hercule Poirot and Miss Marple across 66 detective novels.",
+        "funFact": "Christie is the best-selling fiction author of all time, and her play The Mousetrap has been running in London's West End since 1952.",
+        "articleTitle": "Agatha Christie",
+        "articleUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+        "videoTitle": "How Agatha Christie Became the Queen of Mystery",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Agatha Christie biography Murder on the Orient Express explained"
+      }
+    },
+    {
+      "id": "msnct26-p17-t20",
+      "category": "Authors & Poetry",
+      "answer": "Ernest Hemingway",
+      "acceptable": [
+        "Ernest Hemingway",
+        "Ernest Miller Hemingway",
+        "Hemingway"
+      ],
+      "clues": {
+        "gold": "In a story by this author, the protagonist is eating at Henry's lunch-room when he encounters two men seeking a boxer.",
+        "silver": "In another of this author's stories, a character fills a jar with grasshoppers in the Upper Peninsula of Michigan; that story is set on a fishing trip taken by this author's recurring character Nick Adams.",
+        "bronze": "\"The Killers\" and \"Big Two-Hearted River\" are by—for 10 points—what author of The Sun Also Rises?"
+      },
+      "explainer": {
+        "summary": "Ernest Hemingway was an American Nobel Prize–winning writer famous for his crisp, direct writing style in classics like The Sun Also Rises, The Old Man and the Sea, and his Nick Adams short stories.",
+        "funFact": "Hemingway called his spare writing style the \"Iceberg Theory\": just like an iceberg, only a small part of the story appears on the surface while deeper meaning lies underneath.",
+        "articleTitle": "Ernest Hemingway",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+        "videoTitle": "Why Should You Read Ernest Hemingway?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Ernest Hemingway writing style biography explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p18-t02",
+      "category": "Classic Stories",
+      "answer": "Winnie-the-Pooh",
+      "acceptable": [
+        "Winnie-the-Pooh",
+        "Winnie the Pooh",
+        "Pooh",
+        "Pooh Bear",
+        "Edward Bear",
+        "The House at Pooh Corner"
+      ],
+      "clues": {
+        "gold": "This character dreams about \"Sir Pomp\" and \"Sir Brazil\" after being knighted with a stick at an \"enchanted place\" called Galleons Lap. He claims to have \"No Brain\" out of embarrassment for believing his own tracks were those of a \"Woozle.\"",
+        "silver": "While trying to catch a \"Heffalump,\" this character gets his head stuck in a honey jar, causing Piglet to seek out Christopher Robin.",
+        "bronze": "For 10 points, books by A. A. Milne depict what famous toy bear?"
+      },
+      "explainer": {
+        "summary": "Winnie-the-Pooh is the gentle, honey-loving teddy bear created by English author A. A. Milne in stories set in the Hundred Acre Wood.",
+        "funFact": "Milne named the character after his son Christopher Robin's real stuffed bear, which was inspired by a friendly Canadian black bear named Winnipeg at the London Zoo.",
+        "articleTitle": "Winnie-the-Pooh",
+        "articleUrl": "https://en.wikipedia.org/wiki/Winnie-the-Pooh",
+        "videoTitle": "The Real Story Behind Winnie-the-Pooh",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "history of Winnie the Pooh A A Milne for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t12",
+      "category": "Authors & Poetry",
+      "answer": "John Keats",
+      "acceptable": [
+        "John Keats",
+        "Keats"
+      ],
+      "clues": {
+        "gold": "This poet described the \"priestlike task\" of \"moving waters\" in a sonnet that was likely inspired by Fanny Brawne. The words \"Here lies One whose Name was writ in Water\" appear on this poet's tombstone in Rome, where he died at age 25.",
+        "silver": "This poet of \"Bright Star\" addressed a \"foster-child of Silence and slow Time\" in an 1819 poem stating \"beauty is truth, truth beauty.\"",
+        "bronze": "For 10 points, name the Romantic poet who wrote \"Ode on a Grecian Urn.\""
+      },
+      "explainer": {
+        "summary": "John Keats was a major English Romantic poet who wrote celebrated odes such as \"Ode on a Grecian Urn\" and \"Ode to a Nightingale\" before dying of tuberculosis in Rome at just 25.",
+        "funFact": "Almost all of Keats's most famous poems were written in a single extraordinary burst of creativity during the year 1819.",
+        "articleTitle": "John Keats",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Keats",
+        "videoTitle": "John Keats and Romantic Poetry",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "John Keats Ode on a Grecian Urn biography explained"
+      }
+    },
+    {
+      "id": "msnct26-p18-t16",
+      "category": "Classic Stories",
+      "answer": "An Occurrence at Owl Creek Bridge",
+      "acceptable": [
+        "An Occurrence at Owl Creek Bridge",
+        "Occurrence at Owl Creek Bridge"
+      ],
+      "clues": {
+        "gold": "While traveling at night, this story's narrator observes the \"secret and malign\" order of unfamiliar constellations above him. This story was collected with \"Chickamauga\" in its author's Tales of Soldiers and Civilians.",
+        "silver": "This story's protagonist feels a \"stunning blow\" after imagining an escape through a river below the title structure.",
+        "bronze": "For 10 points, Peyton Farquhar is executed by Union troops in what short story by Ambrose Bierce?"
+      },
+      "explainer": {
+        "summary": "Ambrose Bierce's 1890 Civil War short story \"An Occurrence at Owl Creek Bridge\" follows Southern planter Peyton Farquhar, who imagines a dramatic escape to his family in the split second before he is hanged.",
+        "funFact": "A 1962 French short film adaptation of the story won an Academy Award and was later broadcast as an episode of The Twilight Zone.",
+        "articleTitle": "An Occurrence at Owl Creek Bridge",
+        "articleUrl": "https://en.wikipedia.org/wiki/An_Occurrence_at_Owl_Creek_Bridge",
+        "videoTitle": "An Occurrence at Owl Creek Bridge Summary and Analysis",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "An Occurrence at Owl Creek Bridge Ambrose Bierce summary"
+      }
+    },
+    {
+      "id": "msnct26-p18-t23",
+      "category": "World Literature",
+      "answer": "Journey to the Center of the Earth",
+      "acceptable": [
+        "Journey to the Center of the Earth",
+        "A Journey to the Center of the Earth",
+        "Voyage au centre de la Terre",
+        "A Journey into the Interior of the Earth",
+        "Journey into the Interior of the Earth"
+      ],
+      "clues": {
+        "gold": "The end of this novel reveals a compass was affected by a fireball that turned items on a raft into \"lodestones.\"",
+        "silver": "The \"eider-down hunter\" Hans guides the protagonists of this novel, who observe a giant tending a herd of mastodons.",
+        "bronze": "For 10 points, after decoding a message from Arne Saknussemm, Axel helps Professor Lidenbrock explore the depths of an Icelandic volcano in what subterranean adventure novel by Jules Verne?"
+      },
+      "explainer": {
+        "summary": "Journey to the Center of the Earth is an 1864 French science-fiction adventure novel by Jules Verne in which Professor Otto Lidenbrock, his nephew Axel, and their guide Hans descend into an Icelandic volcano and discover a prehistoric underground world.",
+        "funFact": "The real Icelandic volcano from the novel, Snæfellsjökull, is a glacier-capped volcano that inspired Verne's story even though he never visited Iceland.",
+        "articleTitle": "Journey to the Center of the Earth",
+        "articleUrl": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth",
+        "videoTitle": "Journey to the Center of the Earth Summary",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Journey to the Center of the Earth Jules Verne summary"
+      }
+    },
+    {
+      "id": "msnct26-p19-t06",
+      "category": "Classic Stories",
+      "answer": "A Good Man Is Hard to Find",
+      "acceptable": [
+        "Good Man Is Hard to Find"
+      ],
+      "clues": {
+        "gold": "At the beginning of this story, a woman feeds apricots from a jar to her baby while her husband reads the sports section of a newspaper.",
+        "silver": "A child named John Wesley complains that \"Georgia is a lousy state\" as he and his family drive to Florida in this story, which ends with an elderly woman being shot \"three times through the chest\" by a criminal known as \"the Misfit.\"",
+        "bronze": "For 10 points, name this famous Flannery O'Connor short story about a grandmother and her family's fateful road trip."
+      },
+      "explainer": {
+        "summary": "\"A Good Man Is Hard to Find\" is a 1953 Southern Gothic short story by Flannery O'Connor about a family whose vacation to Florida turns tragic after the grandmother insists on taking a detour. Their car crashes on a dirt road, leading to a fatal encounter with an escaped convict named the Misfit.",
+        "funFact": "Flannery O'Connor lived on a farm in Georgia called Andalusia where she raised dozens of peacocks, which frequently inspired imagery in her writing.",
+        "articleTitle": "A Good Man Is Hard to Find (short story)",
+        "articleUrl": "https://en.wikipedia.org/wiki/A_Good_Man_Is_Hard_to_Find_(short_story)",
+        "videoTitle": "A Good Man Is Hard to Find Summary and Analysis",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "A Good Man Is Hard to Find Flannery O'Connor summary"
+      }
+    },
+    {
+      "id": "msnct26-p19-t09",
+      "category": "World Literature",
+      "answer": "A Midsummer Night's Dream",
+      "acceptable": [
+        "Midsummer Night's Dream"
+      ],
+      "clues": {
+        "gold": "A meeting in this play is derailed by the need to find an almanac to see when the moon will shine. A speech to the audience at the end of this play begins \"if we shadows have offended.\"",
+        "silver": "In this play, Peter Quince's amateur cast for Pyramus and Thisbe rehearses in the same forest where four Athenian youths get caught in a spat between Oberon and Titania.",
+        "bronze": "The fairy Puck appears in—for 10 points—what Shakespearean comedy?"
+      },
+      "explainer": {
+        "summary": "A Midsummer Night's Dream is one of William Shakespeare's most popular comedies, intertwining four young lovers from Athens, a troupe of amateur actors rehearsing a play, and mischievous fairies led by Oberon, Titania, and Puck. Magic love potions create hilarious mix-ups in an enchanted forest before everything is resolved for a wedding celebration.",
+        "funFact": "One of the amateur actors, Nick Bottom, has his head magically transformed into a donkey's head by Puck, yet the enchanted fairy queen Titania still falls in love with him.",
+        "articleTitle": "A Midsummer Night's Dream",
+        "articleUrl": "https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream",
+        "videoTitle": "A Midsummer Night's Dream Summary",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "A Midsummer Night's Dream Shakespeare summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p19-t20",
+      "category": "Classic Stories",
+      "answer": "Curious George",
+      "acceptable": [
+        "George",
+        "Curious George the monkey",
+        "George the monkey"
+      ],
+      "clues": {
+        "gold": "This character escapes a prison cell when a large watchman causes a wooden bed to tip over. He lands on top of a traffic light after being pulled into the sky by a cluster of toy balloons.",
+        "silver": "To capture this character, a colorful straw garment is placed in the African jungle for him to investigate.",
+        "bronze": "In picture books by Margret and H. A. Rey, the \"Man with the Yellow Hat\" looks after—for 10 points—what inquisitive monkey?"
+      },
+      "explainer": {
+        "summary": "Curious George is a mischievous, inquisitive brown monkey featured in a beloved series of children's picture books created by Margret and H. A. Rey starting in 1941. Brought from Africa by the Man with the Yellow Hat, George constantly gets into—and out of—adventures because of his boundless curiosity.",
+        "funFact": "In 1940, Margret and H. A. Rey fled Paris on bicycles just ahead of the Nazi invasion, carrying the original manuscript for Curious George in their baskets.",
+        "articleTitle": "Curious George",
+        "articleUrl": "https://en.wikipedia.org/wiki/Curious_George",
+        "videoTitle": "The Amazing True Story of Curious George's Creators",
+        "videoChannel": "CBS Sunday Morning",
+        "videoSearchQuery": "Margret and HA Rey Curious George escape Paris history"
+      }
+    },
+    {
+      "id": "msnct26-p20-t02",
+      "category": "World Literature",
+      "answer": "Pygmalion",
+      "acceptable": [
+        "Pygmalion"
+      ],
+      "clues": {
+        "gold": "In this play's first scene, a man is suspected of being a \"copper's nark,\" or police informant, because he is jotting down a nearby conversation.",
+        "silver": "In the postscript essay \"What Happened Afterwards,\" a woman in this play opens a flower shop with Freddy Eynsford-Hill and does not marry a professor of phonetics.",
+        "bronze": "Henry Higgins teaches upper-class speech to flower girl Eliza in—for 10 points—what play by George Bernard Shaw?"
+      },
+      "explainer": {
+        "summary": "Pygmalion is a 1913 play by George Bernard Shaw in which phonetics professor Henry Higgins bets he can pass off Cockney flower seller Eliza Doolittle as a duchess by teaching her upper-class speech. It takes its name from a Greek mythological sculptor who fell in love with a statue he carved.",
+        "funFact": "Shaw wrote an essay at the end of the play explicitly insisting that Eliza marries Freddy instead of Henry Higgins, though the later musical adaptation My Fair Lady changed the ending.",
+        "articleTitle": "Pygmalion (play)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Pygmalion_(play)",
+        "videoTitle": "Pygmalion by George Bernard Shaw Summary",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Pygmalion George Bernard Shaw summary explained"
+      }
+    },
+    {
+      "id": "msnct26-p20-t05",
+      "category": "Classic Stories",
+      "answer": "Long Day's Journey into Night",
+      "acceptable": [
+        "Long Day's Journey into Night",
+        "Long Days Journey into Night"
+      ],
+      "clues": {
+        "gold": "In this play's final moments, a woman recalls how, after marrying her husband, she \"was so happy for a time.\"",
+        "silver": "In Act III of this play, an extremely drunk young man keeps calling his father \"Old Gaspard\" and tells his brother that doctors are \"all con men\" to reassure him about a tuberculosis diagnosis.",
+        "bronze": "Edmund, Jamie, and their addict mother Mary Tyrone appear in—for 10 points—what semi-autobiographical play by Eugene O'Neill?"
+      },
+      "explainer": {
+        "summary": "Long Day's Journey into Night is a semi-autobiographical drama by Eugene O'Neill that takes place over a single day in the lives of the troubled Tyrone family. It won the 1957 Pulitzer Prize for Drama after O'Neill's death.",
+        "funFact": "O'Neill asked that the play not be published until 25 years after his death because it was so deeply personal, but his widow published it just three years after he died.",
+        "articleTitle": "Long Day's Journey into Night",
+        "articleUrl": "https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night",
+        "videoTitle": "Long Day's Journey into Night Summary and Analysis",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Long Day's Journey into Night Eugene O'Neill summary"
+      }
+    },
+    {
+      "id": "msnct26-p20-t21",
+      "category": "Classic Stories",
+      "answer": "Matilda",
+      "acceptable": [
+        "Matilda"
+      ],
+      "clues": {
+        "gold": "In this novel, a poem about an \"epicure dining at Crewe\" causes the protagonist to recite an original limerick. During an assembly in this novel, a platter is smashed on the head of Bruce Bogtrotter, who was forced to eat an entire chocolate cake.",
+        "silver": "Miss Honey escapes the control of the headmistress Agatha Trunchbull in this book.",
+        "bronze": "A precocious little girl develops telekinesis in—for 10 points—what novel by Roald Dahl?"
+      },
+      "explainer": {
+        "summary": "Matilda is a beloved 1988 children's novel by Roald Dahl about a brilliant young girl neglected by her parents who discovers she has telekinetic powers. With help from her kind teacher Miss Honey, she stands up to the cruel headmistress Miss Trunchbull.",
+        "funFact": "In early drafts of the book, Roald Dahl originally imagined Matilda as a naughty trickster before rewriting her into a kind, book-loving hero.",
+        "articleTitle": "Matilda (novel)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Matilda_(novel)",
+        "videoTitle": "Matilda by Roald Dahl Book Summary",
+        "videoChannel": "Storytelling",
+        "videoSearchQuery": "Matilda Roald Dahl book summary explained"
+      }
+    },
+    {
+      "id": "msnct26-p21-t09",
+      "category": "Classic Stories",
+      "answer": "Miss Peregrine's Home for Peculiar Children",
+      "acceptable": [
+        "Miss Peregrine's Home for Peculiar Children",
+        "Miss Peregrines Home for Peculiar Children"
+      ],
+      "clues": {
+        "gold": "A farmer in this novel accuses teenage beatboxer \"MC Worm\" of slicing open sheep. At the end of this novel, Emma leaves an explanatory note on a photo of Abraham Portman.",
+        "silver": "Hollow City is a sequel to this 2011 novel, which is named for an ymbryne who maintains a time loop on the island of Cairnholm, and shapeshifts into a bird.",
+        "bronze": "For 10 points, name this Ransom Riggs novel about a house for young people with magical talents."
+      },
+      "explainer": {
+        "summary": "Miss Peregrine's Home for Peculiar Children is a 2011 dark fantasy novel by Ransom Riggs about teenager Jacob Portman discovering a hidden orphanage in Wales. Inside a repeating time loop, headmistress Miss Peregrine protects children with unusual abilities.",
+        "funFact": "Ransom Riggs originally planned to make a picture book of eerie vintage photographs he collected at flea markets before an editor suggested weaving a novel around them.",
+        "articleTitle": "Miss Peregrine's Home for Peculiar Children",
+        "articleUrl": "https://en.wikipedia.org/wiki/Miss_Peregrine%27s_Home_for_Peculiar_Children",
+        "videoTitle": "Miss Peregrine's Home for Peculiar Children Book Summary",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Miss Peregrines Home for Peculiar Children Ransom Riggs summary"
+      }
+    },
+    {
+      "id": "msnct26-p21-t13",
+      "category": "Classic Stories",
+      "answer": "Invisible Man",
+      "acceptable": [
+        "Invisible Man"
+      ],
+      "clues": {
+        "gold": "At the end of this novel, a rider dressed as a fur-clad \"chieftain\" hurls a spear. Dark glasses cause this book's narrator to be mistaken for Reverend Rinehart. After eulogizing Tod Clifton, this novel's narrator leaves the Brotherhood, a group opposed by Ras the Exhorter.",
+        "silver": "A degrading \"battle royal\" is almost won by this book's unnamed narrator, who feels unseen due to racism.",
+        "bronze": "For 10 points, name this novel by Ralph Ellison."
+      },
+      "explainer": {
+        "summary": "Invisible Man is a landmark 1952 novel by Ralph Ellison narrated by an unnamed Black man in mid-20th-century America who feels socially invisible because of racism. It won the National Book Award and should not be confused with H. G. Wells's sci-fi novel The Invisible Man.",
+        "funFact": "In the prologue, the narrator hides out in a basement in Harlem lit by exactly 1,369 light bulbs powered by electricity siphoned from the city.",
+        "articleTitle": "Invisible Man",
+        "articleUrl": "https://en.wikipedia.org/wiki/Invisible_Man",
+        "videoTitle": "Invisible Man by Ralph Ellison Summary and Themes",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Invisible Man Ralph Ellison Crash Course Literature"
+      }
+    },
+    {
+      "id": "msnct26-p21-t16",
+      "category": "Authors & Poetry",
+      "answer": "Alfred, Lord Tennyson",
+      "acceptable": [
+        "Alfred, Lord Tennyson",
+        "Alfred Tennyson",
+        "Lord Tennyson",
+        "Tennyson"
+      ],
+      "clues": {
+        "gold": "This author depicted a bird that falls \"like a thunderbolt\" after clasping a crag \"with crooked hands\" in his poem \"The Eagle.\" An arm rises from a lake to catch a sword hurled by Sir Bedivere at the end of his Arthurian poetry cycle Idylls of the King.",
+        "silver": "Another poem by this man praises 600 men who rode \"half a league, / half a league onward.\"",
+        "bronze": "For 10 points, what British poet laureate wrote \"The Charge of the Light Brigade\"?"
+      },
+      "explainer": {
+        "summary": "Alfred, Lord Tennyson served as Britain's Poet Laureate for 42 years during Queen Victoria's reign. He wrote famous poems including \"The Charge of the Light Brigade,\" \"Ulysses,\" and the King Arthur cycle Idylls of the King.",
+        "funFact": "Tennyson's lines \"'Tis better to have loved and lost / Than never to have loved at all\" come from his long elegy In Memoriam, written for his close friend Arthur Hallam.",
+        "articleTitle": "Alfred, Lord Tennyson",
+        "articleUrl": "https://en.wikipedia.org/wiki/Alfred,_Lord_Tennyson",
+        "videoTitle": "The Charge of the Light Brigade by Alfred, Lord Tennyson",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Alfred Lord Tennyson Charge of the Light Brigade analysis"
+      }
+    },
+    {
+      "id": "msnct26-p21-t20",
+      "category": "Authors & Poetry",
+      "answer": "Ode to Joy",
+      "acceptable": [
+        "Ode to Joy",
+        "An die Freude"
+      ],
+      "clues": {
+        "gold": "An 1808 revision to this poem changed lines about a \"sword of custom\" and \"beggars becoming princes' brothers.\" The word \"Freiheit,\" or \"freedom,\" was substituted into this poem in 1989 performances led by Leonard Bernstein.",
+        "silver": "This poem's title concept is a \"beautiful spark of divinity\" and a \"daughter of Elysium.\"",
+        "bronze": "For 10 points, what Friedrich Schiller poem is set to music in the fourth movement of Beethoven's Ninth Symphony?"
+      },
+      "explainer": {
+        "summary": "\"Ode to Joy\" (\"An die Freude\") is a 1785 poem by German writer Friedrich Schiller celebrating universal brotherhood and happiness. Ludwig van Beethoven famously set its verses to music in the choral finale of his Ninth Symphony.",
+        "funFact": "An instrumental arrangement of Beethoven's \"Ode to Joy\" melody has served as the official anthem of the European Union since 1985.",
+        "articleTitle": "Ode to Joy",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ode_to_Joy",
+        "videoTitle": "The Story Behind Beethoven's Ode to Joy",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Ode to Joy Friedrich Schiller Beethoven Ninth Symphony explained"
+      }
+    },
+    {
+      "id": "msnct26-p22-t06",
+      "category": "Classic Stories",
+      "answer": "The House on Mango Street",
+      "acceptable": [
+        "The House on Mango Street",
+        "House on Mango Street"
+      ],
+      "clues": {
+        "gold": "This novel's narrator reminisces about living in a third-floor apartment \"on Loomis\" that her family left after the \"water pipes broke.\"",
+        "silver": "A woman who claims to be the \"great great grand cousin of the queen of France\" appears in a chapter of this novel about \"Cathy Queen of Cats.\"",
+        "bronze": "The protagonist is assaulted at a carnival in—for 10 points—what novel about Esperanza Cordero, a girl from Chicago, which is by Sandra Cisneros?"
+      },
+      "explainer": {
+        "summary": "The House on Mango Street is a 1984 coming-of-age novel by Sandra Cisneros told through a series of short, poetic vignettes. It follows 12-year-old Esperanza Cordero as she grows up in a Latino neighborhood of Chicago and dreams of having a house of her own.",
+        "funFact": "The book has sold over six million copies and is taught in middle schools, high schools, and colleges across the United States.",
+        "articleTitle": "The House on Mango Street",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_House_on_Mango_Street",
+        "videoTitle": "The House on Mango Street Summary & Analysis",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "The House on Mango Street Sandra Cisneros summary"
+      }
+    },
+    {
+      "id": "msnct26-p22-t19",
+      "category": "Classic Stories",
+      "answer": "Bud Caldwell",
+      "acceptable": [
+        "Bud Caldwell",
+        "Bud",
+        "Caldwell",
+        "Bud, Not Buddy",
+        "Bud Not Buddy",
+        "Bud Caldwell's Rules and Things to Have a Funner Life and Make a Better Liar Out of Yourself"
+      ],
+      "clues": {
+        "gold": "This character warns against \"lip-flapping\" spies in one of his \"Rules and Things to Have a Funner Life.\" After being locked in a hornet-infested shed, he flees the Amos home.",
+        "silver": "Lefty Lewis saves this boy from a sundown town, and takes him to Grand Rapids, where he meets Depression-era bandleader Herman E. Calloway.",
+        "bronze": "For 10 points—what title character of a novel by Christopher Paul Curtis insists on a short form of his name?"
+      },
+      "explainer": {
+        "summary": "Bud Caldwell is the resourceful 10-year-old orphan protagonist of Christopher Paul Curtis's Newbery Medal-winning novel Bud, Not Buddy. Set in Michigan during the Great Depression, the story follows Bud as he sets off to find jazz bandleader Herman E. Calloway, whom he believes is his father.",
+        "funFact": "Bud, Not Buddy was the first book in history to win both the Newbery Medal and the Coretta Scott King Author Award in the same year (2000).",
+        "articleTitle": "Bud, Not Buddy",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bud,_Not_Buddy",
+        "videoTitle": "Bud, Not Buddy Book Summary",
+        "videoChannel": "Scholastic",
+        "videoSearchQuery": "Bud Not Buddy Christopher Paul Curtis summary"
+      }
+    },
+    {
+      "id": "msnct26-p22-t24",
+      "category": "World Literature",
+      "answer": "Jane Eyre",
+      "acceptable": [
+        "Jane Eyre",
+        "Jane",
+        "Eyre",
+        "Jane Rochester",
+        "Jane Elliott",
+        "Janet"
+      ],
+      "clues": {
+        "gold": "This character is unhappy to be offered a job with \"Mrs. O'Gall\" at \"Bitternutt Lodge.\" While working at the Morton school, this character lives in a cottage furnished by Rosamond Oliver.",
+        "silver": "Mrs. Fairfax responds to a job-seeking ad placed by this character, who leaves the Lowood school to become a governess at Thornfield.",
+        "bronze": "For 10 points—what orphan falls in love with her employer Mr. Rochester in a novel by Charlotte Brontë?"
+      },
+      "explainer": {
+        "summary": "Jane Eyre is the courageous, independent heroine of Charlotte Brontë's 1847 novel of the same name. After surviving a harsh childhood at Lowood School, she becomes a governess at Thornfield Hall and falls in love with its mysterious owner, Mr. Rochester.",
+        "funFact": "Charlotte Brontë originally published Jane Eyre under the male pen name \"Currer Bell\" so Victorian critics would judge her writing without bias against women authors.",
+        "articleTitle": "Jane Eyre",
+        "articleUrl": "https://en.wikipedia.org/wiki/Jane_Eyre",
+        "videoTitle": "Jane Eyre Summary & Themes",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Jane Eyre Charlotte Bronte summary Crash Course Literature"
+      }
+    },
+    {
+      "id": "msnct26-p23-t02",
+      "category": "Classic Stories",
+      "answer": "foxes",
+      "acceptable": [
+        "foxes",
+        "fox",
+        "Vulpes",
+        "red foxes",
+        "red fox",
+        "Vulpes vulpes",
+        "Mr. Fox",
+        "Fantastic Mr. Fox",
+        "Scary Stories for Young Foxes",
+        "The Undead Fox of Deadwood Forest",
+        "undead fox",
+        "young foxes"
+      ],
+      "clues": {
+        "gold": "One of these animals named Clare fears the badger Gingersnipes will replace him as an \"Usher\" to the afterlife in an Aubrey Hartman novel set in \"Deadwood Forest.\"",
+        "silver": "In a book by Christian McKay Heidicker, these \"young\" title animals are told \"scary stories.\" Another of these title animals tricks the farmers Bean, Bunce, and Boggis.",
+        "bronze": "In a Roald Dahl novel, chickens are stolen by—for 10 points—what type of \"fantastic\" predator?"
+      },
+      "explainer": {
+        "summary": "Foxes are clever canine predators frequently cast as tricksters and heroes in children's literature, including Roald Dahl's Fantastic Mr. Fox and Christian McKay Heidicker's Newbery Honor book Scary Stories for Young Foxes.",
+        "funFact": "Unlike most members of the dog family, foxes have vertically slit pupils like cats and can even climb trees!",
+        "articleTitle": "Fox",
+        "articleUrl": "https://en.wikipedia.org/wiki/Fox",
+        "videoTitle": "Fantastic Mr. Fox Book Summary",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Fantastic Mr Fox Roald Dahl book summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p23-t06",
+      "category": "World Literature",
+      "answer": "Richard III",
+      "acceptable": [
+        "Richard III",
+        "Richard the Third",
+        "Richard 3",
+        "The Tragedy of King Richard III",
+        "King Richard III"
+      ],
+      "clues": {
+        "gold": "During a funeral parade in this play, a king's corpse oozes fresh blood when his killer approaches the body; after that scene, this play's villain gleefully asks the audience, \"was ever woman in this humor wooed?\"",
+        "silver": "Lady Anne and the Princes in the Tower appear as ghosts in this play, which opens with a soliloquy on \"the winter of our discontent.\"",
+        "bronze": "For 10 points, name the William Shakespeare play about a devious hunchback king."
+      },
+      "explainer": {
+        "summary": "Richard III is a famous history play by William Shakespeare that dramatizes the ruthless rise and fall of England's King Richard III, who schemes and murders his way to the throne before dying at the Battle of Bosworth Field.",
+        "funFact": "In 2012, archaeologists discovered the real King Richard III's skeleton buried beneath a parking lot in Leicester, England, and confirmed he had severe scoliosis.",
+        "articleTitle": "Richard III (play)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Richard_III_(play)",
+        "videoTitle": "Richard III Summary and Analysis",
+        "videoChannel": "Course Hero",
+        "videoSearchQuery": "Shakespeare Richard III play summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p23-t16",
+      "category": "Classic Stories",
+      "answer": "The Glass Menagerie",
+      "acceptable": [
+        "The Glass Menagerie",
+        "Glass Menagerie"
+      ],
+      "clues": {
+        "gold": "A woman in this play pretends to study a keyboard diagram to hide the fact she dropped out of Rubicam's Business College. In this play, the name of the disease pleurosis is misheard by Jim as \"blue roses.\"",
+        "silver": "In this play, Amanda hopes to find a \"gentleman caller\" for her daughter, Laura, who owns the title collection of figurines.",
+        "bronze": "For 10 points, name the \"memory play\" by Tennessee Williams about the Wingfield family."
+      },
+      "explainer": {
+        "summary": "The Glass Menagerie is Tennessee Williams's 1944 breakthrough play narrated as a \"memory play\" by Tom Wingfield about his overbearing mother Amanda and his shy sister Laura, who cherishes a collection of delicate glass animal figurines.",
+        "funFact": "The play was deeply autobiographical—Tennessee Williams's real first name was Thomas, and Laura was closely inspired by his older sister Rose.",
+        "articleTitle": "The Glass Menagerie",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Glass_Menagerie",
+        "videoTitle": "The Glass Menagerie Summary and Themes",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "The Glass Menagerie Tennessee Williams summary explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t07",
+      "category": "Authors & Poetry",
+      "answer": "My Last Duchess",
+      "acceptable": [
+        "My Last Duchess"
+      ],
+      "clues": {
+        "gold": "At the end of this poem, a request is made to \"rise\" and \"meet / the company below.\" After claiming not to have \"skill / in speech,\" the speaker of this poem declares \"I choose / never to stoop.\"",
+        "silver": "A woman who \"liked whate'er / she looked on\" is the subject of a portrait by Fra Pandolf in this 1842 poem.",
+        "bronze": "The speaker implies that he ordered the title noblewoman's death in—for 10 points—what dramatic monologue by Robert Browning?"
+      },
+      "explainer": {
+        "summary": "\"My Last Duchess\" is a famous 1842 dramatic monologue by Victorian poet Robert Browning. In it, a jealous Italian duke shows a visitor a painting of his deceased wife and chillingly reveals his controlling nature—hinting that he had her killed.",
+        "funFact": "Browning loosely based the speaker on Alfonso II d'Este, the real 16th-century Duke of Ferrara, whose teenage first wife Lucrezia de' Medici died under suspicious circumstances.",
+        "articleTitle": "My Last Duchess",
+        "articleUrl": "https://en.wikipedia.org/wiki/My_Last_Duchess",
+        "videoTitle": "Robert Browning's My Last Duchess Analysis",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "My Last Duchess Robert Browning poem summary and analysis"
+      }
+    },
+    {
+      "id": "msnct26-p24-t15",
+      "category": "Authors & Poetry",
+      "answer": "Washington Irving",
+      "acceptable": [
+        "Washington Irving",
+        "Irving"
+      ],
+      "clues": {
+        "gold": "Near the end of a story by this author, the protagonist is carried away on a \"black horse\" that \"galloped like mad\" into a \"hemlock swamp,\" which prevents him from foreclosing on a mortgage.",
+        "silver": "This author of \"The Devil and Tom Walker\" wrote a story in which a dog named Wolf accompanies the title character into the Catskill Mountains, where he falls asleep for decades.",
+        "bronze": "For 10 points, what 19th-century author wrote \"Rip Van Winkle\"?"
+      },
+      "explainer": {
+        "summary": "Washington Irving was one of the first American authors to gain international fame, celebrated for classic short stories like \"Rip Van Winkle\" and \"The Legend of Sleepy Hollow.\" Many of his tales blended European folklore with the landscapes of New York's Hudson Valley.",
+        "funFact": "Irving was born in New York City in 1783—the same week the Revolutionary War ended—and was named after General George Washington, who later patted young Irving on the head in a shop.",
+        "articleTitle": "Washington Irving",
+        "articleUrl": "https://en.wikipedia.org/wiki/Washington_Irving",
+        "videoTitle": "Washington Irving: Rip Van Winkle and Sleepy Hollow",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Washington Irving Rip Van Winkle Sleepy Hollow biography"
+      }
+    },
+    {
+      "id": "msnct26-p24-t18",
+      "category": "Authors & Poetry",
+      "answer": "Rabindranath Tagore",
+      "acceptable": [
+        "Rabindranath Tagore",
+        "Tagore",
+        "Rabindranath Thakur",
+        "Thakur"
+      ],
+      "clues": {
+        "gold": "This poet compared himself to a \"little flute\" and a \"frail vessel\" in a poem that notes \"ages pass,\" but \"still there is room to fill.\"",
+        "silver": "A poem by this man begins \"where the mind is without fear,\" pleads \"let my country awake,\" and appears in a collection whose first poem opens \"thou hast made me endless.\"",
+        "bronze": "The lyrics to \"Jana Gana Mana\", the national anthem of India, are by—for 10 points—what Bengali author of Gitanjali?"
+      },
+      "explainer": {
+        "summary": "Rabindranath Tagore was a renowned Bengali poet, writer, and composer who became the first non-European to win the Nobel Prize in Literature in 1913 for his poetry collection Gitanjali. His songs became the national anthems of both India and Bangladesh.",
+        "funFact": "Tagore is the only person in history to have written the national anthems of two different countries—India's \"Jana Gana Mana\" and Bangladesh's \"Amar Shonar Bangla.\"",
+        "articleTitle": "Rabindranath Tagore",
+        "articleUrl": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+        "videoTitle": "Rabindranath Tagore: Poet of India and Nobel Laureate",
+        "videoChannel": "The School of Life",
+        "videoSearchQuery": "Rabindranath Tagore Gitanjali biography explained"
+      }
+    },
+    {
+      "id": "msnct26-pe-t04",
+      "category": "Authors & Poetry",
+      "answer": "T. S. Eliot",
+      "acceptable": [
+        "Eliot",
+        "T.S. Eliot",
+        "TS Eliot",
+        "Thomas Stearns Eliot"
+      ],
+      "clues": {
+        "gold": "This poet wrote \"lips that would kiss / form prayers to broken stone\" in a poem describing the various kingdoms of death.",
+        "silver": "He proclaimed \"I will show you fear in a handful of dust\" in a 1922 poem that begins \"April is the cruellest month.\"",
+        "bronze": "For 10 points—what poet wrote \"The Hollow Men\" and The Waste Land?"
+      },
+      "explainer": {
+        "summary": "T. S. Eliot (1888–1965) was an American-born British poet and Nobel laureate who helped define modernist poetry with landmark works like The Waste Land and \"The Hollow Men.\"",
+        "funFact": "Eliot also wrote a playful book of poems for children called Old Possum's Book of Practical Cats, which Andrew Lloyd Webber later adapted into the hit Broadway musical Cats.",
+        "articleTitle": "T. S. Eliot — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/T._S._Eliot",
+        "videoTitle": "T. S. Eliot and The Waste Land Explained",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "T. S. Eliot The Waste Land The Hollow Men summary for students"
+      }
+    },
+    {
+      "id": "msnct26-pe-t09",
+      "category": "World Literature",
+      "answer": "The Tempest",
+      "acceptable": [
+        "Tempest"
+      ],
+      "clues": {
+        "gold": "A song in this play claims a man's eyes have become \"pearls\" and begins \"full fathom five thy father lies.\"",
+        "silver": "Before this play's events, Sycorax imprisoned the spirit Ariel in a tree.",
+        "bronze": "Prospero conjures a storm at the beginning of—for 10 points—what William Shakespeare play set on an island?"
+      },
+      "explainer": {
+        "summary": "The Tempest is one of William Shakespeare's final plays, following the exiled sorcerer Prospero and his daughter Miranda on a magical island where Prospero uses the spirit Ariel to conjure a shipwreck and reconcile with his enemies.",
+        "funFact": "Many of Uranus's moons—including Ariel, Miranda, Prospero, Sycorax, and Caliban—are named after characters from The Tempest.",
+        "articleTitle": "The Tempest — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Tempest",
+        "videoTitle": "Shakespeare's The Tempest Summary",
+        "videoChannel": "Educational Literature",
+        "videoSearchQuery": "William Shakespeare The Tempest plot summary Prospero Ariel for students"
+      }
+    },
+    {
+      "id": "msnct26-xe-t02",
+      "category": "World Literature",
+      "answer": "One Hundred Years of Solitude",
+      "acceptable": [
+        "Cien años de soledad",
+        "Cien anos de soledad",
+        "100 Years of Solitude"
+      ],
+      "clues": {
+        "gold": "In this novel, an American company pays workers in scrip that can only buy Virginia ham, leading to a strike and the workers being massacred.",
+        "silver": "One character in this novel is consumed by a horde of ants after being born with the tail of a pig, fulfilling the fears of Úrsula Iguarán.",
+        "bronze": "Ash crosses mark the foreheads of 17 dead sons of Colonel Aureliano Buendía in, for 10 points, what novel by Gabriel García Márquez?"
+      },
+      "explainer": {
+        "summary": "One Hundred Years of Solitude (1967) is a landmark magical realist novel by Colombian author Gabriel García Márquez. It chronicles seven generations of the Buendía family in the fictional town of Macondo.",
+        "funFact": "Many male characters in the novel share the names José Arcadio or Aureliano, making the family tree famously twisty to follow.",
+        "articleTitle": "One Hundred Years of Solitude",
+        "articleUrl": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+        "videoTitle": "One Hundred Years of Solitude - Crash Course Literature",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "One Hundred Years of Solitude Gabriel Garcia Marquez summary Crash Course"
+      }
+    },
+    {
+      "id": "msnct26-xe-t08",
+      "category": "Authors & Poetry",
+      "answer": "Anne Bradstreet",
+      "acceptable": [
+        "Bradstreet",
+        "Anne Dudley",
+        "Anne Dudley Bradstreet"
+      ],
+      "clues": {
+        "gold": "This author declared “I wash’d thy face, but more defects I saw” in a poem that compares a book of this author’s own poetry to a “rambling brat.”",
+        "silver": "This poet asserts, “If ever two were one, then surely we” in the poem “To My Dear and Loving Husband.”",
+        "bronze": "A 1666 disaster inspired the poem “Verses upon the Burning of Our House” by, for 10 points, what colonial-era author of The Tenth Muse Lately Sprung Up in America?"
+      },
+      "explainer": {
+        "summary": "Anne Bradstreet (1612–1672) was the first published poet in England’s North American colonies. A Puritan settler in the Massachusetts Bay Colony, she wrote deeply personal poems about faith, family, and daily life.",
+        "funFact": "Bradstreet didn’t know her poems were being printed—her brother-in-law secretly took her manuscript to London and published The Tenth Muse Lately Sprung Up in America in 1650 as a surprise.",
+        "articleTitle": "Anne Bradstreet",
+        "articleUrl": "https://en.wikipedia.org/wiki/Anne_Bradstreet",
+        "videoTitle": "Anne Bradstreet: America's First Published Poet",
+        "videoChannel": "Biography",
+        "videoSearchQuery": "Anne Bradstreet colonial American poet To My Dear and Loving Husband"
+      }
+    }
+  ]
+}

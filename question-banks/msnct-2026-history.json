@@ -1,0 +1,3017 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "msnct-2026-history",
+  "title": "2026 MSNCT Complete — History",
+  "description": "Pyramidal history tossups from all 24 packets plus Prelims and Playoffs Extra Questions of the 2026 NAQT Middle School National Championship Tournament.",
+  "author": "Coach",
+  "subject": {
+    "id": "history",
+    "name": "History",
+    "shortName": "History",
+    "categories": [
+      "Ancient History",
+      "World History",
+      "U.S. History & Civics"
+    ]
+  },
+  "questions": [
+    {
+      "id": "msnct26-p1-t06",
+      "category": "Ancient History",
+      "answer": "Ramses II",
+      "acceptable": [
+        "Ramesses II",
+        "Ramses the Great",
+        "Ramesses the Great",
+        "Ramses 2",
+        "Ramesses 2",
+        "Ozymandias"
+      ],
+      "clues": {
+        "gold": "This ancient monarch's son Khaemwaset was especially devoted to restoring older pyramids and monuments across Egypt.",
+        "silver": "His army clashed with the forces of the Hittite emperor Muwatalli II at the Battle of Kadesh, eventually leading to one of history's earliest known peace treaties.",
+        "bronze": "For 10 points, name this famous Egyptian pharaoh known as 'the Great' who commissioned the colossal rock-cut temples at Abu Simbel."
+      },
+      "explainer": {
+        "summary": "Ramses II ruled Egypt for 66 years during the Nineteenth Dynasty (1279–1213 BCE) and is remembered for his massive building projects, including Abu Simbel, and his clash with the Hittites at Kadesh.",
+        "funFact": "In the 1960s, engineers cut the temples of Abu Simbel into huge stone blocks and moved them to higher ground so they would not be flooded by the Aswan High Dam.",
+        "articleTitle": "Ramesses II — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ramesses_II",
+        "videoTitle": "Ramses II: Egypt's Greatest Builder",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Ramses II pharaoh Abu Simbel explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t11",
+      "category": "World History",
+      "answer": "Henry VIII",
+      "acceptable": [
+        "King Henry VIII",
+        "Henry the Eighth",
+        "Henry 8",
+        "Henry VIII of England"
+      ],
+      "clues": {
+        "gold": "This English monarch was awarded the Latin title Fidei Defensor, or 'Defender of the Faith,' for writing the pro-Catholic book Defense of the Seven Sacraments.",
+        "silver": "He later defied Pope Clement VII after the pope refused to annul his marriage to Catherine of Aragon.",
+        "bronze": "For 10 points, name this Tudor king of England who founded the Church of England and famously had six wives."
+      },
+      "explainer": {
+        "summary": "Henry VIII ruled England from 1509 to 1547 and broke away from the Roman Catholic Church to annul his first marriage, launching the English Reformation.",
+        "funFact": "Students often remember the fates of his six wives with the rhyme: 'Divorced, beheaded, died; divorced, beheaded, survived.'",
+        "articleTitle": "Henry VIII — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Henry_VIII",
+        "videoTitle": "Henry VIII and the English Reformation",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Henry VIII six wives Church of England for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t15",
+      "category": "World History",
+      "answer": "Vladimir Lenin",
+      "acceptable": [
+        "Lenin",
+        "Vladimir Ilyich Lenin",
+        "Vladimir Ulyanov",
+        "Vladimir Ilyich Ulyanov"
+      ],
+      "clues": {
+        "gold": "This revolutionary argued for a disciplined vanguard party of professional revolutionaries in his 1902 pamphlet 'What Is to Be Done?'",
+        "silver": "After seizing power, his government signed the Treaty of Brest-Litovsk in 1918 to withdraw Russia from World War I.",
+        "bronze": "For 10 points, name this founder of the Bolshevik Party who led Russia's October Revolution and became the first leader of the Soviet Union."
+      },
+      "explainer": {
+        "summary": "Vladimir Lenin led the Bolshevik takeover of Russia in October 1917, pulled the country out of World War I, and founded the Soviet Union in 1922.",
+        "funFact": "His birth surname was Ulyanov; he adopted the alias 'Lenin' in 1901, likely named after Siberia's Lena River.",
+        "articleTitle": "Vladimir Lenin — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+        "videoTitle": "The Russian Revolution and Vladimir Lenin",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Vladimir Lenin Russian Revolution explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t18",
+      "category": "U.S. History & Civics",
+      "answer": "Stonewall Jackson",
+      "acceptable": [
+        "Jackson",
+        "Thomas Jackson",
+        "Thomas Jonathan Jackson",
+        "Thomas Stonewall Jackson",
+        "General Jackson"
+      ],
+      "clues": {
+        "gold": "This Civil War commander won the Battle of Port Republic during the 1862 Shenandoah Valley Campaign, where his fast-marching infantry earned the nickname 'foot cavalry.'",
+        "silver": "Fellow general Barnard Bee coined his famous nickname while watching his Virginia brigade hold Henry House Hill at the First Battle of Bull Run.",
+        "bronze": "For 10 points, name this Confederate general whose famous nickname came from standing firm 'like a stone wall' in battle."
+      },
+      "explainer": {
+        "summary": "Thomas Jonathan 'Stonewall' Jackson was one of the most prominent Confederate generals in the American Civil War, serving under Robert E. Lee until his death after Chancellorsville in 1863.",
+        "funFact": "Before the Civil War, Jackson taught physics and artillery tactics as a professor at the Virginia Military Institute.",
+        "articleTitle": "Stonewall Jackson — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Stonewall_Jackson",
+        "videoTitle": "Stonewall Jackson and the Battle of Bull Run",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Stonewall Jackson Civil War First Bull Run explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t03",
+      "category": "Ancient History",
+      "answer": "Athens",
+      "acceptable": [
+        "Athína",
+        "Athina",
+        "Athenai",
+        "Ancient Athens"
+      ],
+      "clues": {
+        "gold": "Under the leadership of Cimon, this city fortified its connections to Phaleron and Piraeus by building the Long Walls.",
+        "silver": "A wartime funeral oration glorifying this city's democracy was given in 431 BC by Pericles.",
+        "bronze": "For 10 points, name this Greek city-state that fought Sparta in the Peloponnesian War."
+      },
+      "explainer": {
+        "summary": "Ancient Athens was the birthplace of classical democracy and the naval rival of Sparta during the Peloponnesian War. Its Long Walls protected the corridor connecting the city to its port at Piraeus.",
+        "funFact": "Pericles's famous Funeral Oration was recorded by the historian Thucydides and praised Athens as an \"education to Greece.\"",
+        "articleTitle": "Athens",
+        "articleUrl": "https://en.wikipedia.org/wiki/Athens",
+        "videoTitle": "What did democracy really mean in Athens?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Ancient Athens democracy Pericles Peloponnesian War for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t08",
+      "category": "U.S. History & Civics",
+      "answer": "Erie Canal",
+      "acceptable": [
+        "The Erie Canal"
+      ],
+      "clues": {
+        "gold": "The completion of this project was celebrated by a \"Wedding of the Waters\" overseen by Governor DeWitt Clinton.",
+        "silver": "This project used 83 locks to accommodate elevation changes on a route that passed through towns like Syracuse and Rochester.",
+        "bronze": "For 10 points, name this artificial waterway in New York."
+      },
+      "explainer": {
+        "summary": "Completed in 1825, the Erie Canal linked the Hudson River to Lake Erie across New York State, dramatically cutting shipping costs and helping turn New York City into America's leading port.",
+        "funFact": "Critics mocked the ambitious project as \"Clinton's Ditch\" before it opened, yet tolls paid off its construction cost in less than a decade.",
+        "articleTitle": "Erie Canal",
+        "articleUrl": "https://en.wikipedia.org/wiki/Erie_Canal",
+        "videoTitle": "The Erie Canal Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Erie Canal history DeWitt Clinton locks for kids"
+      }
+    },
+    {
+      "id": "msnct26-p02-t16",
+      "category": "World History",
+      "answer": "Finland",
+      "acceptable": [
+        "Republic of Finland",
+        "Suomi",
+        "Suomen tasavalta",
+        "Republiken Finland"
+      ],
+      "clues": {
+        "gold": "This is the home country of a man who earned the nickname \"White Death\" after killing 500 soldiers, Simo Häyhä.",
+        "silver": "This country was led by Gustaf Mannerheim during a war in which it lost Karelia.",
+        "bronze": "For 10 points, name this country that fought the Winter War against its neighbor, the Soviet Union."
+      },
+      "explainer": {
+        "summary": "Finland defended its independence against a much larger Soviet invasion during the Winter War (1939–1940) under Marshal Carl Gustaf Emil Mannerheim, though it ultimately ceded parts of Karelia in the peace treaty.",
+        "funFact": "Finnish troops wore white snow camouflage and used skis to outmaneuver heavily armored Soviet columns in sub-zero forests.",
+        "articleTitle": "Finland",
+        "articleUrl": "https://en.wikipedia.org/wiki/Finland",
+        "videoTitle": "The Winter War Explained",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Winter War Finland Soviet Union history explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t19",
+      "category": "World History",
+      "answer": "Mao Zedong",
+      "acceptable": [
+        "Mao",
+        "Mao Tse-tung",
+        "Chairman Mao"
+      ],
+      "clues": {
+        "gold": "This national leader's Anti-Rightist Campaign targeted dissidents exposed during the Hundred Flowers period.",
+        "silver": "This man, who solidified party leadership during the Long March, worked with his wife Jiang Qing to oversee the Cultural Revolution.",
+        "bronze": "For 10 points, name this Communist Chinese \"chairman.\""
+      },
+      "explainer": {
+        "summary": "Mao Zedong founded the People's Republic of China in 1949 and led the Chinese Communist Party from the Long March through major, turbulent campaigns like the Great Leap Forward and the Cultural Revolution.",
+        "funFact": "A pocket-sized collection of his speeches and writings—nicknamed the \"Little Red Book\"—became one of the most widely printed books in history.",
+        "articleTitle": "Mao Zedong",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mao_Zedong",
+        "videoTitle": "Communists, Nationalists, and China's Revolutions",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Mao Zedong Long March Cultural Revolution history for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t23",
+      "category": "World History",
+      "answer": "Hong Kong",
+      "acceptable": [
+        "Hong Kong Special Administrative Region",
+        "Xianggang Tebie Xingzhengqu"
+      ],
+      "clues": {
+        "gold": "For decades, this city's densely populated Kowloon Walled City was effectively controlled by gangs called the Triads.",
+        "silver": "The Treaty of Nanking awarded a lease on this city to Britain, which eventually returned it in 1997.",
+        "bronze": "For 10 points, name this former British colony that is now a special administrative region of China."
+      },
+      "explainer": {
+        "summary": "Hong Kong was ceded and leased to Britain beginning with the 1842 Treaty of Nanking and was returned to China in 1997 as a Special Administrative Region with its own economic and legal systems.",
+        "funFact": "Before it was demolished in 1994, Kowloon Walled City packed more than 30,000 people into a single city block, making it one of the most densely populated places in human history.",
+        "articleTitle": "Hong Kong",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hong_Kong",
+        "videoTitle": "How Hong Kong Changed Countries",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Hong Kong history Treaty of Nanking 1997 handover explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p03-t04",
+      "category": "U.S. History & Civics",
+      "answer": "Michigan",
+      "acceptable": [
+        "Michigan",
+        "MI",
+        "Michigan Territory"
+      ],
+      "clues": {
+        "gold": "As a territory, this future state was governed for 18 years by Lewis Cass, one of its future senators.",
+        "silver": "This state joined the Union in 1837 after resolving a conflict over the Toledo Strip, which it contested with Ohio.",
+        "bronze": "The U.S. acquired much of—for 10 points—what state in the Treaty of Detroit?"
+      },
+      "explainer": {
+        "summary": "Michigan became the 26th U.S. state in 1837 after relinquishing its claim to the Toledo Strip to Ohio in exchange for the Upper Peninsula. Earlier, the 1807 Treaty of Detroit ceded much of southeastern Michigan from Indigenous nations to the United States.",
+        "funFact": "The nearly bloodless boundary dispute with Ohio is known as the Toledo War and helped popularize Michigan's nickname, the Wolverine State.",
+        "articleTitle": "Michigan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Michigan",
+        "videoTitle": "The Toledo War Explained",
+        "videoChannel": "History Matters",
+        "videoSearchQuery": "Michigan statehood Toledo War Treaty of Detroit history"
+      }
+    },
+    {
+      "id": "msnct26-p03-t07",
+      "category": "World History",
+      "answer": "Genghis Khan",
+      "acceptable": [
+        "Genghis Khan",
+        "Chingis Khan",
+        "Jenghiz Khan",
+        "Yuan Taizu",
+        "Fatian Qiyun Shengwu"
+      ],
+      "clues": {
+        "gold": "This man's forces conquered the Khwarazmian Empire after Persian officials executed his envoys.",
+        "silver": "An empire founded by this man splintered into states like the Yüan Dynasty and the Golden Horde.",
+        "bronze": "Temüjin was the original name of—for 10 points—what founder of the Mongol Empire?"
+      },
+      "explainer": {
+        "summary": "Genghis Khan, born Temüjin, united the nomadic tribes of the Mongolian steppe in 1206 and founded the Mongol Empire, which became the largest contiguous land empire in history.",
+        "funFact": "After his death, his empire split into four major khanates, including the Golden Horde in Eastern Europe and the Yüan Dynasty in China led by his grandson Kublai Khan.",
+        "articleTitle": "Genghis Khan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Genghis_Khan",
+        "videoTitle": "The Rise and Fall of the Mongol Empire",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Genghis Khan Mongol Empire history for students"
+      }
+    },
+    {
+      "id": "msnct26-p03-t12",
+      "category": "World History",
+      "answer": "Elizabeth I",
+      "acceptable": [
+        "Elizabeth I",
+        "Queen Elizabeth I",
+        "Elizabeth I of England",
+        "Elizabeth Tudor"
+      ],
+      "clues": {
+        "gold": "Charles Neville, Earl of Westmoreland was exiled for opposing this ruler during the Rising of the North.",
+        "silver": "This ruler's spymaster Francis Walsingham foiled the Ridolfi Plot, which aimed to replace her with Mary, Queen of Scots.",
+        "bronze": "For 10 points—what sister of Mary I was nicknamed the \"Virgin Queen\"?"
+      },
+      "explainer": {
+        "summary": "Elizabeth I ruled England and Ireland from 1558 to 1603 as the last monarch of the Tudor dynasty. Nicknamed the \"Virgin Queen\" because she never married, her reign featured the defeat of the Spanish Armada and the golden age of English theater.",
+        "funFact": "The U.S. state of Virginia was named in honor of Elizabeth I's nickname, the Virgin Queen.",
+        "articleTitle": "Elizabeth I",
+        "articleUrl": "https://en.wikipedia.org/wiki/Elizabeth_I",
+        "videoTitle": "Queen Elizabeth I Biography",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Queen Elizabeth I Tudor history for students"
+      }
+    },
+    {
+      "id": "msnct26-p03-t20",
+      "category": "World History",
+      "answer": "Emperor of China",
+      "acceptable": [
+        "Emperor of China",
+        "Emperors of China",
+        "Chinese emperor",
+        "Chinese emperors",
+        "huangdi"
+      ],
+      "clues": {
+        "gold": "A man who acquired this job at age four during the Self-Strengthening Movement later began the Hundred Days of Reform in 1898.",
+        "silver": "This position was believed to be legitimated by the \"Mandate of Heaven.\"",
+        "bronze": "For 10 points—what type of monarch were the heads of the Ming and Qing Dynasties?"
+      },
+      "explainer": {
+        "summary": "The Emperor of China (huangdi) was the supreme monarch of imperial China from the Qin Dynasty in 221 BCE until the fall of the Qing Dynasty in 1912. Emperors justified their authority through the Mandate of Heaven.",
+        "funFact": "The Guangxu Emperor took the throne at age four in 1875, and China's last emperor, Puyi, became emperor at just two years old.",
+        "articleTitle": "Emperor of China",
+        "articleUrl": "https://en.wikipedia.org/wiki/Emperor_of_China",
+        "videoTitle": "The Mandate of Heaven and Chinese Dynasties",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Emperor of China Mandate of Heaven Ming Qing dynasty"
+      }
+    },
+    {
+      "id": "msnct26-p03-t24",
+      "category": "U.S. History & Civics",
+      "answer": "John Hancock",
+      "acceptable": [
+        "John Hancock",
+        "Hancock"
+      ],
+      "clues": {
+        "gold": "This man's ship Liberty was seized by British customs officials in 1768, sparking riots in Boston.",
+        "silver": "Peyton Randolph was succeeded by this man as president of the Second Continental Congress.",
+        "bronze": "For 10 points—name this Patriot leader who wrote the largest signature on the Declaration of Independence."
+      },
+      "explainer": {
+        "summary": "John Hancock was a wealthy Boston merchant, Patriot leader, and president of the Second Continental Congress. He later served as the first governor of Massachusetts and is famous for writing the largest signature on the Declaration of Independence.",
+        "funFact": "Because his signature was so large and bold, \"put your John Hancock here\" became a popular American expression meaning \"sign your name.\"",
+        "articleTitle": "John Hancock",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Hancock",
+        "videoTitle": "Who Was John Hancock?",
+        "videoChannel": "Biography",
+        "videoSearchQuery": "John Hancock Declaration of Independence American Revolution for kids"
+      }
+    },
+    {
+      "id": "msnct26-p04-t01",
+      "category": "World History",
+      "answer": "Rwanda",
+      "acceptable": [
+        "Rwanda",
+        "Republic of Rwanda",
+        "Republika y'u Rwanda"
+      ],
+      "clues": {
+        "gold": "In this country, Roméo Dallaire led a feeble peacekeeping mission called UNAMIR.",
+        "silver": "The Interahamwe carried out murders in this country, where a massacre was sparked by Juvénal Habyarimana's plane being shot down.",
+        "bronze": "For 10 points, in what country did Hutu militias carry out a genocide of the Tutsis?"
+      },
+      "explainer": {
+        "summary": "Rwanda is a small, landlocked country in East Africa where a devastating 100-day genocide took place in 1994. Extremist Hutu militias murdered hundreds of thousands of Tutsis and moderate Hutus while United Nations peacekeepers led by Roméo Dallaire lacked the mandate and forces to stop the violence.",
+        "funFact": "Today, Rwanda is known as the \"Land of a Thousand Hills\" and is one of the world's leaders in women's representation in national parliament.",
+        "articleTitle": "Rwanda",
+        "articleUrl": "https://en.wikipedia.org/wiki/Rwanda",
+        "videoTitle": "Rwanda History and Geography for Students",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Rwanda history geography explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p04-t06",
+      "category": "World History",
+      "answer": "Red Baron",
+      "acceptable": [
+        "Red Baron",
+        "The Red Baron",
+        "Manfred von Richthofen",
+        "Baron Richthofen",
+        "Richthofen",
+        "Manfred Albrecht Freiherr von Richthofen"
+      ],
+      "clues": {
+        "gold": "Roy Brown was credited with killing this man in a clash near the Somme River.",
+        "silver": "While leading the \"Flying Circus,\" this man used a Fokker to shoot down 80 Entente rivals.",
+        "bronze": "In World War I, the fighter pilot with the most kills was—for 10 points—what German nobleman with a colorful nickname?"
+      },
+      "explainer": {
+        "summary": "Manfred von Richthofen, nicknamed the Red Baron because he painted his Fokker triplane bright red, was a German fighter pilot in World War I. Officially credited with 80 air combat victories, he was the top-scoring flying ace of the war before being shot down in 1918.",
+        "funFact": "In the Peanuts comic strip, Snoopy famously imagines himself as a World War I flying ace battling the Red Baron from the roof of his doghouse.",
+        "articleTitle": "Manfred von Richthofen",
+        "articleUrl": "https://en.wikipedia.org/wiki/Manfred_von_Richthofen",
+        "videoTitle": "Who Was the Red Baron?",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Red Baron Manfred von Richthofen World War I history"
+      }
+    },
+    {
+      "id": "msnct26-p04-t16",
+      "category": "U.S. History & Civics",
+      "answer": "California",
+      "acceptable": [
+        "California",
+        "CA"
+      ],
+      "clues": {
+        "gold": "In this state, school superintendent Marcus Foster was murdered by members of the Symbionese Liberation Army, who also kidnapped Patty Hearst.",
+        "silver": "The Black Panthers were founded in this state.",
+        "bronze": "In 1967 the so-called \"Summer of Love\" brought hippies to—for 10 points—what state's city of San Francisco?"
+      },
+      "explainer": {
+        "summary": "California is the most populous U.S. state and was a major hub of 1960s and 1970s social and political movements. Oakland saw the founding of the Black Panther Party in 1966, while nearby San Francisco became the center of the 1967 \"Summer of Love\" counterculture.",
+        "funFact": "California's nickname is \"The Golden State,\" inspired by the 1849 Gold Rush and its native golden poppies.",
+        "articleTitle": "California",
+        "articleUrl": "https://en.wikipedia.org/wiki/California",
+        "videoTitle": "History of California in the 1960s",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "California 1960s history Summer of Love Black Panthers"
+      }
+    },
+    {
+      "id": "msnct26-p04-t19",
+      "category": "U.S. History & Civics",
+      "answer": "U.S. flag",
+      "acceptable": [
+        "U.S. flag",
+        "US flag",
+        "United States flag",
+        "American flag",
+        "U.S. flags",
+        "American flags",
+        "Stars and Stripes"
+      ],
+      "clues": {
+        "gold": "The destruction of one of these objects was central to the landmark case Texas v. Johnson.",
+        "silver": "A photograph taken by Joe Rosenthal in 1945 shows one of these objects being raised by Marines on Iwo Jima.",
+        "bronze": "Betsy Ross created an early version of—for 10 points—what patriotic symbol nicknamed \"Old Glory\"?"
+      },
+      "explainer": {
+        "summary": "The U.S. flag, also called the Stars and Stripes and nicknamed \"Old Glory,\" features 13 alternating red and white stripes for the original colonies and 50 white stars for the states. Iconic moments involving it include Joe Rosenthal's 1945 photo on Iwo Jima and the 1989 Supreme Court case Texas v. Johnson, which ruled flag burning is protected symbolic speech.",
+        "funFact": "The current 50-star design was created in 1958 by a 17-year-old high school student named Robert G. Heft for a class project—his teacher originally gave him a B− until Congress adopted it!",
+        "articleTitle": "Flag of the United States",
+        "articleUrl": "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+        "videoTitle": "History of the American Flag",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "history of the U.S. flag Betsy Ross Iwo Jima Texas v Johnson"
+      }
+    },
+    {
+      "id": "msnct26-p04-t23",
+      "category": "U.S. History & Civics",
+      "answer": "George Washington",
+      "acceptable": [
+        "George Washington",
+        "Washington"
+      ],
+      "clues": {
+        "gold": "This president demanded that France recall ambassador \"Citizen Genêt,\" who was arming American privateers. To improve relations with Britain, this man backed Jay's Treaty.",
+        "silver": "This man warned against \"foreign alliances\" in his Farewell Address in 1796.",
+        "bronze": "For 10 points, name this first U.S. president."
+      },
+      "explainer": {
+        "summary": "George Washington commanded the Continental Army during the Revolutionary War and served as the first President of the United States from 1789 to 1797. He established key presidential precedents, including keeping the young nation neutral in European wars and stepping down after two terms.",
+        "funFact": "Washington is the only U.S. president ever elected unanimously by the Electoral College—and he did it twice, in 1789 and 1792.",
+        "articleTitle": "George Washington",
+        "articleUrl": "https://en.wikipedia.org/wiki/George_Washington",
+        "videoTitle": "George Washington Presidency Explained",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "George Washington presidency Jay's Treaty Farewell Address"
+      }
+    },
+    {
+      "id": "msnct26-p05-t02",
+      "category": "U.S. History & Civics",
+      "answer": "Ford",
+      "acceptable": [
+        "Ford Motor Company"
+      ],
+      "clues": {
+        "gold": "Security hired by this company attacked Walter Reuther and other UAW members during the \"Battle of the Overpass.\"",
+        "silver": "This company built the River Rouge plant, which was the world's largest factory when it opened in 1928 in Dearborn, Michigan.",
+        "bronze": "For 10 points, what car company sold the Model T?"
+      },
+      "explainer": {
+        "summary": "Founded by Henry Ford in 1903, Ford Motor Company revolutionized manufacturing with the moving assembly line and affordable Model T automobile, while also becoming a focal point of 1930s labor organizing by the United Auto Workers.",
+        "funFact": "At its peak in the 1930s, the massive River Rouge complex had its own steel mill, power plant, docks, and more than 100 miles of railroad track, allowing raw iron ore to turn into a finished car in just days.",
+        "articleTitle": "Ford Motor Company — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+        "videoTitle": "Henry Ford, the Model T, and the Assembly Line",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Henry Ford Model T assembly line history for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t07",
+      "category": "U.S. History & Civics",
+      "answer": "Dred Scott",
+      "acceptable": [
+        "Dred Scott v. Sandford",
+        "Dred Scott case",
+        "Dred Scott decision",
+        "Scott v. Sandford"
+      ],
+      "clues": {
+        "gold": "This case's plaintiff lived at Fort Snelling before being transferred to John F. A. Sandford.",
+        "silver": "In this case, Roger Taney ruled that Black Americans could not be U.S. citizens.",
+        "bronze": "For 10 points, what 1857 Supreme Court case struck down the Missouri Compromise and rejected an enslaved man's bid for freedom?"
+      },
+      "explainer": {
+        "summary": "In the infamous 1857 Dred Scott v. Sandford decision, Chief Justice Roger B. Taney ruled that enslaved and free Black people were not U.S. citizens and that Congress lacked authority to ban slavery in federal territories, accelerating the nation toward the Civil War.",
+        "funFact": "A clerk misspelled the defendant's last name—John Sanford—by adding an extra 'd,' which is why the historic Supreme Court case is permanently recorded as 'Sandford.'",
+        "articleTitle": "Dred Scott v. Sandford — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford",
+        "videoTitle": "Dred Scott v. Sandford Explained",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Dred Scott v Sandford Supreme Court case explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t15",
+      "category": "Ancient History",
+      "answer": "Cleopatra",
+      "acceptable": [
+        "Cleopatra VII",
+        "Cleopatra VII Philopator"
+      ],
+      "clues": {
+        "gold": "After being captured by Proculeius, this monarch vowed, \"I will not be led in a triumph.\"",
+        "silver": "This queen killed herself a year after the Battle of Actium, where she and her Roman allies lost to Octavian.",
+        "bronze": "For 10 points, what final Egyptian pharaoh had children with both Julius Caesar and Mark Antony?"
+      },
+      "explainer": {
+        "summary": "Cleopatra VII was the last active pharaoh of Ptolemaic Egypt, renowned for her political skill, diplomatic alliances with Julius Caesar and Mark Antony, and dramatic downfall against Octavian (later Emperor Augustus).",
+        "funFact": "Although she ruled Egypt, Cleopatra was of Macedonian Greek descent from the Ptolemaic dynasty—and she was the first ruler in her family in nearly 300 years to learn the Egyptian language!",
+        "articleTitle": "Cleopatra — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cleopatra",
+        "videoTitle": "History vs. Cleopatra",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Cleopatra last pharaoh of Egypt Battle of Actium explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t19",
+      "category": "World History",
+      "answer": "Constantinople",
+      "acceptable": [
+        "Konstantinoúpolis",
+        "Konstantinoupolis",
+        "Constantinopolis"
+      ],
+      "clues": {
+        "gold": "To attack this city, the engineer Orban designed the massive Basilic cannon, which could breach this city's Theodosian Walls.",
+        "silver": "The last ruler of the Palaiologos dynasty died defending this city from Mehmed II.",
+        "bronze": "For 10 points, what capital of the Byzantine Empire was captured by the Ottomans in 1453?"
+      },
+      "explainer": {
+        "summary": "Founded by Emperor Constantine in 330 AD on the Bosporus strait, Constantinople served as the capital of the Byzantine Empire for over a thousand years until Sultan Mehmed II and the Ottomans captured it in 1453.",
+        "funFact": "During the 1453 siege, the massive Basilic cannon built by Orban was 27 feet long, fired 1,200-pound stone cannonballs, and took up to three hours to cool down and reload after each shot.",
+        "articleTitle": "Constantinople — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Constantinople",
+        "videoTitle": "The Fall of Constantinople in 1453",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Fall of Constantinople 1453 Mehmed II Byzantine Empire for students"
+      }
+    },
+    {
+      "id": "msnct26-p06-t04",
+      "category": "U.S. History & Civics",
+      "answer": "War of 1812",
+      "acceptable": [
+        "1812"
+      ],
+      "clues": {
+        "gold": "During this war, George Cockburn routed militia at the Battle of Bladensburg.",
+        "silver": "The enslaved man Paul Jennings helped rescue a portrait by Gilbert Stuart during this war.",
+        "bronze": "The White House was burned during—for 10 points—what war in which Washington, D.C. was attacked by the British army?"
+      },
+      "explainer": {
+        "summary": "The War of 1812 was fought between the United States and Great Britain from 1812 to 1815 over trade restrictions, impressment of American sailors, and territorial disputes, famously including the burning of Washington, D.C.",
+        "funFact": "Paul Jennings, who was enslaved by President James Madison and later bought his freedom, helped save Gilbert Stuart's famous full-length portrait of George Washington before British troops burned the White House.",
+        "articleTitle": "War of 1812",
+        "articleUrl": "https://en.wikipedia.org/wiki/War_of_1812",
+        "videoTitle": "The War of 1812 Explained",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "War of 1812 burning of Washington DC explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p06-t07",
+      "category": "World History",
+      "answer": "Giuseppe Garibaldi",
+      "acceptable": [
+        "Garibaldi",
+        "Joseph-Marie Garibaldi"
+      ],
+      "clues": {
+        "gold": "Forces under this leader won the Battle of Calatafimi, after which he began a siege of Palermo.",
+        "silver": "This leader's September 1860 capture of Naples helped close out his \"Expedition of the Thousand,\" during which he led the Redshirts.",
+        "bronze": "For 10 points, name this \"hero of two worlds\" who helped unify Italy."
+      },
+      "explainer": {
+        "summary": "Giuseppe Garibaldi was a 19th-century Italian general and revolutionary whose volunteer army of Redshirts conquered Sicily and southern Italy, playing a pivotal role in Italian unification.",
+        "funFact": "Garibaldi earned the nickname \"Hero of Two Worlds\" because he fought for independence movements in both South America (Brazil and Uruguay) and Europe.",
+        "articleTitle": "Giuseppe Garibaldi",
+        "articleUrl": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi",
+        "videoTitle": "Italian Unification and Giuseppe Garibaldi",
+        "videoChannel": "Extra History",
+        "videoSearchQuery": "Giuseppe Garibaldi Expedition of the Thousand Italian unification"
+      }
+    },
+    {
+      "id": "msnct26-p06-t09",
+      "category": "U.S. History & Civics",
+      "answer": "Thomas Edison",
+      "acceptable": [
+        "Edison",
+        "Thomas Alva Edison",
+        "Edison Ore-Milling Company",
+        "Edison Electric Light Company"
+      ],
+      "clues": {
+        "gold": "This man founded a company that failed to profitably extract iron from sand, but sold that sand to cement makers.",
+        "silver": "Another company this man founded was challenged by George Westinghouse in the \"War of the Currents.\"",
+        "bronze": "For 10 points, what man nicknamed the \"Wizard of Menlo Park\" invented the phonograph?"
+      },
+      "explainer": {
+        "summary": "Thomas Edison was a prolific American inventor and businessman who established the first industrial research lab in Menlo Park, New Jersey, and held over 1,000 patents including the phonograph and practical incandescent light bulb.",
+        "funFact": "The very first words Edison recorded and played back on his tinfoil phonograph in 1877 were the nursery rhyme \"Mary Had a Little Lamb.\"",
+        "articleTitle": "Thomas Edison",
+        "articleUrl": "https://en.wikipedia.org/wiki/Thomas_Edison",
+        "videoTitle": "Thomas Edison: The Wizard of Menlo Park",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Thomas Edison inventions phonograph Wizard of Menlo Park for kids"
+      }
+    },
+    {
+      "id": "msnct26-p06-t11",
+      "category": "World History",
+      "answer": "Great Fire of London",
+      "acceptable": [
+        "Fire of London",
+        "London Fire",
+        "1666 Fire of London",
+        "London Fire of 1666"
+      ],
+      "clues": {
+        "gold": "A golden statue of a boy at Pye Corner marks the location where this event stopped.",
+        "silver": "During this event, a precious wheel of Parmesan cheese was buried in a garden, as recorded in the diary of Samuel Pepys.",
+        "bronze": "For 10 points, what disaster started in Thomas Farriner's bakery on Pudding Lane in 1666?"
+      },
+      "explainer": {
+        "summary": "The Great Fire of London raged from September 2 to September 6, 1666, starting at a bakery on Pudding Lane and destroying much of medieval London, including St. Paul's Cathedral.",
+        "funFact": "After the blaze, architect Sir Christopher Wren redesigned dozens of churches and built the new St. Paul's Cathedral, as well as the Monument to the Great Fire of London.",
+        "articleTitle": "Great Fire of London",
+        "articleUrl": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+        "videoTitle": "The Great Fire of London 1666",
+        "videoChannel": "BBC Teach",
+        "videoSearchQuery": "Great Fire of London 1666 Samuel Pepys Pudding Lane explained"
+      }
+    },
+    {
+      "id": "msnct26-p06-t15",
+      "category": "Ancient History",
+      "answer": "Tutankhamun",
+      "acceptable": [
+        "Tutankhamen",
+        "Tutankhaten",
+        "King Tut",
+        "Tut"
+      ],
+      "clues": {
+        "gold": "This man's reign was likely guided by advisors such as Ay and General Horemheb.",
+        "silver": "Malaria and a broken leg are among the possible causes of this king's death, after which he was buried at KV62 in the Valley of the Kings.",
+        "bronze": "In 1922 Howard Carter discovered the tomb of—for 10 points—what boy pharaoh?"
+      },
+      "explainer": {
+        "summary": "Tutankhamun was an ancient Egyptian pharaoh of the 18th Dynasty who took the throne around age nine and became world-famous when archaeologist Howard Carter uncovered his nearly intact tomb in 1922.",
+        "funFact": "Tutankhamun's iconic solid gold funerary mask weighs about 24 pounds and is inlaid with colored glass and semiprecious stones like lapis lazuli.",
+        "articleTitle": "Tutankhamun",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tutankhamun",
+        "videoTitle": "The Discovery of King Tut's Tomb",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "King Tutankhamun tomb discovery Howard Carter for kids"
+      }
+    },
+    {
+      "id": "msnct26-p06-t18",
+      "category": "U.S. History & Civics",
+      "answer": "Huey Long",
+      "acceptable": [
+        "Long",
+        "Huey Pierce Long",
+        "Huey Pierce Long Jr.",
+        "Huey P. Long"
+      ],
+      "clues": {
+        "gold": "This politician's nickname came from a character on the comedy radio show Amos 'n' Andy.",
+        "silver": "This man called for capping personal fortunes at 100 million dollars and promised \"Every Man a King\" in his \"Share Our Wealth\" plan.",
+        "bronze": "\"The Kingfish\" was—for 10 points—what populist Louisiana governor killed in 1935?"
+      },
+      "explainer": {
+        "summary": "Huey Long, nicknamed \"The Kingfish,\" was a powerful populist governor and U.S. senator from Louisiana during the Great Depression who advocated sweeping wealth redistribution through his \"Share Our Wealth\" program before his 1935 assassination.",
+        "funFact": "Long's dramatic rise and controversial political machine inspired Robert Penn Warren's Pulitzer Prize-winning novel All the King's Men.",
+        "articleTitle": "Huey Long",
+        "articleUrl": "https://en.wikipedia.org/wiki/Huey_Long",
+        "videoTitle": "Who Was Huey Long?",
+        "videoChannel": "PBS American Experience",
+        "videoSearchQuery": "Huey Long Kingfish Share Our Wealth Louisiana history"
+      }
+    },
+    {
+      "id": "msnct26-p07-t04",
+      "category": "World History",
+      "answer": "Meiji Restoration",
+      "acceptable": [
+        "Meiji Restoration",
+        "Meiji",
+        "Meiji Ishin",
+        "Meiji Revolution",
+        "Meiji Reform"
+      ],
+      "clues": {
+        "gold": "During this political period, the han system was abolished and replaced with prefectures.",
+        "silver": "This period's aims were stated in the Charter Oath, which laid out a plan for modernization.",
+        "bronze": "For 10 points, name this period of political reform that began in 1868 after power returned to Japan's emperor."
+      },
+      "explainer": {
+        "summary": "The Meiji Restoration of 1868 ended the rule of the Tokugawa shogunate and restored practical imperial rule under Emperor Meiji. It rapidly transformed Japan from a feudal, isolated nation into a modern industrialized power.",
+        "funFact": "During the Meiji Restoration, Japan replaced its samurai-era feudal domains (han) with modern prefectures and renamed the capital city from Edo to Tokyo, meaning \"Eastern Capital.\"",
+        "articleTitle": "Meiji Restoration",
+        "articleUrl": "https://en.wikipedia.org/wiki/Meiji_Restoration",
+        "videoTitle": "The Meiji Restoration Explained",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Meiji Restoration Japan 1868 modernization history explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t09",
+      "category": "U.S. History & Civics",
+      "answer": "Assassination of Martin Luther King Jr.",
+      "acceptable": [
+        "Assassination of Martin Luther King Jr.",
+        "Assassination of Martin Luther King",
+        "Assassination of MLK",
+        "Killing of Martin Luther King Jr.",
+        "Murder of Martin Luther King Jr.",
+        "Murder of Martin Luther King",
+        "Murder of MLK",
+        "Killing of MLK"
+      ],
+      "clues": {
+        "gold": "This event sparked riots in Washington, D.C. that killed 13 people and helped motivate the Fair Housing Act.",
+        "silver": "A photo taken right after this event shows Jesse Jackson pointing from a balcony at the Lorraine Motel in Memphis.",
+        "bronze": "For 10 points, in what 1968 event did James Earl Ray kill a civil rights leader?"
+      },
+      "explainer": {
+        "summary": "On April 4, 1968, civil rights leader Dr. Martin Luther King Jr. was assassinated by James Earl Ray while standing on the balcony of the Lorraine Motel in Memphis, Tennessee. The tragedy set off nationwide unrest and accelerated the passage of the Civil Rights Act of 1968 (Fair Housing Act).",
+        "funFact": "Today, the Lorraine Motel in Memphis is preserved as the home of the National Civil Rights Museum.",
+        "articleTitle": "Assassination of Martin Luther King Jr.",
+        "articleUrl": "https://en.wikipedia.org/wiki/Assassination_of_Martin_Luther_King_Jr.",
+        "videoTitle": "The Legacy of Martin Luther King Jr. and April 1968",
+        "videoChannel": "HISTORY",
+        "videoSearchQuery": "Martin Luther King Jr Memphis 1968 Fair Housing Act history"
+      }
+    },
+    {
+      "id": "msnct26-p07-t12",
+      "category": "World History",
+      "answer": "Joan of Arc",
+      "acceptable": [
+        "Joan of Arc",
+        "Saint Joan of Arc",
+        "St. Joan of Arc",
+        "Jeanne d'Arc"
+      ],
+      "clues": {
+        "gold": "This military leader was captured at the Siege of Compiègne and then sold for 10,000 livres.",
+        "silver": "In nine days, an army led by this commander defeated an English siege at the city of Orléans.",
+        "bronze": "For 10 points, name this peasant girl who, in the Hundred Years' War, became a military leader for France."
+      },
+      "explainer": {
+        "summary": "Joan of Arc was a teenage French peasant girl who claimed divine visions guided her to help Charles VII reclaim the French throne during the Hundred Years' War. After lifting the Siege of Orléans in 1429, she was captured, tried for heresy, and executed, and was later canonized as a saint.",
+        "funFact": "Joan of Arc was only about 17 years old when she led French forces to victory at the Siege of Orléans, earning the nickname \"The Maid of Orléans.\"",
+        "articleTitle": "Joan of Arc",
+        "articleUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+        "videoTitle": "Joan of Arc: Heroine of the Hundred Years' War",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Joan of Arc Hundred Years War Siege of Orleans explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t16",
+      "category": "World History",
+      "answer": "Marcos family",
+      "acceptable": [
+        "Marcos family",
+        "Marcos",
+        "Ferdinand Marcos",
+        "Ferdinand Marcos Sr.",
+        "Ferdinand Emmanuel Edralin Marcos Sr.",
+        "Imelda Marcos",
+        "Bongbong Marcos",
+        "Ferdinand Marcos Jr.",
+        "Ferdinand Romualdez Marcos Jr."
+      ],
+      "clues": {
+        "gold": "In 1983 an opponent of this family's rule was assassinated on an airport runway.",
+        "silver": "This family was targeted in the People Power Revolution led by Corazon Aquino.",
+        "bronze": "Shoe hoarder Imelda married into—for 10 points—what Filipino family including current president Bongbong and former strongman Ferdinand?"
+      },
+      "explainer": {
+        "summary": "The Marcos family is a powerful Philippine political dynasty led by Ferdinand Marcos Sr., who ruled the Philippines for two decades—including years under martial law—until the peaceful 1986 People Power Revolution ousted him. Decades later, his son Ferdinand \"Bongbong\" Marcos Jr. was elected president in 2022.",
+        "funFact": "When Ferdinand and Imelda Marcos fled Malacañang Palace in 1986, investigators famously discovered more than 1,000 pairs of shoes in Imelda's wardrobe.",
+        "videoTitle": "The People Power Revolution of 1986",
+        "videoChannel": "BBC News",
+        "videoSearchQuery": "Philippines People Power Revolution Ferdinand Marcos Corazon Aquino history"
+      }
+    },
+    {
+      "id": "msnct26-p07-t22",
+      "category": "U.S. History & Civics",
+      "answer": "Brown v. Board of Education",
+      "acceptable": [
+        "Brown v. Board of Education",
+        "Brown",
+        "Brown v. Board of Education of Topeka",
+        "Brown v. Board of Education of Topeka, Kansas",
+        "Brown vs. Board of Education",
+        "Brown v Board of Education"
+      ],
+      "clues": {
+        "gold": "The decision in this case cited psychologists Kenneth and Mamie Clark's doll studies to argue that a policy inspired \"a feeling of inferiority.\"",
+        "silver": "In this case, a girl from Topeka was represented by Thurgood Marshall.",
+        "bronze": "For 10 points, what 1954 case struck down racial segregation in public schools?"
+      },
+      "explainer": {
+        "summary": "In the landmark 1954 Supreme Court ruling Brown v. Board of Education, Chief Justice Earl Warren delivered a unanimous decision declaring that \"separate educational facilities are inherently unequal.\" Argued by NAACP attorney Thurgood Marshall, the case overturned the \"separate but equal\" doctrine of Plessy v. Ferguson.",
+        "funFact": "Brown v. Board of Education actually combined five separate school-desegregation lawsuits from Kansas, South Carolina, Virginia, Delaware, and Washington, D.C.",
+        "articleTitle": "Brown v. Board of Education",
+        "articleUrl": "https://en.wikipedia.org/wiki/Brown_v._Board_of_Education",
+        "videoTitle": "Brown v. Board of Education Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Brown v Board of Education 1954 Thurgood Marshall Supreme Court explained"
+      }
+    },
+    {
+      "id": "msnct26-p08-t04",
+      "category": "U.S. History & Civics",
+      "answer": "Stamp Act",
+      "acceptable": [
+        "Stamp Act",
+        "Stamp Act of 1765",
+        "Duties in American Colonies Act of 1765",
+        "Stamp Act Congress"
+      ],
+      "clues": {
+        "gold": "The repeal of this law was accompanied by the Declaratory Act, which asserted claims to legislative sovereignty. In the Virginia Resolves, Patrick Henry denounced this law.",
+        "silver": "A namesake colonial \"Congress\" organized against this 1765 act.",
+        "bronze": "For 10 points, what 1765 act imposed a tax on printed materials?"
+      },
+      "explainer": {
+        "summary": "Passed by the British Parliament in 1765, the Stamp Act required American colonists to pay a direct tax on printed paper items—including newspapers, legal documents, and playing cards—marked with an official revenue stamp. Widespread protests and the slogan \"no taxation without representation\" led Parliament to repeal it in 1766.",
+        "funFact": "Nine colonies sent delegates to New York City for the Stamp Act Congress, marking one of the first unified political actions by the American colonies.",
+        "articleTitle": "Stamp Act 1765 - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Stamp_Act_1765",
+        "videoTitle": "The Stamp Act and Colonial Protests",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Stamp Act of 1765 American Revolution explained for middle school"
+      }
+    },
+    {
+      "id": "msnct26-p08-t11",
+      "category": "World History",
+      "answer": "Neville Chamberlain",
+      "acceptable": [
+        "Neville Chamberlain",
+        "Arthur Neville Chamberlain",
+        "Chamberlain"
+      ],
+      "clues": {
+        "gold": "This man resigned from high office after the Norway Debate.",
+        "silver": "Along with Édouard Daladier of France, this man discussed the status of the Sudetenland at a 1938 conference in Munich.",
+        "bronze": "For 10 points, what British prime minister claimed to have secured \"peace for our time\" by the policy of appeasement?"
+      },
+      "explainer": {
+        "summary": "Neville Chamberlain served as Prime Minister of the United Kingdom from 1937 to 1940 and is best remembered for his policy of appeasement toward Nazi Germany. After signing the 1938 Munich Agreement allowing Germany to annex the Sudetenland, he declared \"peace for our time,\" only for World War II to begin less than a year later.",
+        "funFact": "When Chamberlain resigned in May 1940 following the Norway Debate, Winston Churchill succeeded him as prime minister.",
+        "articleTitle": "Neville Chamberlain - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+        "videoTitle": "Neville Chamberlain and Appeasement",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Neville Chamberlain Munich Agreement appeasement explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p08-t18",
+      "category": "World History",
+      "answer": "Simón Bolívar",
+      "acceptable": [
+        "Simón Bolívar",
+        "Simon Bolivar",
+        "Bolívar",
+        "Bolivar",
+        "Simón José Antonio de la Santísima Trinidad Bolívar y Palacios Ponte y Blanco"
+      ],
+      "clues": {
+        "gold": "An 1828 plot against this man was foiled by his mistress Manuela Sáenz. After meeting this man in Guayaquil, José de San Martín departed for Europe.",
+        "silver": "This general's victories in Ecuador enabled him to expand Gran Colombia.",
+        "bronze": "For 10 points, what Latin American revolutionary was called \"The Liberator\"?"
+      },
+      "explainer": {
+        "summary": "Simón Bolívar (1783–1830), known as El Libertador (\"The Liberator\"), was a Venezuelan military and political leader who led independence movements against Spanish rule across northern South America. He helped establish the independence of Venezuela, Colombia, Ecuador, Peru, Panama, and Bolivia.",
+        "funFact": "Not only is the country of Bolivia named after Simón Bolívar, but Venezuela's official currency—the bolívar—also bears his name.",
+        "articleTitle": "Simón Bolívar - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+        "videoTitle": "Simón Bolívar and Latin American Revolutions",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Simón Bolívar The Liberator Latin American independence for students"
+      }
+    },
+    {
+      "id": "msnct26-p08-t24",
+      "category": "World History",
+      "answer": "Cambodia",
+      "acceptable": [
+        "Cambodia",
+        "Kingdom of Cambodia",
+        "Kampuchea",
+        "Preahreacheanachakr Kampuchea"
+      ],
+      "clues": {
+        "gold": "A leader of this country styled himself as \"Brother Number One\" and declared Year Zero upon his ascent.",
+        "silver": "A government led by Lon Nol in this country was replaced by a regime that performed mass executions in the so-called \"Killing Fields.\"",
+        "bronze": "For 10 points, what country was led by Pol Pot's Khmer Rouge?"
+      },
+      "explainer": {
+        "summary": "Cambodia is a Southeast Asian nation that endured a devastating dictatorship from 1975 to 1979 under Pol Pot and the Khmer Rouge, who overthrew Lon Nol's government. The regime renamed the country Democratic Kampuchea and carried out mass atrocities before being driven from power by Vietnamese forces in 1979.",
+        "articleTitle": "Cambodia - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cambodia",
+        "videoTitle": "History of Cambodia and the Khmer Rouge",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Cambodia history Khmer Rouge overview for students"
+      }
+    },
+    {
+      "id": "msnct26-p09-t02",
+      "category": "U.S. History & Civics",
+      "answer": "Rio Grande",
+      "acceptable": [
+        "Rio Grande",
+        "Río Grande",
+        "Río Bravo del Norte",
+        "Rio Bravo del Norte",
+        "Rio Bravo"
+      ],
+      "clues": {
+        "gold": "After camping along this river, U.S. cavalry were ambushed in the Thornton Affair.",
+        "silver": "To assert claims to land between this river and the Nueces River, Zachary Taylor was sent by James Polk in 1846.",
+        "bronze": "The Treaty of Guadalupe Hidalgo set—for 10 points—what river as the border between Texas and Mexico?"
+      },
+      "explainer": {
+        "summary": "The Rio Grande is a major North American river that forms the border between Texas and Mexico, as established by the 1848 Treaty of Guadalupe Hidalgo ending the Mexican-American War. Disputes over whether the border lay at the Nueces River or the Rio Grande helped trigger that war in 1846.",
+        "funFact": "In Mexico, the river is known as the Río Bravo del Norte, which translates to \"Fierce River of the North.\"",
+        "articleTitle": "Rio Grande — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Rio_Grande",
+        "videoTitle": "The Mexican-American War and the Rio Grande Border",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Rio Grande Treaty of Guadalupe Hidalgo Mexican American War for kids"
+      }
+    },
+    {
+      "id": "msnct26-p09-t06",
+      "category": "World History",
+      "answer": "France",
+      "acceptable": [
+        "France",
+        "French Republic",
+        "République française",
+        "French Third Republic",
+        "Vichy France",
+        "Vichy regime",
+        "Vichy government",
+        "French State",
+        "État français"
+      ],
+      "clues": {
+        "gold": "To keep this country's fleet out of Axis hands after \"Case Yellow,\" British planes bombed its base at Mers-el-Kébir.",
+        "silver": "Nazi forces entered this country's capital in June 1940 after sweeping around the Maginot Line.",
+        "bronze": "For 10 points—what Allied country's fall led to a collaborationist regime based in Vichy?"
+      },
+      "explainer": {
+        "summary": "In May and June 1940 during World War II, Nazi Germany bypassed France's Maginot Line fortifications by invading through the Ardennes forest and rapidly captured Paris. Following the armistice, northern France was occupied by Germany while southern France was governed by the collaborationist Vichy regime.",
+        "funFact": "Despite the surrender, General Charles de Gaulle rallied the Free French Forces from London by radio, helping keep France in the Allied fight until its liberation in 1944.",
+        "articleTitle": "France — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/France",
+        "videoTitle": "The Fall of France in World War II Explained",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Fall of France 1940 Maginot Line Vichy France explained"
+      }
+    },
+    {
+      "id": "msnct26-p09-t13",
+      "category": "U.S. History & Civics",
+      "answer": "Connecticut",
+      "acceptable": [
+        "Connecticut",
+        "CT",
+        "Connecticut Compromise"
+      ],
+      "clues": {
+        "gold": "Founding fathers from this state included Chief Justice Oliver Ellsworth.",
+        "silver": "At the Constitutional Convention, this state's delegate Roger Sherman led an effort to modify the \"Virginia Plan\" by adding a bicameral legislature.",
+        "bronze": "For 10 points—name this New England state whose namesake compromise created the two-house U.S. Congress."
+      },
+      "explainer": {
+        "summary": "Connecticut is the southernmost New England state and one of the original thirteen colonies. At the 1787 Constitutional Convention, delegates Roger Sherman and Oliver Ellsworth proposed the Connecticut Compromise (Great Compromise), creating a bicameral Congress with equal representation in the Senate and population-based representation in the House.",
+        "funFact": "Connecticut is nicknamed \"The Constitution State\" in honor of the Fundamental Orders of 1639, one of the earliest written constitutions in North America.",
+        "articleTitle": "Connecticut — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Connecticut",
+        "videoTitle": "The Great Compromise (Connecticut Compromise) Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Connecticut Compromise Roger Sherman Constitutional Convention for kids"
+      }
+    },
+    {
+      "id": "msnct26-p09-t14",
+      "category": "U.S. History & Civics",
+      "answer": "Ballots",
+      "acceptable": [
+        "ballots",
+        "ballot",
+        "Australian ballots",
+        "secret ballots",
+        "mail-in ballots",
+        "ballot paper",
+        "ballot papers"
+      ],
+      "clues": {
+        "gold": "By 1891 all U.S. states adopted an \"Australian\" form of this document to replace the viva voce system.",
+        "silver": "Lesser-known people listed on these documents may benefit from a \"coattail effect.\"",
+        "bronze": "\"Mail-in\" versions may supplement \"booths\" used to fill out—for 10 points—what papers cast by voters in elections?"
+      },
+      "explainer": {
+        "summary": "A ballot is the paper or electronic form voters use to record their choices in an election. In the late 1800s, the United States adopted the secret \"Australian ballot\"—printed by the government and marked privately—so voters could cast their choices without intimidation.",
+        "funFact": "The word \"ballot\" comes from the Italian word ballotta, meaning a small ball, because voters in Renaissance Venice secretly dropped colored balls into urns to vote.",
+        "articleTitle": "Ballot — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ballot",
+        "videoTitle": "History of the Secret Ballot in U.S. Elections",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "secret Australian ballot history of voting elections explained"
+      }
+    },
+    {
+      "id": "msnct26-p09-t17",
+      "category": "World History",
+      "answer": "Marco Polo",
+      "acceptable": [
+        "Marco Polo",
+        "Polo"
+      ],
+      "clues": {
+        "gold": "This explorer escorted the princess Kököchin to Persia.",
+        "silver": "After being captured during a naval battle, this man dictated his travels to Rustichello da Pisa, who compiled the book Il Milione.",
+        "bronze": "For 10 points—what Venetian merchant journeyed on the Silk Road and spent time in Kublai Khan's court?"
+      },
+      "explainer": {
+        "summary": "Marco Polo (1254–1324) was a Venetian merchant and traveler who journeyed across Asia along the Silk Road and spent roughly 17 years serving the Mongol emperor Kublai Khan in China. His dictated travel book, The Travels of Marco Polo (Il Milione), introduced Europeans to Asian wealth, paper money, coal, and geography.",
+        "funFact": "Christopher Columbus carried a heavily annotated copy of Marco Polo's book on his 1492 voyage, hoping to reach the lands Polo had described.",
+        "articleTitle": "Marco Polo — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Marco_Polo",
+        "videoTitle": "Marco Polo and the Silk Road",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Marco Polo Silk Road Kublai Khan biography for kids"
+      }
+    },
+    {
+      "id": "msnct26-p09-t21",
+      "category": "World History",
+      "answer": "Israel",
+      "acceptable": [
+        "Israel",
+        "State of Israel",
+        "Medinat Yisra'el",
+        "Medinat Yisrael"
+      ],
+      "clues": {
+        "gold": "Securing this country's independence was the goal of paramilitaries like the Irgun.",
+        "silver": "Up to 750,000 people were ethnically cleansed in the Nakba during this country's founding.",
+        "bronze": "In 1948 David Ben-Gurion helped declare the independence of—for 10 points—what country created as a Jewish homeland?"
+      },
+      "explainer": {
+        "summary": "Israel is a Middle Eastern country on the southeastern shore of the Mediterranean Sea whose independence was declared on May 14, 1948, by David Ben-Gurion, its first prime minister. Its founding followed the end of the British Mandate for Palestine and sparked the 1948 Arab-Israeli War and the mass displacement of Palestinians known as the Nakba.",
+        "funFact": "Modern Hebrew was revived as a spoken everyday language in the late 19th and early 20th centuries after having been used primarily for religious and scholarly texts for centuries.",
+        "articleTitle": "Israel — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Israel",
+        "videoTitle": "Conflict in Israel and Palestine: Crash Course World History",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "founding of Israel 1948 David Ben-Gurion world history explained"
+      }
+    },
+    {
+      "id": "msnct26-p10-t01",
+      "category": "U.S. History & Civics",
+      "answer": "French and Indian War",
+      "acceptable": [
+        "The French and Indian War"
+      ],
+      "clues": {
+        "gold": "An ambush in this war at the Battle of the Monongahela ended a march to take Fort Duquesne.",
+        "silver": "This war began with the Jumonville affair, in which an officer was killed by Virginia militia under George Washington.",
+        "bronze": "For 10 points, name this colonial war—which American colonists helped win—named for two rivals of Britain."
+      },
+      "explainer": {
+        "summary": "The French and Indian War (1754–1763) was the North American theater of the Seven Years' War, pitting Great Britain and its colonies against France and many Native American allies.",
+        "funFact": "A young 22-year-old George Washington sparked the first skirmish of this global conflict at Jumonville Glen in western Pennsylvania.",
+        "articleTitle": "French and Indian War — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/French_and_Indian_War",
+        "videoTitle": "The French and Indian War Explained",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "French and Indian War George Washington Fort Duquesne explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t06",
+      "category": "World History",
+      "answer": "Frederick",
+      "acceptable": [
+        "Friedrich",
+        "Frederick I",
+        "Friedrich I",
+        "Frederick II",
+        "Friedrich II",
+        "Frederick Barbarossa",
+        "Friedrich Barbarossa"
+      ],
+      "clues": {
+        "gold": "The second Holy Roman Emperor of this name was excommunicated four times during his 13th-century reign.",
+        "silver": "The first Holy Roman Emperor of this name feuded with Henry the Lion and drowned on his way to the Third Crusade.",
+        "bronze": "For 10 points, name this German royal name borne by a king given the epithet 'Barbarossa.'"
+      },
+      "explainer": {
+        "summary": "Frederick (German: Friedrich) was the name of several famous Hohenstaufen rulers, including Frederick I 'Barbarossa' (Red Beard) of the Third Crusade and his scholarly grandson Frederick II.",
+        "funFact": "Frederick II was nicknamed 'Stupor Mundi' ('Wonder of the World') because he spoke six languages, wrote a book on falconry, and founded the University of Naples.",
+        "videoTitle": "Frederick Barbarossa and the Holy Roman Empire",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Frederick Barbarossa and Frederick II Holy Roman Empire explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t11",
+      "category": "World History",
+      "answer": "Medici",
+      "acceptable": [
+        "Medici family",
+        "House of Medici",
+        "de' Medici",
+        "de' Medicis",
+        "Medicis",
+        "Médicis",
+        "Cosimo de' Medici",
+        "Lorenzo de' Medici"
+      ],
+      "clues": {
+        "gold": "This family's business pioneered ledger standards and double-entry bookkeeping.",
+        "silver": "A member of this family who reigned in Urbino was the dedicatee of Niccolò Machiavelli's The Prince.",
+        "bronze": "For 10 points, name this banking family of Cosimo and Lorenzo that dominated Florence during the Renaissance."
+      },
+      "explainer": {
+        "summary": "The House of Medici was a wealthy Italian banking dynasty that ruled Florence for centuries and funded Renaissance masterpieces by artists such as Michelangelo, Botticelli, and Leonardo da Vinci.",
+        "funFact": "Four popes and two queens of France (Catherine and Marie) came from the Medici family.",
+        "articleTitle": "House of Medici — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/House_of_Medici",
+        "videoTitle": "The Medici Family and the Italian Renaissance",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Medici family Florence Renaissance Cosimo Lorenzo explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t18",
+      "category": "U.S. History & Civics",
+      "answer": "Prohibition",
+      "acceptable": [
+        "prohibition of alcohol",
+        "temperance",
+        "temperance movement",
+        "banning alcohol",
+        "outlawing alcohol",
+        "Women's Christian Temperance Union"
+      ],
+      "clues": {
+        "gold": "Wayne Wheeler championed this cause through a single-issue approach that broke from Frances Willard and the WCTU.",
+        "silver": "In support of this cause, 'hatchetations' were conducted by Carrie Nation.",
+        "bronze": "For 10 points, name this cause endorsed by the Anti-Saloon League that achieved its main goal via the 18th Amendment."
+      },
+      "explainer": {
+        "summary": "Prohibition was the movement to outlaw the manufacture, sale, and transportation of alcoholic beverages in the United States, enacted nationwide by the 18th Amendment in 1920 and later repealed by the 21st Amendment in 1933.",
+        "funFact": "Activist Carrie Nation famously walked into illegal saloons in Kansas swinging a hatchet to smash liquor bottles, calling her raids 'hatchetations.'",
+        "articleTitle": "Prohibition in the United States — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
+        "videoTitle": "Prohibition and the 18th Amendment Explained",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Prohibition 18th Amendment temperance movement Carrie Nation explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p10-t22",
+      "category": "World History",
+      "answer": "Venezuela",
+      "acceptable": [
+        "Bolivarian Republic of Venezuela",
+        "República Bolivariana de Venezuela"
+      ],
+      "clues": {
+        "gold": "In this country, a gunfight at the Llaguno Overpass occurred during a 2002 coup attempt.",
+        "silver": "In 2019, the Citgo subsidiary of this country's national oil company, PDVSA, was affected by U.S. sanctions.",
+        "bronze": "For 10 points, name this South American country—home to the TeleSUR TV network—that was formerly led by socialist Hugo Chávez."
+      },
+      "explainer": {
+        "summary": "Venezuela is a South American nation with the world's largest proven oil reserves; Hugo Chávez led its 'Bolivarian Revolution' from 1999 until 2013, and its state oil company PDVSA owns the U.S. refiner Citgo.",
+        "funFact": "Venezuela is home to Angel Falls, the tallest uninterrupted waterfall on Earth, plunging 3,212 feet down the side of a flat-topped mountain called Auyán-tepui.",
+        "articleTitle": "Venezuela — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Venezuela",
+        "videoTitle": "Modern History and Geography of Venezuela",
+        "videoChannel": "Educational World History",
+        "videoSearchQuery": "Venezuela modern history Hugo Chavez oil economy explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t04",
+      "category": "World History",
+      "answer": "United Nations",
+      "acceptable": [
+        "UN",
+        "U.N.",
+        "the United Nations"
+      ],
+      "clues": {
+        "gold": "This organization's charter, drafted by Barnard College dean Virginia Gildersleeve, fulfilled plans made at the Dumbarton Oaks Conference in 1944.",
+        "silver": "This organization was first led by Trygve Lie, a Norwegian who became its secretary-general.",
+        "bronze": "For 10 points, name this global, intergovernmental body."
+      },
+      "explainer": {
+        "summary": "Founded in 1945 after World War II, the United Nations is an international organization of 193 member countries dedicated to maintaining peace, protecting human rights, and solving global problems.",
+        "funFact": "Virginia Gildersleeve was the only female delegate from the United States at the 1945 San Francisco Conference and helped write the famous opening words of the UN Charter: \"We the peoples of the United Nations.\"",
+        "articleTitle": "United Nations - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/United_Nations",
+        "videoTitle": "What Does the United Nations Actually Do?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "United Nations history and how it works explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p11-t14",
+      "category": "U.S. History & Civics",
+      "answer": "Hawaii",
+      "acceptable": [
+        "Hawaiian Kingdom",
+        "Kingdom of Hawaii",
+        "Hawai'i",
+        "Ke Aupuni Hawai'i"
+      ],
+      "clues": {
+        "gold": "Much of this kingdom's land was auctioned off to the \"Big Five\" after the Great Mahele in 1848.",
+        "silver": "In 1893 a \"provisional government\" led by Sanford Dole took control of this kingdom after the overthrow of Lili'uokalani.",
+        "bronze": "In 1898 the U.S. annexed—for 10 points—what Pacific archipelago kingdom?"
+      },
+      "explainer": {
+        "summary": "The Hawaiian Kingdom was a sovereign Pacific island nation unified by King Kamehameha I before American businessmen led by Sanford Dole overthrew Queen Lili'uokalani in 1893. The United States formally annexed Hawaii in 1898, and it became the 50th state in 1959.",
+        "funFact": "Queen Lili'uokalani was also an accomplished composer who wrote more than 160 songs, including the famous farewell song \"Aloha ʻOe.\"",
+        "articleTitle": "Hawaiian Kingdom - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hawaiian_Kingdom",
+        "videoTitle": "The Dark History of the Overthrow of Hawaii",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Queen Liliuokalani overthrow of Hawaiian Kingdom TED-Ed"
+      }
+    },
+    {
+      "id": "msnct26-p11-t17",
+      "category": "World History",
+      "answer": "Henry Hudson",
+      "acceptable": [
+        "Hudson",
+        "Hendrick Hudson",
+        "Hudson River",
+        "Hudson Bay"
+      ],
+      "clues": {
+        "gold": "This man's expedition gave the name \"Hold-with-Hope\" to a peninsula in northeast Greenland.",
+        "silver": "This man was the captain of the ship Half Moon on a 1609 fur-trading voyage up the river that now bears his name.",
+        "bronze": "For 10 points, the name of what English explorer was also given to a large bay in Canada?"
+      },
+      "explainer": {
+        "summary": "Henry Hudson was an English sea explorer who made four voyages in the early 1600s searching for a northern sea route to Asia. Sailing for the Dutch on the Half Moon in 1609, he mapped the Hudson River, and on his final voyage he explored Canada's Hudson Bay.",
+        "funFact": "After a harsh winter trapped in the ice of Hudson Bay in 1611, Hudson's mutinous crew cast him, his teenage son, and several loyal sailors adrift in a small boat, and they were never seen again.",
+        "articleTitle": "Henry Hudson - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Henry_Hudson",
+        "videoTitle": "Henry Hudson Biography for Kids",
+        "videoChannel": "Bedtime History",
+        "videoSearchQuery": "Henry Hudson Half Moon explorer biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t20",
+      "category": "World History",
+      "answer": "Libya",
+      "acceptable": [
+        "State of Libya"
+      ],
+      "clues": {
+        "gold": "In 1986 the U.S. bombed this country during Operation El Dorado Canyon.",
+        "silver": "A military dictator of this country published his political philosophy in the Green Book and was overthrown in a 2011 uprising that began in Benghazi.",
+        "bronze": "For 10 points, what North African country was led by Muammar Gaddafi?"
+      },
+      "explainer": {
+        "summary": "Libya is a North African country along the Mediterranean Sea whose capital is Tripoli. Military officer Muammar Gaddafi ruled Libya for more than four decades from 1969 until he was overthrown during the 2011 Arab Spring uprising.",
+        "funFact": "More than 90 percent of Libya is covered by the Sahara Desert, yet beneath its sands lies the Nubian Sandstone Aquifer System—one of the largest underground reserves of fresh water on Earth.",
+        "articleTitle": "Libya - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Libya",
+        "videoTitle": "Geography Now! Libya",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Libya history and geography explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t24",
+      "category": "U.S. History & Civics",
+      "answer": "Charles Lindbergh",
+      "acceptable": [
+        "Lindbergh",
+        "Charles Augustus Lindbergh"
+      ],
+      "clues": {
+        "gold": "This man was Time magazine's first ever Person of the Year. In the novel The Plot Against America, this man is elected president.",
+        "silver": "Bruno Hauptmann was convicted of the kidnapping and murder of this man's baby son.",
+        "bronze": "The Spirit of St. Louis was flown over the Atlantic by—for 10 points—what aviator?"
+      },
+      "explainer": {
+        "summary": "Charles Lindbergh (1902–1974) was an American aviator who became an international hero in May 1927 by making the first solo nonstop flight across the Atlantic Ocean from New York to Paris in his single-engine plane, the Spirit of St. Louis.",
+        "funFact": "Because an extra fuel tank sat directly in front of the cockpit of the Spirit of St. Louis, Lindbergh had no front windshield and had to use a built-in periscope to see straight ahead!",
+        "articleTitle": "Charles Lindbergh - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+        "videoTitle": "Charles Lindbergh and the Spirit of St. Louis",
+        "videoChannel": "Smithsonian National Air and Space Museum",
+        "videoSearchQuery": "Charles Lindbergh Spirit of St Louis flight history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t04",
+      "category": "U.S. History & Civics",
+      "answer": "James Madison",
+      "acceptable": [
+        "Madison",
+        "Marbury v. Madison"
+      ],
+      "clues": {
+        "gold": "This politician wrote that \"if men were angels, no government would be necessary\" under the name Publius.",
+        "silver": "This author of Federalist 51 was the defendant in a case against William Marbury that established judicial review.",
+        "bronze": "For 10 points, name the \"Father of the Constitution,\" who served as the fourth U.S. president."
+      },
+      "explainer": {
+        "summary": "James Madison was the fourth U.S. president and a key architect of the U.S. Constitution, the Bill of Rights, and the Federalist Papers.",
+        "funFact": "At 5 feet 4 inches tall and roughly 100 pounds, Madison was the shortest and lightest president in U.S. history.",
+        "articleTitle": "James Madison",
+        "articleUrl": "https://en.wikipedia.org/wiki/James_Madison",
+        "videoTitle": "James Madison and the Constitution",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "James Madison Father of the Constitution Federalist 51 kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t09",
+      "category": "Ancient History",
+      "answer": "Alexandria",
+      "acceptable": [
+        "al-Iskandariyya",
+        "Alexandreia",
+        "Library of Alexandria"
+      ],
+      "clues": {
+        "gold": "In this city, 72 translators legendarily produced identical Greek versions of the Old Testament known as the Septuagint.",
+        "silver": "A Christian mob killed Hypatia in this city, where Saint Mark died.",
+        "bronze": "A non-Catholic \"pope\" leads the Coptic Church from—for 10 points—what site of a Hellenistic library in Egypt?"
+      },
+      "explainer": {
+        "summary": "Founded by Alexander the Great in 331 BCE on Egypt's Mediterranean coast, Alexandria became the greatest center of scholarship in the ancient world thanks to its famous library.",
+        "funFact": "Alexandria was also home to the Pharos Lighthouse, one of the Seven Wonders of the Ancient World.",
+        "articleTitle": "Alexandria",
+        "articleUrl": "https://en.wikipedia.org/wiki/Alexandria",
+        "videoTitle": "What Really Happened to the Library of Alexandria?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Library of Alexandria ancient Egypt history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t12",
+      "category": "U.S. History & Civics",
+      "answer": "Mayflower",
+      "acceptable": [
+        "The Mayflower",
+        "Mayflower Compact"
+      ],
+      "clues": {
+        "gold": "Passengers on this ship known as the \"strangers\" were not members of the Separatist Church and included Myles Standish.",
+        "silver": "This ship anchored off the coast of Cape Cod as its male passengers signed a governing document known as its \"compact.\"",
+        "bronze": "For 10 points, what ship brought the Pilgrims to Plymouth?"
+      },
+      "explainer": {
+        "summary": "The Mayflower was the English merchant ship that carried 102 passengers—including Pilgrims seeking religious freedom—across the Atlantic to Plymouth in 1620.",
+        "funFact": "Before landing, the passengers signed the Mayflower Compact, one of the earliest written frameworks for self-government in North America.",
+        "articleTitle": "Mayflower",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mayflower",
+        "videoTitle": "The Mayflower and Plymouth Colony",
+        "videoChannel": "History Channel",
+        "videoSearchQuery": "Mayflower ship and Mayflower Compact history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t20",
+      "category": "World History",
+      "answer": "Gandhi",
+      "acceptable": [],
+      "clues": {
+        "gold": "A politician with this surname ordered 70,000 residents of the Turkman Gate area displaced.",
+        "silver": "That same politician oversaw a forced sterilization program during the 1970s Emergency period declared by another politician with this surname.",
+        "bronze": "For 10 points, what surname was held by Indian prime ministers Rajiv and Indira?"
+      },
+      "explainer": {
+        "summary": "Indira Gandhi was India's first female prime minister, and her son Rajiv Gandhi later served as prime minister as well; both led India's powerful Nehru-Gandhi political dynasty.",
+        "funFact": "Despite sharing the same famous surname, Indira and Rajiv Gandhi were not related to independence leader Mahatma Gandhi—Indira acquired the name by marrying Feroze Gandhi.",
+        "videoTitle": "Indira Gandhi and Modern India",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Indira Gandhi Rajiv Gandhi Indian prime ministers history"
+      }
+    },
+    {
+      "id": "msnct26-p12-t23",
+      "category": "World History",
+      "answer": "Margaret Thatcher",
+      "acceptable": [
+        "Thatcher",
+        "Margaret Hilda Thatcher",
+        "Margaret Hilda Roberts",
+        "Margaret Roberts",
+        "Baroness Thatcher"
+      ],
+      "clues": {
+        "gold": "In a famous 1987 interview, this British politician remarked that 'there's no such thing as society.'",
+        "silver": "After succeeding James Callaghan in 1979, this Conservative leader defeated a major strike by the National Union of Mineworkers and led Britain to victory in the Falklands War.",
+        "bronze": "For 10 points, name this 'Iron Lady' who served as the first female prime minister of the United Kingdom."
+      },
+      "explainer": {
+        "summary": "Margaret Thatcher served as Prime Minister of the United Kingdom from 1979 to 1990—the first woman to hold the office—reshaping the British economy through free-market reforms and privatization.",
+        "funFact": "Before entering politics, Thatcher earned a chemistry degree from Oxford University and worked as a research chemist.",
+        "articleTitle": "Margaret Thatcher — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+        "videoTitle": "Margaret Thatcher: Britain's First Female Prime Minister",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Margaret Thatcher Iron Lady British prime minister explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t02",
+      "category": "World History",
+      "answer": "Magna Carta",
+      "acceptable": [
+        "Magna Carta Libertatum",
+        "Great Charter",
+        "Great Charter of Liberties"
+      ],
+      "clues": {
+        "gold": "This document's twelfth clause lists ransom as a valid reason to impose a tax called scutage.",
+        "silver": "A group of rebellious barons forced the signing of this document at a meadow beside the Thames called Runnymede.",
+        "bronze": "For 10 points, what medieval charter signed in 1215 limited the power of King John?"
+      },
+      "explainer": {
+        "summary": "The Magna Carta (Latin for \"Great Charter\") was sealed by King John of England in 1215 under pressure from rebellious barons, establishing the principle that even the king is subject to the law.",
+        "funFact": "Only four original copies from 1215 survive today, and its ideas about due process and trial by jury later inspired the U.S. Constitution and Bill of Rights.",
+        "articleTitle": "Magna Carta — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Magna_Carta",
+        "videoTitle": "What Is the Magna Carta?",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Magna Carta 1215 King John explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t06",
+      "category": "U.S. History & Civics",
+      "answer": "killing of Osama bin Laden",
+      "acceptable": [
+        "death of Osama bin Laden",
+        "assassination of Osama bin Laden",
+        "raid on Osama bin Laden's compound",
+        "Osama bin Laden",
+        "bin Laden"
+      ],
+      "clues": {
+        "gold": "After hearing of the success of this event, codenamed \"Operation Neptune Spear,\" a U.S. president declared \"We got him.\"",
+        "silver": "During this event, SEAL Team Six raided Abbottabad, Pakistan in May 2011 to kill a jihadist.",
+        "bronze": "For 10 points, name this event in which U.S. forces killed the leader of al-Qaeda."
+      },
+      "explainer": {
+        "summary": "On May 2, 2011, U.S. Navy SEAL Team Six carried out Operation Neptune Spear in Abbottabad, Pakistan, killing al-Qaeda founder Osama bin Laden nearly a decade after the September 11 attacks.",
+        "funFact": "President Barack Obama and his national security team watched the operation unfold in real time from the White House Situation Room.",
+        "articleTitle": "Killing of Osama bin Laden — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Killing_of_Osama_bin_Laden",
+        "videoTitle": "Operation Neptune Spear Explained",
+        "videoChannel": "Educational U.S. History",
+        "videoSearchQuery": "Operation Neptune Spear 2011 historical overview for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t13",
+      "category": "World History",
+      "answer": "Zulus",
+      "acceptable": [
+        "Zulu",
+        "Zulu people",
+        "amaZulu",
+        "Zulu Kingdom"
+      ],
+      "clues": {
+        "gold": "An army of these people used the \"buffalo horns\" formation to overwhelm Lord Chelmsford's forces at Isandlwana in 1879.",
+        "silver": "British troops from the Cape Colony destroyed a kingdom built by these people.",
+        "bronze": "For 10 points, the Mfecane was triggered by the rise of what South African people led by Shaka?"
+      },
+      "explainer": {
+        "summary": "The Zulu people built a powerful kingdom in southern Africa in the early 1800s under King Shaka, whose military innovations helped them defeat a British army at the Battle of Isandlwana in 1879.",
+        "funFact": "Shaka's famous \"buffalo horns\" battle tactic used a strong center (\"chest\") to engage the enemy while two fast-moving flanks (\"horns\") circled around to surround them.",
+        "articleTitle": "Zulu people — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Zulu_people",
+        "videoTitle": "Shaka and the Zulu Kingdom",
+        "videoChannel": "Educational World History",
+        "videoSearchQuery": "Zulu Kingdom Shaka Battle of Isandlwana for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t19",
+      "category": "U.S. History & Civics",
+      "answer": "Ulysses S. Grant",
+      "acceptable": [
+        "Ulysses Grant",
+        "Hiram Ulysses Grant",
+        "Grant"
+      ],
+      "clues": {
+        "gold": "This president's secretary Orville Babcock was implicated in a scandal involving excise tax collection.",
+        "silver": "This man's vice president Schuyler Colfax took bribes during the Credit Mobilier scandal.",
+        "bronze": "For 10 points, the Whiskey Ring harmed the reputation of what 18th president, a former Union general?"
+      },
+      "explainer": {
+        "summary": "Ulysses S. Grant commanded the Union Army to victory in the Civil War and served as the 18th U.S. president (1869–1877), though his administration was marred by corruption scandals like the Whiskey Ring and Crédit Mobilier.",
+        "funFact": "Grant was born Hiram Ulysses Grant, but a clerical mistake on his West Point nomination form listed him as \"Ulysses S. Grant\"—and the \"S\" didn't actually stand for anything!",
+        "articleTitle": "Ulysses S. Grant — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ulysses_S._Grant",
+        "videoTitle": "Ulysses S. Grant: General and 18th President",
+        "videoChannel": "Educational U.S. History",
+        "videoSearchQuery": "Ulysses S Grant presidency Civil War biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t03",
+      "category": "World History",
+      "answer": "Bangladesh",
+      "acceptable": [
+        "Bangladesh",
+        "People's Republic of Bangladesh",
+        "Gana Prajatantri Bangladesh"
+      ],
+      "clues": {
+        "gold": "An independence movement in this present-day country was fueled by the inadequate government response to the Great Bhola cyclone and opposed through Operation Searchlight. Refugees from this present-day country were supported by a concert where George Harrison performed.",
+        "silver": "In 1975, this country's first prime minister, Sheikh Mujibur Rahman, was assassinated.",
+        "bronze": "For 10 points, what country was formerly called East Pakistan?"
+      },
+      "explainer": {
+        "summary": "Bangladesh is a South Asian nation that gained independence from Pakistan in 1971 after being known as East Pakistan following the 1947 Partition of India. The devastating 1970 Great Bhola cyclone and the 1971 Liberation War led to its founding under Sheikh Mujibur Rahman.",
+        "funFact": "George Harrison and Ravi Shankar organized the 1971 Concert for Bangladesh at Madison Square Garden, inspiring the modern era of large benefit concerts.",
+        "articleTitle": "Bangladesh",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bangladesh",
+        "videoTitle": "How Bangladesh Became Independent",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "history of Bangladesh East Pakistan independence explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t08",
+      "category": "U.S. History & Civics",
+      "answer": "Malcolm X",
+      "acceptable": [
+        "Malcolm X",
+        "El-Hajj Malik El-Shabazz",
+        "Malik El-Shabazz",
+        "Malcolm Little"
+      ],
+      "clues": {
+        "gold": "This man befriended future comedian Redd Foxx while working as a dishwasher and using the alias \"Detroit Red.\" He compared the act of voting to shooting a gun in his speech \"The Ballot or the Bullet\" in 1964.",
+        "silver": "One factor in this man's death in the Audubon Ballroom was the rhetoric of Louis Farrakhan.",
+        "bronze": "For 10 points, what civil rights leader was murdered in Manhattan in 1965 and was a former spokesman for the Nation of Islam?"
+      },
+      "explainer": {
+        "summary": "Malcolm X (born Malcolm Little) was an influential African American human rights activist and civil rights leader known for powerful speeches like 'The Ballot or the Bullet.' After serving as a prominent spokesman for the Nation of Islam, he broke with the group in 1964 and was assassinated in New York City in 1965.",
+        "funFact": "He adopted the surname 'X' to symbolize the lost African family name of his enslaved ancestors.",
+        "articleTitle": "Malcolm X",
+        "articleUrl": "https://en.wikipedia.org/wiki/Malcolm_X",
+        "videoTitle": "Malcolm X and the Civil Rights Movement",
+        "videoChannel": "PBS",
+        "videoSearchQuery": "Malcolm X biography civil rights movement explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t17",
+      "category": "World History",
+      "answer": "Henry",
+      "acceptable": [
+        "Henry",
+        "Henri",
+        "Henry IV",
+        "Henri IV",
+        "Henry IV of France",
+        "Henri IV of France",
+        "Henry of Navarre",
+        "Henri of Navarre",
+        "Henry III",
+        "Henry III of France",
+        "Henry I, Duke of Guise"
+      ],
+      "clues": {
+        "gold": "A king with this name was stabbed to death by Dominican friar Jacques Clément. In 1588, that king with this name ordered the assassination of the Duke of Guise, who also had this name.",
+        "silver": "Another king with this name legendarily declared that \"Paris is well worth a mass\" before converting to Catholicism.",
+        "bronze": "For 10 points, the fourth French king with what name granted toleration to Huguenots by issuing the Edict of Nantes?"
+      },
+      "explainer": {
+        "summary": "During the 16th-century French Wars of Religion, three rivals sharing this name—King Henry III, Henry of Guise, and Henry of Navarre—clashed in the 'War of the Three Henrys.' Henry of Navarre survived to become King Henry IV, converting to Catholicism to unite France and issuing the 1598 Edict of Nantes to protect Protestant Huguenots.",
+        "funFact": "Because three major leaders in the conflict all had the same first name, historians literally call that phase of the French Wars of Religion the 'War of the Three Henrys.'",
+        "articleTitle": "Henry IV of France",
+        "articleUrl": "https://en.wikipedia.org/wiki/Henry_IV_of_France",
+        "videoTitle": "The War of the Three Henrys and the Edict of Nantes",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Henry IV of France Edict of Nantes War of the Three Henrys explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t20",
+      "category": "Ancient History",
+      "answer": "King of Rome",
+      "acceptable": [
+        "King of Rome",
+        "king of Rome",
+        "Kings of Rome",
+        "rex Romae",
+        "Roman king",
+        "Roman kingship",
+        "Roman monarchy"
+      ],
+      "clues": {
+        "gold": "A holder of this title whose reforms diluted the power of the curiae was identified by a ring of fire around his head when he slept. The second holder of this title added the months Januarius and Februarius to the calendar.",
+        "silver": "Lucius Junius Brutus overthrew the last holder of this position, beginning the Republic.",
+        "bronze": "For 10 points, Servius Tullius and Numa Pompilius held what royal title legendarily first held by Romulus?"
+      },
+      "explainer": {
+        "summary": "According to Roman tradition, seven Kings of Rome ruled the city from its founding by Romulus in 753 BCE until 509 BCE. After Lucius Junius Brutus led a revolt against the tyrannical seventh king, Tarquinius Superbus, the Romans abolished the monarchy and established the Roman Republic.",
+        "funFact": "The Romans hated the idea of kings so deeply after 509 BCE that even later emperors like Augustus avoided using the Latin word 'rex' (king).",
+        "articleTitle": "King of Rome",
+        "articleUrl": "https://en.wikipedia.org/wiki/King_of_Rome",
+        "videoTitle": "The Seven Kings of Rome",
+        "videoChannel": "Overly Sarcastic Productions",
+        "videoSearchQuery": "Seven Kings of Rome Romulus Numa Pompilius Roman Kingdom explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t23",
+      "category": "U.S. History & Civics",
+      "answer": "George W. Bush",
+      "acceptable": [
+        "George W. Bush",
+        "George Walker Bush",
+        "George W Bush",
+        "Bush 43",
+        "Bush the Younger"
+      ],
+      "clues": {
+        "gold": "This president once noted an opponent \"forgot Poland\" when discussing the \"coalition of the willing.\" In his first State of the Union address, this president denounced North Korea and two other countries as an \"Axis of Evil.\"",
+        "silver": "While on an aircraft carrier, he stood in front of a banner reading \"Mission Accomplished\" that referred to an ongoing war.",
+        "bronze": "For 10 points, what president ordered an invasion of Iraq in 2003?"
+      },
+      "explainer": {
+        "summary": "George W. Bush served as the 43rd president of the United States from 2001 to 2009. His presidency was defined by the response to the September 11 attacks, the War in Afghanistan, the 2003 invasion of Iraq, and the 2008 financial crisis.",
+        "funFact": "George W. Bush and his father, George H. W. Bush, are only the second father-and-son pair to both serve as U.S. president, after John Adams and John Quincy Adams.",
+        "articleTitle": "George W. Bush",
+        "articleUrl": "https://en.wikipedia.org/wiki/George_W._Bush",
+        "videoTitle": "George W. Bush - U.S. Presidents",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "George W Bush presidency Iraq War Axis of Evil explained"
+      }
+    },
+    {
+      "id": "msnct26-p15-t08",
+      "category": "U.S. History & Civics",
+      "answer": "Daniel Webster",
+      "acceptable": [
+        "Webster",
+        "The Devil and Daniel Webster"
+      ],
+      "clues": {
+        "gold": "This man's description of Dartmouth as \"a small college\" at the Supreme Court reportedly made John Marshall nearly cry.",
+        "silver": "This man violently kicks a villain out of Jabez Stone's home at the end of a short story in which he has his future told to him by the evil Mr. Scratch.",
+        "bronze": "Stephen Vincent Benét wrote a story in which—for 10 points—what two-time Whig secretary of state and Massachusetts senator battles the Devil in court?"
+      },
+      "explainer": {
+        "summary": "Daniel Webster (1782–1852) was one of the greatest American orators of the 19th century, serving as a U.S. senator from Massachusetts and twice as Secretary of State. His legendary courtroom eloquence inspired Stephen Vincent Benét's 1936 short story \"The Devil and Daniel Webster,\" in which he defends a farmer's soul against a demonic jury.",
+        "funFact": "During the 1819 Dartmouth College v. Woodward Supreme Court case, Webster famously declared of his alma mater, \"It is, Sir, as I have said, a small college. And yet there are those who love it!\"",
+        "articleTitle": "Daniel Webster",
+        "articleUrl": "https://en.wikipedia.org/wiki/Daniel_Webster",
+        "videoTitle": "Daniel Webster and the Great Triumvirate",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Daniel Webster American history and Devil and Daniel Webster"
+      }
+    },
+    {
+      "id": "msnct26-p15-t13",
+      "category": "World History",
+      "answer": "Hanseatic League",
+      "acceptable": [
+        "Hansa",
+        "Hanse",
+        "Hanseatic"
+      ],
+      "clues": {
+        "gold": "As this organization declined, it struggled to prevent attacks from the Victual Brothers, who seized the island of Gotland. A complex called the \"Steelyard\" served as this organization's base in London.",
+        "silver": "This organization operated kontors, or trading posts, in cities such as Bruges and Novgorod.",
+        "bronze": "Ports like Hamburg and Lübeck anchored—for 10 points—what medieval commercial confederation of merchant guilds that dominated trade in Northern Europe?"
+      },
+      "explainer": {
+        "summary": "The Hanseatic League was a powerful medieval confederation of Northern German and Baltic merchant towns, led by cities like Lübeck and Hamburg. From the 13th to the 17th century, it protected maritime trade routes and maintained trading posts called kontors from London to Novgorod.",
+        "funFact": "Even today, the German airline Lufthansa (\"Air Hansa\") and the official names of cities like the Free and Hanseatic City of Hamburg commemorate the medieval league.",
+        "articleTitle": "Hanseatic League",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hanseatic_League",
+        "videoTitle": "The Hanseatic League Explained",
+        "videoChannel": "Kings and Generals",
+        "videoSearchQuery": "Hanseatic League medieval trade history explained"
+      }
+    },
+    {
+      "id": "msnct26-p15-t16",
+      "category": "World History",
+      "answer": "Tokyo",
+      "acceptable": [
+        "Tokyo Metropolis",
+        "Tokyo-to"
+      ],
+      "clues": {
+        "gold": "A 1657 fire that destroyed much of this city supposedly began as a priest cremated a cursed dress. By 1721 this city's population was over a million, making it the most populous in the world. In 1703 a band of 47 warriors in this city vowed to avenge their master's death.",
+        "silver": "This city's Edo Castle became the headquarters of the Tokugawa Shogunate.",
+        "bronze": "For 10 points, in 1869 what city replaced Kyoto as the capital of Japan?"
+      },
+      "explainer": {
+        "summary": "Originally a small fishing village named Edo, Tokyo grew into the world's largest city during the Tokugawa Shogunate (1603–1868). Following the Meiji Restoration, Emperor Meiji moved the imperial capital from Kyoto to Edo and renamed it Tokyo, meaning \"Eastern Capital.\"",
+        "funFact": "Today, the Greater Tokyo Area is the most populous metropolitan area on Earth, home to more than 37 million people.",
+        "articleTitle": "Tokyo",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tokyo",
+        "videoTitle": "How Edo Became Tokyo",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "history of Tokyo Edo period Tokugawa Shogunate"
+      }
+    },
+    {
+      "id": "msnct26-p15-t19",
+      "category": "U.S. History & Civics",
+      "answer": "Grover Cleveland",
+      "acceptable": [
+        "Cleveland",
+        "Stephen Grover Cleveland"
+      ],
+      "clues": {
+        "gold": "Only Franklin D. Roosevelt had more total vetoes than this president, whom Maria Halpin accused of being the father of her child. Reform-minded Republicans called the Mugwumps backed this New York governor's presidential campaign against James G. Blaine.",
+        "silver": "This president defeated Benjamin Harrison in the election of 1892 to avenge an earlier loss.",
+        "bronze": "For 10 points, what U.S. president was the first to serve nonconsecutive terms?"
+      },
+      "explainer": {
+        "summary": "Grover Cleveland served as both the 22nd (1885–1889) and 24th (1893–1897) president of the United States, becoming the first president to serve two nonconsecutive terms. A conservative Democrat who championed civil service reform, he won the popular vote in three consecutive presidential elections (1884, 1888, and 1892).",
+        "funFact": "Cleveland is the only U.S. president to get married inside the White House, marrying Frances Folsom in the Blue Room in 1886.",
+        "articleTitle": "Grover Cleveland",
+        "articleUrl": "https://en.wikipedia.org/wiki/Grover_Cleveland",
+        "videoTitle": "Grover Cleveland: The 22nd and 24th President",
+        "videoChannel": "PBS Presidents",
+        "videoSearchQuery": "Grover Cleveland biography US president for kids"
+      }
+    },
+    {
+      "id": "msnct26-p15-t22",
+      "category": "World History",
+      "answer": "Boris Yeltsin",
+      "acceptable": [
+        "Yeltsin",
+        "Boris Nikolayevich Yeltsin"
+      ],
+      "clues": {
+        "gold": "On a visit to Germany, this leader drunkenly grabbed a conductor's baton and began conducting a police orchestra himself. This man climbed on a tank to rally opposition against the August Coup in 1991.",
+        "silver": "His minister Yegor Gaidar implemented economic \"shock therapy\" that caused hyperinflation amid the privatization of state industry.",
+        "bronze": "Vladimir Putin succeeded—for 10 points—what first post-Soviet president of Russia?"
+      },
+      "explainer": {
+        "summary": "Boris Yeltsin (1931–2007) served as the first president of the Russian Federation from 1991 to 1999 after the dissolution of the Soviet Union. He famously stood atop a tank in Moscow to defy the hardline August 1991 coup and later oversaw Russia's turbulent transition to a market economy before resigning in favor of Vladimir Putin.",
+        "funFact": "Yeltsin resigned unexpectedly on New Year's Eve, December 31, 1999, telling Russians on television that the country should enter the new millennium with new political leaders.",
+        "articleTitle": "Boris Yeltsin",
+        "articleUrl": "https://en.wikipedia.org/wiki/Boris_Yeltsin",
+        "videoTitle": "The Fall of the Soviet Union and Boris Yeltsin",
+        "videoChannel": "History Matters",
+        "videoSearchQuery": "Boris Yeltsin first president of Russia history explained"
+      }
+    },
+    {
+      "id": "msnct26-p16-t09",
+      "category": "U.S. History & Civics",
+      "answer": "Wounded Knee Massacre",
+      "acceptable": [
+        "Wounded Knee Massacre",
+        "Wounded Knee",
+        "Battle of Wounded Knee"
+      ],
+      "clues": {
+        "gold": "The 19 medals awarded for this event are the target of the Remove the Stain Act proposed by Elizabeth Warren. Nelson Miles reported this event began after a deaf man, Black Coyote, refused to surrender a rifle.",
+        "silver": "This event involved the 7th Cavalry trying to suppress the Ghost Dance movement on the Pine Ridge Reservation.",
+        "bronze": "For 10 points, name this 1890 killing of over 200 Lakota people near a creek in South Dakota."
+      },
+      "explainer": {
+        "summary": "The Wounded Knee Massacre took place on December 29, 1890, on the Pine Ridge Indian Reservation in South Dakota, when U.S. 7th Cavalry soldiers opened fire on a band of Lakota men, women, and children while disarming them. It marked the tragic end of the major armed conflicts between the U.S. government and Plains Native Americans.",
+        "funFact": "In 1973, activists from the American Indian Movement occupied the town of Wounded Knee for 71 days to protest federal mistreatment and broken treaties.",
+        "articleTitle": "Wounded Knee Massacre",
+        "articleUrl": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+        "videoTitle": "What Happened at Wounded Knee in 1890?",
+        "videoChannel": "Smithsonian Channel",
+        "videoSearchQuery": "Wounded Knee Massacre 1890 Lakota Ghost Dance history"
+      }
+    },
+    {
+      "id": "msnct26-p16-t12",
+      "category": "World History",
+      "answer": "Benjamin Disraeli",
+      "acceptable": [
+        "Benjamin Disraeli",
+        "Disraeli",
+        "Earl of Beaconsfield",
+        "1st Earl of Beaconsfield",
+        "Beaconsfield",
+        "Lord Beaconsfield"
+      ],
+      "clues": {
+        "gold": "A wreath of primroses sent to this man's funeral inspired the Primrose League. This politician first joined a cabinet during the \"Who? Who?\" ministry. A loan from Lionel de Rothschild allowed his government to buy shares in the Suez Canal.",
+        "silver": "This prime minister encouraged Queen Victoria to style herself Empress of India.",
+        "bronze": "For 10 points, what rival of William Gladstone was the only Jewish-born prime minister of the U.K.?"
+      },
+      "explainer": {
+        "summary": "Benjamin Disraeli was a 19th-century British Conservative prime minister, novelist, and chief political rival of Liberal leader William Gladstone. He expanded British imperial influence by purchasing a major stake in the Suez Canal and giving Queen Victoria the title Empress of India.",
+        "funFact": "Queen Victoria was so fond of Disraeli that she sent a wreath of his favorite flowers—primroses—to his funeral with a handwritten note reading 'His favorite flowers.'",
+        "articleTitle": "Benjamin Disraeli",
+        "articleUrl": "https://en.wikipedia.org/wiki/Benjamin_Disraeli",
+        "videoTitle": "Benjamin Disraeli vs. William Gladstone",
+        "videoChannel": "History Matters",
+        "videoSearchQuery": "Benjamin Disraeli British Prime Minister Suez Canal biography"
+      }
+    },
+    {
+      "id": "msnct26-p16-t17",
+      "category": "World History",
+      "answer": "Congo River",
+      "acceptable": [
+        "Congo River",
+        "Congo"
+      ],
+      "clues": {
+        "gold": "The African-born Malamine Camara became the governor of European settlements along this river. Determining whether this river was identical to the Niger River was a goal of Mungo Park's expeditions.",
+        "silver": "The Berlin Conference organized a territory named for this river where the Force Publique committed \"rubber atrocities.\"",
+        "bronze": "For 10 points, Leopold II of Belgium controlled a \"Free State\" named after what river in central Africa?"
+      },
+      "explainer": {
+        "summary": "The Congo River is Africa's second-longest river and the world's deepest river, winding through the heart of Central Africa. In 1885, European powers at the Berlin Conference recognized the Congo Free State as the personal domain of King Leopold II of Belgium, whose brutal rubber-extraction regime devastated the local population.",
+        "funFact": "The Congo River is the only major river on Earth to cross the equator twice.",
+        "articleTitle": "Congo River",
+        "articleUrl": "https://en.wikipedia.org/wiki/Congo_River",
+        "videoTitle": "The History of the Congo Free State and the Berlin Conference",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Congo River Berlin Conference Leopold II Free State history"
+      }
+    },
+    {
+      "id": "msnct26-p16-t20",
+      "category": "World History",
+      "answer": "Afghanistan",
+      "acceptable": [
+        "Afghanistan",
+        "Islamic Republic of Afghanistan",
+        "Islamic Emirate of Afghanistan",
+        "Jomhuri-ye Eslami-ye Afghanistan",
+        "Imarat-e Islami-e Afghanistan"
+      ],
+      "clues": {
+        "gold": "At the end of an occupation of this country, a general from the losing side walked across the Friendship Bridge. The U.S. supported guerrillas in this country via Operation Cyclone.",
+        "silver": "An invasion of this country led to the assassination of Hafizullah Amin and the installation of Babrak Karmal.",
+        "bronze": "For 10 points, name this country whose invasion by the Soviet Union in December 1979 was resisted by mujahideen forces."
+      },
+      "explainer": {
+        "summary": "In December 1979, the Soviet Union invaded Afghanistan to prop up a friendly communist government, sparking a decade-long war against Afghan resistance fighters known as the mujahideen. The costly conflict weakened the Soviet Union and ended in 1989 when the last Soviet commander crossed the Friendship Bridge out of the country.",
+        "funFact": "Because the United States and other countries boycotted the 1980 Summer Olympics in Moscow to protest the invasion of Afghanistan, over 60 nations skipped the Games.",
+        "articleTitle": "Soviet–Afghan War",
+        "articleUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
+        "videoTitle": "The Soviet-Afghan War Explained",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Soviet Afghan War 1979 mujahideen Cold War history"
+      }
+    },
+    {
+      "id": "msnct26-p16-t23",
+      "category": "U.S. History & Civics",
+      "answer": "William Seward",
+      "acceptable": [
+        "William Seward",
+        "Seward",
+        "William Henry Seward",
+        "William Henry Seward Sr.",
+        "Seward's Folly"
+      ],
+      "clues": {
+        "gold": "With help from Thurlow Weed, this challenger defeated Governor William Marcy while running as a Whig in New York. The Hampton Roads Conference included this federal cabinet member, who resolved a crisis with Britain after the U.S. detained the RMS Trent.",
+        "silver": "He negotiated with Russia over land mockingly called an \"icebox.\"",
+        "bronze": "The purchase of Alaska was known as the \"folly\" of—for 10 points—what secretary of state in the 1860s?"
+      },
+      "explainer": {
+        "summary": "William H. Seward served as U.S. Secretary of State under Presidents Abraham Lincoln and Andrew Johnson, helping keep Britain out of the Civil War during the Trent Affair. In 1867, he negotiated the $7.2 million purchase of Alaska from Russia—mocked at the time as 'Seward's Folly' and 'Seward's Icebox.'",
+        "funFact": "Critics laughed at the Alaska Purchase until gold and oil were later discovered there, turning a deal that cost roughly two cents an acre into one of history's greatest bargains!",
+        "articleTitle": "William H. Seward",
+        "articleUrl": "https://en.wikipedia.org/wiki/William_H._Seward",
+        "videoTitle": "Why Was Buying Alaska Called Seward's Folly?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "William Seward Alaska Purchase Seward's Folly US history"
+      }
+    },
+    {
+      "id": "msnct26-p17-t07",
+      "category": "U.S. History & Civics",
+      "answer": "George S. Patton",
+      "acceptable": [
+        "George S. Patton",
+        "George Patton",
+        "George Smith Patton",
+        "George Smith Patton Jr.",
+        "Patton"
+      ],
+      "clues": {
+        "gold": "This general awarded chaplain James O'Neill a Bronze Star after he successfully prayed for good weather. This general led the so-called First U.S. Army Group in Dover, which was a fictional \"Ghost Army\" of decoys.",
+        "silver": "This general, who died after a 1945 car accident in Germany, relieved Bastogne during the Battle of the Bulge.",
+        "bronze": "For 10 points, what American general in World War II was nicknamed \"Old Blood and Guts\"?"
+      },
+      "explainer": {
+        "summary": "General George S. Patton was a bold U.S. Army tank commander in World War II who led the Third Army across France and raced to relieve trapped Allied troops at Bastogne during the Battle of the Bulge.",
+        "funFact": "Before becoming a famous general, Patton competed in the modern pentathlon at the 1912 Summer Olympics in Stockholm, finishing fifth overall.",
+        "articleTitle": "George S. Patton",
+        "articleUrl": "https://en.wikipedia.org/wiki/George_S._Patton",
+        "videoTitle": "General George S. Patton in World War II",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "General George S Patton World War II biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p17-t12",
+      "category": "U.S. History & Civics",
+      "answer": "Republic of Texas",
+      "acceptable": [
+        "Republic of Texas",
+        "Texas"
+      ],
+      "clues": {
+        "gold": "This country's overprinting of \"redback\" currency caused disastrous inflation. This country killed indigenous leaders in the Council House Fight during the term of the second of its four presidents, Mirabeau Lamar.",
+        "silver": "It secured independence after winning the Battle of San Jacinto in 1836 over Mexico.",
+        "bronze": "For 10 points, what short-lived country led by men like Sam Houston was annexed as a state by the U.S.?"
+      },
+      "explainer": {
+        "summary": "The Republic of Texas was an independent nation from 1836 to 1845 after winning the Texas Revolution against Mexico, before joining the United States as the 28th state.",
+        "funFact": "Its famous single-star flag earned Texas the nickname \"The Lone Star State,\" and Sam Houston served two separate non-consecutive terms as its president.",
+        "articleTitle": "Republic of Texas",
+        "articleUrl": "https://en.wikipedia.org/wiki/Republic_of_Texas",
+        "videoTitle": "The Texas Revolution and Republic of Texas",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Republic of Texas Sam Houston San Jacinto history explained"
+      }
+    },
+    {
+      "id": "msnct26-p17-t18",
+      "category": "World History",
+      "answer": "Taiwan",
+      "acceptable": [
+        "Taiwan",
+        "Republic of China",
+        "Zhonghua Minguo"
+      ],
+      "clues": {
+        "gold": "Agents of this country's Tobacco Monopoly Bureau assaulted a woman accused of selling cigarettes, triggering an uprising. This country's Peace Memorial Day honors the 228 Incident, which started decades of martial law known as the White Terror.",
+        "silver": "In the \"Great Retreat,\" this country was occupied by Kuomintang forces led by Chiang Kai-Shek.",
+        "bronze": "For 10 points, name this island country that maintains a claim on mainland China."
+      },
+      "explainer": {
+        "summary": "Taiwan, officially the Republic of China, is a democratic island in East Asia where Chiang Kai-shek's Nationalist (Kuomintang) government relocated in 1949 after the Chinese Civil War.",
+        "funFact": "Today, Taiwan is a global technology powerhouse that manufactures a huge share of the world's most advanced computer microchips.",
+        "articleTitle": "Taiwan",
+        "articleUrl": "https://en.wikipedia.org/wiki/Taiwan",
+        "videoTitle": "The History of Taiwan Explained",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "history of Taiwan Republic of China explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p17-t23",
+      "category": "U.S. History & Civics",
+      "answer": "Charles Cornwallis",
+      "acceptable": [
+        "Charles Cornwallis",
+        "Cornwallis",
+        "Lord Cornwallis",
+        "Lord Charles Cornwallis",
+        "1st Marquess Cornwallis",
+        "Cornwallis Code"
+      ],
+      "clues": {
+        "gold": "As governor of Bengal, this leader established the Permanent Settlement system in his namesake \"code.\" Earlier, this commander won a Pyrrhic victory over Nathanael Greene's forces at Guilford Courthouse.",
+        "silver": "His troops may have played the song \"The World Turned Upside Down\" after he lost a major battle in 1781.",
+        "bronze": "France's navy helped the Continental Army defeat—for 10 points—what British general who surrendered at Yorktown?"
+      },
+      "explainer": {
+        "summary": "General Charles Cornwallis commanded British forces in the southern theater of the American Revolutionary War and surrendered to George Washington and French allies at the Siege of Yorktown in 1781.",
+        "funFact": "Despite his famous defeat at Yorktown, Cornwallis kept a successful career in Britain and later served as Governor-General of India and Lord Lieutenant of Ireland.",
+        "articleTitle": "Charles Cornwallis, 1st Marquess Cornwallis",
+        "articleUrl": "https://en.wikipedia.org/wiki/Charles_Cornwallis,_1st_Marquess_Cornwallis",
+        "videoTitle": "The Siege of Yorktown and Cornwallis's Surrender",
+        "videoChannel": "American Battlefield Trust",
+        "videoSearchQuery": "Charles Cornwallis Battle of Yorktown Revolutionary War explained"
+      }
+    },
+    {
+      "id": "msnct26-p18-t03",
+      "category": "U.S. History & Civics",
+      "answer": "Nat Turner",
+      "acceptable": [
+        "Nat Turner",
+        "Turner",
+        "The Confessions of Nat Turner"
+      ],
+      "clues": {
+        "gold": "This man was apprehended by farmer Benjamin Phipps, who found him hiding in a depression in the ground. Lawyer Thomas R. Gray interviewed this man and published his supposed \"confessions.\"",
+        "silver": "After seeing a solar eclipse, this man believed God wanted him to begin an event targeting Southampton County's plantations.",
+        "bronze": "For 10 points, in 1831, 55 white people were killed in Virginia during a revolt led by what enslaved man?"
+      },
+      "explainer": {
+        "summary": "Nat Turner was an enslaved African American preacher who led a major rebellion against slavery in Southampton County, Virginia, in August 1831.",
+        "funFact": "After the rebellion was suppressed, Southern state legislatures passed harsher laws restricting enslaved people from learning to read or gathering without supervision.",
+        "articleTitle": "Nat Turner",
+        "articleUrl": "https://en.wikipedia.org/wiki/Nat_Turner",
+        "videoTitle": "Nat Turner's Rebellion Explained",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Nat Turner rebellion 1831 US history explained"
+      }
+    },
+    {
+      "id": "msnct26-p18-t10",
+      "category": "World History",
+      "answer": "Grigory Rasputin",
+      "acceptable": [
+        "Grigory Rasputin",
+        "Grigori Rasputin",
+        "Rasputin",
+        "Grigory Yefimovich Rasputin",
+        "Gregory Rasputin"
+      ],
+      "clues": {
+        "gold": "In an episode that cemented his reputation, this man replied to an urgent telegram with a message beginning, \"God has seen your tears and heard your prayers.\" Prince Felix claimed this man dined at the Yusupov Palace on cakes and wine that utterly failed to poison him.",
+        "silver": "This man treated the hemophilia of the tsarevich Alexei.",
+        "bronze": "For 10 points, many critics of Tsar Nicholas II claimed he was being puppeted by what Russian mystic?"
+      },
+      "explainer": {
+        "summary": "Grigory Rasputin was a Siberian mystic who gained enormous influence over Russia's royal Romanov family because Empress Alexandra believed he could soothe her son Alexei's hemophilia.",
+        "funFact": "In 1916, a group of Russian nobles led by Prince Felix Yusupov assassinated Rasputin in St. Petersburg, fearing his influence was ruining the monarchy.",
+        "articleTitle": "Grigori Rasputin",
+        "articleUrl": "https://en.wikipedia.org/wiki/Grigori_Rasputin",
+        "videoTitle": "Who Was Rasputin? Russian History Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Grigory Rasputin Romanov family Russian history explained"
+      }
+    },
+    {
+      "id": "msnct26-p18-t13",
+      "category": "U.S. History & Civics",
+      "answer": "North Carolina",
+      "acceptable": [
+        "North Carolina",
+        "NC"
+      ],
+      "clues": {
+        "gold": "In what is now this state, Simon Fernandes effectively stranded settlers on an island. A relief mission to this future state was led by John White, the grandfather of the first English child born in the Americas, Virginia Dare.",
+        "silver": "In 1590 the cryptic word \"Croatoan\" was found on a tree in what used to be a colony in this current state.",
+        "bronze": "For 10 points, in what U.S. state did Walter Raleigh found the \"Lost Colony\" of Roanoke?"
+      },
+      "explainer": {
+        "summary": "Roanoke Island, located off the coast of present-day North Carolina, was the site of England's 1587 \"Lost Colony\" sponsored by Sir Walter Raleigh, whose settlers vanished before supply ships returned in 1590.",
+        "funFact": "Many historians believe the Roanoke colonists moved inland or joined the nearby Croatoan people on Hatteras Island to survive.",
+        "articleTitle": "North Carolina",
+        "articleUrl": "https://en.wikipedia.org/wiki/North_Carolina",
+        "videoTitle": "The Mystery of the Lost Colony of Roanoke",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Lost Colony of Roanoke North Carolina history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t17",
+      "category": "World History",
+      "answer": "Soviet Union",
+      "acceptable": [
+        "Soviet Union",
+        "USSR",
+        "U.S.S.R.",
+        "Union of Soviet Socialist Republics",
+        "Sovietsky Soyuz",
+        "SSSR",
+        "S.S.S.R.",
+        "Soyuz Sovietskikh Sotsialisticheskikh Respublik"
+      ],
+      "clues": {
+        "gold": "Three physicists from this country won the 1958 Nobel Prize for showing that emitted particles can exceed the speed of light in a medium. In 1948 almost all biologists from this country were made to support a form of Lamarckism.",
+        "silver": "In 1986 this country launched the first modular space station, Mir.",
+        "bronze": "For 10 points, the Vostok space program was run by what former country that was home to many cosmonauts?"
+      },
+      "explainer": {
+        "summary": "The Soviet Union (USSR) was a communist superpower that existed from 1922 to 1991 and launched major Space Race milestones including Sputnik, Yuri Gagarin's Vostok 1 flight, and the Mir space station.",
+        "funFact": "The word \"cosmonaut\" comes from Greek roots meaning \"universe sailor,\" while the American term \"astronaut\" means \"star sailor.\"",
+        "articleTitle": "Soviet Union",
+        "articleUrl": "https://en.wikipedia.org/wiki/Soviet_Union",
+        "videoTitle": "The Space Race: USA vs USSR",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Soviet Union Vostok Mir Space Race history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t19",
+      "category": "World History",
+      "answer": "Justinian the Great",
+      "acceptable": [
+        "Justinian the Great",
+        "Justinian",
+        "Justinian I",
+        "Saint Justinian",
+        "Flavius Justinianus",
+        "Flavius Petrus Sabbatius Justinianus Augustus"
+      ],
+      "clues": {
+        "gold": "This ruler and Khosrau I signed a \"Perpetual Peace\" agreement that lasted just eight years. A devastating bubonic plague usually named after this man was documented by the historian Procopius.",
+        "silver": "This emperor dispatched generals like Belisarius to conquer the Vandals and the Ostrogoths.",
+        "bronze": "For 10 points, the Hagia Sophia was built during the reign of what Byzantine emperor who reconquered much western Roman territory?"
+      },
+      "explainer": {
+        "summary": "Justinian I (Justinian the Great) ruled the Byzantine Empire from 527 to 565 CE, overseeing the construction of Constantinople's Hagia Sophia, the codification of Roman law, and military reconquests in North Africa and Italy.",
+        "funFact": "His legal collection, the Corpus Juris Civilis (Justinian's Code), became the foundation for modern legal systems across much of Europe.",
+        "articleTitle": "Justinian I",
+        "articleUrl": "https://en.wikipedia.org/wiki/Justinian_I",
+        "videoTitle": "Justinian and the Byzantine Empire",
+        "videoChannel": "Extra History",
+        "videoSearchQuery": "Emperor Justinian Byzantine Empire Hagia Sophia for kids"
+      }
+    },
+    {
+      "id": "msnct26-p19-t04",
+      "category": "World History",
+      "answer": "Poland",
+      "acceptable": [
+        "Republic of Poland",
+        "Rzeczpospolita Polska"
+      ],
+      "clues": {
+        "gold": "In 1968, citizens of this country protested a ban on the play Forefathers' Eve and the Security Service's hunt for \"hidden Zionists.\" The Interfactory Strike Committee issued 21 demands in this country, where the Round Table Talks negotiated for elections.",
+        "silver": "A shipyard strike spurred a labor movement led by Lech Walesa here.",
+        "bronze": "Solidarity opposed the Communist regime in—for 10 points—what Eastern European country?"
+      },
+      "explainer": {
+        "summary": "During the Cold War, Poland was governed by a Soviet-backed Communist regime until the Solidarity trade union movement, led by Lech Walesa, organized strikes starting at the Gdańsk Shipyard in 1980. Negotiations in 1989 led to partially free elections and the peaceful collapse of Communism in Poland.",
+        "funFact": "Lech Walesa was an electrician at the Lenin Shipyard in Gdańsk before leading Solidarity, winning the 1983 Nobel Peace Prize, and later becoming Poland's president.",
+        "articleTitle": "Poland",
+        "articleUrl": "https://en.wikipedia.org/wiki/Poland",
+        "videoTitle": "How Solidarity Ended Communism in Poland",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Solidarity movement Poland Lech Walesa Cold War history"
+      }
+    },
+    {
+      "id": "msnct26-p19-t10",
+      "category": "U.S. History & Civics",
+      "answer": "James A. Garfield",
+      "acceptable": [
+        "Garfield",
+        "James Garfield",
+        "James Abram Garfield"
+      ],
+      "clues": {
+        "gold": "To protest this president's choices for Collector of the Port of New York, Roscoe Conkling resigned from the Senate.",
+        "silver": "This longtime Ohio representative won his presidential nomination at the convention where Ulysses S. Grant attempted to run for a third term.",
+        "bronze": "The Pendleton Civil Service Reform Act was signed after the death of—for 10 points—what president assassinated by office seeker Charles Guiteau in 1881?"
+      },
+      "explainer": {
+        "summary": "James A. Garfield was the 20th president of the United States, serving only a few months in 1881 before being shot by Charles Guiteau, a mentally unstable lawyer who believed he was owed a government job. Garfield's death spurred Congress to pass the Pendleton Civil Service Reform Act, replacing much of the political patronage system with merit-based hiring.",
+        "funFact": "Garfield was ambidextrous and a math enthusiast who published an original geometric proof of the Pythagorean theorem while serving in Congress.",
+        "articleTitle": "James A. Garfield",
+        "articleUrl": "https://en.wikipedia.org/wiki/James_A._Garfield",
+        "videoTitle": "The Presidency and Assassination of James A. Garfield",
+        "videoChannel": "Mr. Beat",
+        "videoSearchQuery": "President James A Garfield biography and Pendleton Act"
+      }
+    },
+    {
+      "id": "msnct26-p19-t14",
+      "category": "U.S. History & Civics",
+      "answer": "Battle of New Orleans",
+      "acceptable": [
+        "New Orleans"
+      ],
+      "clues": {
+        "gold": "For decades, this battle was celebrated on a federal holiday known as \"The Eighth.\" Because one side forgot to bring ladders, Edward Pakenham died leading the losing troops at this battle.",
+        "silver": "Irregular forces led by Jean Lafitte, a pirate captain, allied with the U.S. at this battle, fought 15 days after the signing of the Treaty of Ghent.",
+        "bronze": "Andrew Jackson won—for 10 points—what 1815 battle in Louisiana?"
+      },
+      "explainer": {
+        "summary": "The Battle of New Orleans took place on January 8, 1815, when American forces under Andrew Jackson decisively defeated an invading British army at the end of the War of 1812. Although the Treaty of Ghent had already been signed in Europe weeks earlier, news had not yet crossed the Atlantic.",
+        "funFact": "Jackson's diverse defensive force included regular U.S. soldiers, Tennessee and Kentucky riflemen, free Black militiamen, Choctaw warriors, and pirates led by Jean Lafitte.",
+        "articleTitle": "Battle of New Orleans",
+        "articleUrl": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+        "videoTitle": "The Battle of New Orleans Explained",
+        "videoChannel": "American Battlefield Trust",
+        "videoSearchQuery": "Battle of New Orleans Andrew Jackson War of 1812"
+      }
+    },
+    {
+      "id": "msnct26-p19-t19",
+      "category": "World History",
+      "answer": "Armenian Genocide",
+      "acceptable": [
+        "Medz Yeghern",
+        "Armenian Holocaust",
+        "Armenian Massacres",
+        "Armenia",
+        "Great Crime"
+      ],
+      "clues": {
+        "gold": "HMS Diana failed to stop a prelude to this event, the Adana massacre. This event was documented by Henry Morgenthau Sr., who wrote about the Defense of Van.",
+        "silver": "The Committee of Union and Progress under the Three Pashas planned this event that partly consisted of forced marches into the Syrian desert.",
+        "bronze": "Article 301 of the Turkish Penal Code forbids discussing—for 10 points—what ethnic cleansing campaign during World War I?"
+      },
+      "explainer": {
+        "summary": "The Armenian Genocide was the systematic mass killing and forced deportation of roughly 1 to 1.5 million ethnic Armenians by the Ottoman Empire's government during World War I, beginning in 1915. Historians widely consider it one of the first modern genocides, though the Turkish government continues to dispute the term.",
+        "funFact": "Polish lawyer Raphael Lemkin, who coined the word \"genocide\" in 1944, studied the persecution of Armenians during World War I alongside the Holocaust when developing the legal concept.",
+        "articleTitle": "Armenian genocide",
+        "articleUrl": "https://en.wikipedia.org/wiki/Armenian_genocide",
+        "videoTitle": "The Armenian Genocide Explained",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Armenian Genocide World War I history explained"
+      }
+    },
+    {
+      "id": "msnct26-p19-t24",
+      "category": "World History",
+      "answer": "Crimean War",
+      "acceptable": [
+        "the Crimean War"
+      ],
+      "clues": {
+        "gold": "Protesters against this war started a \"snowball riot\" in Trafalgar Square. Cannonballs used in this war may have been moved by photographer Roger Fenton to create the image Valley of the Shadow of Death.",
+        "silver": "Poor communication between Lord Raglan and Lord Cardigan during this war's Battle of Balaclava caused heavy losses in the Light Brigade.",
+        "bronze": "For 10 points, name this war fought by Britain from 1853 to 1856 against Russia."
+      },
+      "explainer": {
+        "summary": "The Crimean War (1853–1856) pitted the Russian Empire against an alliance of the Ottoman Empire, Britain, France, and Sardinia-Piedmont, largely centered on the Crimean Peninsula. It was one of the first wars widely documented by photography and telegraphs and inspired Alfred, Lord Tennyson's poem \"The Charge of the Light Brigade.\"",
+        "funFact": "During the Crimean War, Florence Nightingale dramatically reduced hospital death rates through better hygiene, founding modern nursing—and Lord Cardigan popularized the buttoned cardigan sweater.",
+        "articleTitle": "Crimean War",
+        "articleUrl": "https://en.wikipedia.org/wiki/Crimean_War",
+        "videoTitle": "The Crimean War Explained",
+        "videoChannel": "History Matters",
+        "videoSearchQuery": "Crimean War 1853 1856 Light Brigade Florence Nightingale"
+      }
+    },
+    {
+      "id": "msnct26-p20-t06",
+      "category": "Ancient History",
+      "answer": "Thebes",
+      "acceptable": [
+        "Thebes",
+        "Thebai"
+      ],
+      "clues": {
+        "gold": "Generals of this city included a philosophy student of Lysis of Tarentum, and Pelopidas. This city broke Sparta's military dominance by winning the Battle of Leuctra, where it was led by the general Epaminondas.",
+        "silver": "This city in the region of Boeotia was defended by a military unit composed of 150 pairs of male lovers called the Sacred Band.",
+        "bronze": "For 10 points, name this Greek city-state that was mythically home to Oedipus."
+      },
+      "explainer": {
+        "summary": "Thebes was a major ancient Greek city-state in Boeotia that briefly became the dominant military power in Greece after defeating Sparta at the Battle of Leuctra in 371 BCE. In Greek mythology, it was founded by Cadmus and ruled by King Oedipus.",
+        "funFact": "When Alexander the Great crushed a rebellion in Thebes in 335 BCE, he destroyed almost the entire city but famously spared the house of the poet Pindar.",
+        "articleTitle": "Thebes, Greece",
+        "articleUrl": "https://en.wikipedia.org/wiki/Thebes,_Greece",
+        "videoTitle": "How Thebes Defeated Sparta at Leuctra",
+        "videoChannel": "Kings and Generals",
+        "videoSearchQuery": "ancient Thebes Greece Battle of Leuctra Epaminondas"
+      }
+    },
+    {
+      "id": "msnct26-p20-t11",
+      "category": "U.S. History & Civics",
+      "answer": "Richmond",
+      "acceptable": [
+        "Richmond",
+        "Richmond, Virginia",
+        "Richmond, VA"
+      ],
+      "clues": {
+        "gold": "The Dahlgren Affair was a failed raid on this city that aimed to free POWs on Belle Isle. This city's Tredegar Iron Works made armor plating used to convert the USS Merrimack into an ironclad.",
+        "silver": "In the Seven Days Battles during the Peninsula Campaign, George McClellan's effort to capture this city was foiled by Robert E. Lee.",
+        "bronze": "For 10 points, for most of the Civil War, what Virginia city was the Confederate capital?"
+      },
+      "explainer": {
+        "summary": "Richmond, Virginia served as the capital of the Confederate States of America from May 1861 until April 1865, after the capital moved from Montgomery, Alabama. Its ironworks and rail links made it a vital industrial center and prime target for Union armies.",
+        "funFact": "Richmond and Washington, D.C. are only about 100 miles apart, which is why so many major Civil War battles took place in Virginia.",
+        "articleTitle": "Richmond, Virginia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
+        "videoTitle": "Richmond in the Civil War",
+        "videoChannel": "American Battlefield Trust",
+        "videoSearchQuery": "Richmond Virginia Confederate capital Civil War"
+      }
+    },
+    {
+      "id": "msnct26-p20-t16",
+      "category": "World History",
+      "answer": "Pierre Trudeau",
+      "acceptable": [
+        "Pierre Trudeau",
+        "Pierre Elliott Trudeau",
+        "Joseph Philippe Pierre Yves Elliott Trudeau"
+      ],
+      "clues": {
+        "gold": "During a state dinner, this prime minister performed a pirouette behind Elizabeth II. Progressive Conservative politician Joe Clark briefly replaced this man as prime minister.",
+        "silver": "This politician said, \"Just watch me\" when asked about responding to the 1970 October Crisis in Quebec.",
+        "bronze": "For 10 points, name this advocate for French-English bilingualism as prime minister of Canada, a position also held by his son Justin."
+      },
+      "explainer": {
+        "summary": "Pierre Elliott Trudeau served as Prime Minister of Canada from 1968 to 1979 and again from 1980 to 1984. He established official English-French bilingualism and oversaw the adoption of the Canadian Charter of Rights and Freedoms.",
+        "funFact": "In 1977, photographers caught Pierre Trudeau playfully doing a ballet-style pirouette behind Queen Elizabeth II at Buckingham Palace.",
+        "articleTitle": "Pierre Trudeau",
+        "articleUrl": "https://en.wikipedia.org/wiki/Pierre_Trudeau",
+        "videoTitle": "Pierre Elliott Trudeau Biography",
+        "videoChannel": "Historica Canada",
+        "videoSearchQuery": "Pierre Elliott Trudeau Canada prime minister biography"
+      }
+    },
+    {
+      "id": "msnct26-p20-t19",
+      "category": "World History",
+      "answer": "Charles I",
+      "acceptable": [
+        "Charles I",
+        "Charles I of England",
+        "Charles the First",
+        "King Charles I"
+      ],
+      "clues": {
+        "gold": "The Spanish Match was a failed attempt to marry this prince to the daughter of Philip III. MPs sympathetic to this king were targeted in Pride's Purge.",
+        "silver": "While fighting for this king, Prince Rupert of the Rhine was defeated at the Battle of Naseby by the New Model Army, marking a major loss for his supporters, the Cavaliers.",
+        "bronze": "For 10 points, what Stuart king was executed by Parliament after losing the English Civil War?"
+      },
+      "explainer": {
+        "summary": "Charles I was King of England, Scotland, and Ireland from 1625 until 1649, when his clashes with Parliament over royal power and taxes led to the English Civil War. After his Royalist Cavaliers lost to Oliver Cromwell's New Model Army, he was tried for treason and beheaded.",
+        "funFact": "On the cold morning of his execution in January 1649, Charles I reportedly wore two shirts so onlookers wouldn't mistake his shivering from the cold for fear.",
+        "articleTitle": "Charles I of England",
+        "articleUrl": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+        "videoTitle": "The English Civil War and Charles I",
+        "videoChannel": "OverSimplified",
+        "videoSearchQuery": "English Civil War King Charles I explained"
+      }
+    },
+    {
+      "id": "msnct26-p20-t23",
+      "category": "World History",
+      "answer": "Italy",
+      "acceptable": [
+        "Italy",
+        "Italian Republic",
+        "Italia",
+        "Repubblica Italiana"
+      ],
+      "clues": {
+        "gold": "In 1911 this country conquered Cyrenaica, Tripolitania, and most of the Dodecanese after winning a war against the Ottoman Empire. In 1939 this country deposed King Zog and occupied Albania.",
+        "silver": "It toppled Haile Selassie and seized Ethiopia under the rule of a fascist dictator who was himself deposed during World War II.",
+        "bronze": "For 10 points, in 1943 what country's King Victor Emmanuel III forced Benito Mussolini from office?"
+      },
+      "explainer": {
+        "summary": "In the early 20th century, the Kingdom of Italy expanded its colonial empire into Libya, Ethiopia, and Albania, especially under fascist dictator Benito Mussolini. As Allied forces invaded in 1943 during World War II, King Victor Emmanuel III dismissed and arrested Mussolini.",
+        "funFact": "After World War II, Italian voters held a 1946 referendum that abolished the monarchy and established the modern Italian Republic.",
+        "articleTitle": "Italy",
+        "articleUrl": "https://en.wikipedia.org/wiki/Italy",
+        "videoTitle": "Italy in World War II Explained",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Italy World War II Benito Mussolini Victor Emmanuel III"
+      }
+    },
+    {
+      "id": "msnct26-p21-t06",
+      "category": "World History",
+      "answer": "Prague",
+      "acceptable": [
+        "Prague",
+        "Praha",
+        "Defenestration of Prague",
+        "Second Defenestration of Prague"
+      ],
+      "clues": {
+        "gold": "In this city, members of the Unity of the Brethren were hanged in the Old Town Square execution after the Count of Tilly captured this city following the Battle of White Mountain.",
+        "silver": "A heap of manure in this city allegedly broke the fall of four Catholic officials thrown 70 feet out a window in the second of this city's namesake \"defenestrations.\"",
+        "bronze": "The capital of Bohemia was—for 10 points—what modern capital of Czechia?"
+      },
+      "explainer": {
+        "summary": "Prague is the historic capital of Bohemia and the modern capital of Czechia (the Czech Republic). In 1618, the Second Defenestration of Prague—when Protestant nobles threw royal officials out a castle window—sparked the Thirty Years' War.",
+        "funFact": "The English word \"defenestration\" literally means throwing someone out of a window, and it became famous largely because of events in Prague.",
+        "articleTitle": "Prague",
+        "articleUrl": "https://en.wikipedia.org/wiki/Prague",
+        "videoTitle": "The Defenestration of Prague and the Thirty Years' War",
+        "videoChannel": "Extra History",
+        "videoSearchQuery": "Defenestration of Prague Thirty Years War history"
+      }
+    },
+    {
+      "id": "msnct26-p21-t11",
+      "category": "World History",
+      "answer": "Charles de Gaulle",
+      "acceptable": [
+        "Charles de Gaulle",
+        "de Gaulle",
+        "Charles André Joseph Marie de Gaulle",
+        "Charles Andre Joseph Marie de Gaulle"
+      ],
+      "clues": {
+        "gold": "An assassin who targeted this man blamed him for the Oran massacre and was a member of the terrorist group OAS. This president recognized the FLN government after the Évian Accords ended a war for independence.",
+        "silver": "The Algerian War ended soon after this man became the first president of the Fifth Republic.",
+        "bronze": "For 10 points, what French president during most of the 1960s led the Free French during World War II?"
+      },
+      "explainer": {
+        "summary": "Charles de Gaulle was the French general who led the Free French resistance against Nazi Germany in World War II. He later returned to power in 1958 to found France's Fifth Republic, oversaw the end of the Algerian War, and served as president until 1969.",
+        "funFact": "Paris's busiest international airport—and France's nuclear-powered aircraft carrier—are both named after Charles de Gaulle.",
+        "articleTitle": "Charles de Gaulle",
+        "articleUrl": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+        "videoTitle": "Charles de Gaulle and Free France in World War II",
+        "videoChannel": "Simple History",
+        "videoSearchQuery": "Charles de Gaulle biography World War II France"
+      }
+    },
+    {
+      "id": "msnct26-p21-t17",
+      "category": "World History",
+      "answer": "Boers",
+      "acceptable": [
+        "Boers",
+        "Boer",
+        "Afrikaners",
+        "Afrikaner",
+        "Boer Wars",
+        "Anglo-Boer Wars"
+      ],
+      "clues": {
+        "gold": "The survival of 470 of these people in battle against 16,000 enemies was celebrated on the Day of the Vow. The Fawcett Commission scrutinized Lord Kitchener's policy of putting these people in concentration camps. These people won the Battle of Blood River during the \"Great Trek.\"",
+        "silver": "The Jameson Raid targeted these people in the Transvaal.",
+        "bronze": "For 10 points, what Dutch settlers of South Africa fought two wars with the British?"
+      },
+      "explainer": {
+        "summary": "The Boers were Dutch-speaking settlers in southern Africa—whose name means \"farmers\" in Dutch—who migrated inland during the Great Trek to establish republics like the Transvaal. They later fought two major wars against the British Empire over control of the region.",
+        "funFact": "Young Winston Churchill worked as a war correspondent during the Second Boer War, was captured by Boer forces, and made a daring escape that helped launch his political career.",
+        "articleTitle": "Boers",
+        "articleUrl": "https://en.wikipedia.org/wiki/Boers",
+        "videoTitle": "The Boer Wars Explained",
+        "videoChannel": "History Matters",
+        "videoSearchQuery": "Boer Wars South Africa Great Trek history explained"
+      }
+    },
+    {
+      "id": "msnct26-p21-t21",
+      "category": "U.S. History & Civics",
+      "answer": "John F. Kennedy",
+      "acceptable": [
+        "John F. Kennedy",
+        "John Fitzgerald Kennedy",
+        "JFK",
+        "Kennedy",
+        "Jack Kennedy"
+      ],
+      "clues": {
+        "gold": "A speech by this man contains a line suggested by John Kenneth Galbraith that says \"let us never negotiate out of fear, but let us never fear to negotiate.\" Robert Frost recited the poem \"The Gift Outright\" at this president's inauguration.",
+        "silver": "An eternal flame marks this president's grave at Arlington National Cemetery.",
+        "bronze": "For 10 points, what president said \"ask what you can do for your country\" in his 1961 inaugural address?"
+      },
+      "explainer": {
+        "summary": "John F. Kennedy (JFK) was the 35th President of the United States, serving from 1961 until his assassination in 1963. His presidency included the Cuban Missile Crisis, the creation of the Peace Corps, and the goal of landing astronauts on the Moon.",
+        "funFact": "At age 43, Kennedy became the youngest person ever elected U.S. president, and he was also the first president born in the 20th century.",
+        "articleTitle": "John F. Kennedy",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+        "videoTitle": "John F. Kennedy's 1961 Inaugural Address and Presidency",
+        "videoChannel": "HISTORY",
+        "videoSearchQuery": "John F Kennedy presidency inaugural address explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p21-t24",
+      "category": "U.S. History & Civics",
+      "answer": "Washington, D.C.",
+      "acceptable": [
+        "Washington, D.C.",
+        "Washington, DC",
+        "Washington",
+        "D.C.",
+        "DC",
+        "District of Columbia"
+      ],
+      "clues": {
+        "gold": "For 16 years, this city's mayor was a former chairman of the group SNCC who was caught in a drug sting. Ralph Abernathy organized a protest camp in this city as part of the 1968 Poor People's Campaign.",
+        "silver": "In this city, the head of the SCLC ended a 1963 speech by saying \"Thank God Almighty, we are free at last!\"",
+        "bronze": "For 10 points, in what city did Martin Luther King deliver the \"I Have a Dream\" speech at the Lincoln Memorial?"
+      },
+      "explainer": {
+        "summary": "Washington, D.C. is the capital of the United States and the site of landmark civil rights gatherings, including the 1963 March on Washington where Dr. Martin Luther King Jr. delivered his \"I Have a Dream\" speech on the steps of the Lincoln Memorial.",
+        "funFact": "The exact spot on the Lincoln Memorial steps where Dr. King stood during the \"I Have a Dream\" speech is marked with an engraving in the marble.",
+        "articleTitle": "Washington, D.C.",
+        "articleUrl": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+        "videoTitle": "The 1963 March on Washington and 'I Have a Dream' Speech",
+        "videoChannel": "HISTORY",
+        "videoSearchQuery": "March on Washington Martin Luther King I Have a Dream Lincoln Memorial"
+      }
+    },
+    {
+      "id": "msnct26-p22-t05",
+      "category": "Ancient History",
+      "answer": "Scipio Africanus",
+      "acceptable": [
+        "Scipio Africanus",
+        "Publius Cornelius Scipio Africanus",
+        "Scipio Africanus Major",
+        "Publius Cornelius Scipio Africanus Major",
+        "Scipio Africanus the Elder"
+      ],
+      "clues": {
+        "gold": "This general commissioned a tombstone reading \"Ungrateful fatherland, you will not even have my bones\" after he was exiled on corruption charges along with his brother, who was called \"Asiagenes.\"",
+        "silver": "This general earned his own agnomen after winning the Battles of Utica and Great Plains prior to countering his opponent's war elephants.",
+        "bronze": "For 10 points—name this Roman general who defeated Hannibal at Zama in the Second Punic War."
+      },
+      "explainer": {
+        "summary": "Publius Cornelius Scipio Africanus was one of ancient Rome's greatest military commanders. He ended the Second Punic War by invading North Africa and defeating Carthaginian general Hannibal Barca at the Battle of Zama in 202 BCE.",
+        "funFact": "At Zama, Scipio neutralized Hannibal's terrifying war elephants by arranging his Roman soldiers into open lanes so the charging animals ran harmlessly through the gaps.",
+        "articleTitle": "Scipio Africanus",
+        "articleUrl": "https://en.wikipedia.org/wiki/Scipio_Africanus",
+        "videoTitle": "Battle of Zama: Scipio vs. Hannibal",
+        "videoChannel": "OverSimplified",
+        "videoSearchQuery": "Scipio Africanus Battle of Zama Second Punic War history"
+      }
+    },
+    {
+      "id": "msnct26-p22-t08",
+      "category": "U.S. History & Civics",
+      "answer": "Yankee Doodle",
+      "acceptable": [
+        "Yankee Doodle"
+      ],
+      "clues": {
+        "gold": "This work describes a \"thousand men\" as \"rich as Squire David\" as the singer laments \"what they wasted every day, I wish it could be saved.\" This song's speaker sees men \"thick as hasty pudding\" after visiting a camp with his father.",
+        "silver": "This folk song commands its title figure to \"mind the music and the step and with the girls be handy.\"",
+        "bronze": "For 10 points—what patriotic song depicts a \"dandy\" figure who \"went to town a-riding on a pony\"?"
+      },
+      "explainer": {
+        "summary": "\"Yankee Doodle\" is a famous American patriotic song dating back to the French and Indian War and the American Revolution. British troops originally sang it to mock colonial soldiers, but American Patriots proudly adopted it as their own rallying tune.",
+        "funFact": "In the 1700s, \"macaroni\" wasn't pasta—it was slang for a trendy, flashy European fashion style, which is why sticking a feather in a cap was a joke about trying to look fancy.",
+        "articleTitle": "Yankee Doodle",
+        "articleUrl": "https://en.wikipedia.org/wiki/Yankee_Doodle",
+        "videoTitle": "The Surprising History of Yankee Doodle",
+        "videoChannel": "History Channel",
+        "videoSearchQuery": "history of Yankee Doodle song macaroni American Revolution"
+      }
+    },
+    {
+      "id": "msnct26-p22-t11",
+      "category": "World History",
+      "answer": "Argentina",
+      "acceptable": [
+        "Argentina",
+        "Argentine Republic",
+        "República Argentina",
+        "Republica Argentina"
+      ],
+      "clues": {
+        "gold": "This country's juxtaposition of \"civilization and barbarism\" is discussed in Domingo Sarmiento's biography Facundo. Another future president of this country, Julio Roca, led a war on indigenous Mapuche during its \"Conquest of the Desert.\"",
+        "silver": "This country's national epic, Martín Fierro, follows a bolas-wielding gaucho, a cowboy of the Pampas.",
+        "bronze": "For 10 points—name this country that annexed Patagonia along with neighboring Chile."
+      },
+      "explainer": {
+        "summary": "Argentina is South America's second-largest country, stretching from the fertile Pampas plains to the southern region of Patagonia. Its 19th-century history was shaped by nation-building leaders like Domingo Sarmiento and Julio Roca as well as its iconic gaucho cowboy culture.",
+        "funFact": "The name \"Argentina\" comes from the Latin word \"argentum\" (silver), because early European explorers believed the region held a legendary mountain of silver.",
+        "articleTitle": "Argentina",
+        "articleUrl": "https://en.wikipedia.org/wiki/Argentina",
+        "videoTitle": "History and Geography of Argentina",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Argentina history Pampas gauchos Patagonia explained"
+      }
+    },
+    {
+      "id": "msnct26-p22-t14",
+      "category": "U.S. History & Civics",
+      "answer": "Warren G. Harding",
+      "acceptable": [
+        "Warren G. Harding",
+        "Warren Harding",
+        "Warren Gamaliel Harding",
+        "Harding"
+      ],
+      "clues": {
+        "gold": "As a teenager, this future president began publishing The Marion Star newspaper. This man defeated Leonard Wood to win his party's nomination after an infamous \"smoke-filled room\" meeting in Chicago.",
+        "silver": "This president's secretary of the interior, Albert Fall, went to prison for accepting bribes from oil companies.",
+        "bronze": "The Teapot Dome scandal began during the presidency of—for 10 points—what man, who died in office in 1923?"
+      },
+      "explainer": {
+        "summary": "Warren G. Harding served as the 29th President of the United States from 1921 until his sudden death in 1923. Although he campaigned on a \"return to normalcy\" after World War I, his legacy was overshadowed by corruption scandals in his cabinet, especially the Teapot Dome oil-bribery affair.",
+        "funFact": "Harding was the first sitting U.S. president to speak on the radio and the first to ride to his inauguration in an automobile.",
+        "articleTitle": "Warren G. Harding",
+        "articleUrl": "https://en.wikipedia.org/wiki/Warren_G._Harding",
+        "videoTitle": "Warren G. Harding and the Teapot Dome Scandal",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Warren G Harding Teapot Dome scandal explained"
+      }
+    },
+    {
+      "id": "msnct26-p22-t18",
+      "category": "World History",
+      "answer": "Boxer Rebellion",
+      "acceptable": [
+        "Boxer Rebellion",
+        "Boxer Uprising",
+        "Yihetuan Movement",
+        "Boxers",
+        "Boxer"
+      ],
+      "clues": {
+        "gold": "Soldiers leaving for this conflict were told to emulate Attila in the \"Hun speech\" given by Wilhelm II. Clemens von Ketteler allegedly killed a child during this conflict after being attacked by the Gansu Braves.",
+        "silver": "A siege of foreign legations was ended by the Eight Nation Alliance in this conflict.",
+        "bronze": "Dowager Empress Cixi supported the losing side in—for 10 points—what anti-foreign revolt led by Chinese martial artists?"
+      },
+      "explainer": {
+        "summary": "The Boxer Rebellion (1899–1901) was an anti-foreign, anti-colonial uprising in China led by a secret society called the Righteous and Harmonious Fists. After the rebels besieged foreign embassies in Beijing, an Eight-Nation Alliance invaded and crushed the revolt, further weakening the Qing dynasty.",
+        "funFact": "Westerners called the rebels \"Boxers\" because members practiced traditional Chinese martial arts and calisthenics that they believed made them impervious to bullets.",
+        "articleTitle": "Boxer Rebellion",
+        "articleUrl": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+        "videoTitle": "The Boxer Rebellion Explained",
+        "videoChannel": "History Matters",
+        "videoSearchQuery": "Boxer Rebellion China Eight Nation Alliance explained"
+      }
+    },
+    {
+      "id": "msnct26-p22-t21",
+      "category": "U.S. History & Civics",
+      "answer": "whaling",
+      "acceptable": [
+        "whaling",
+        "whale hunting",
+        "whale fishing",
+        "whaling industry"
+      ],
+      "clues": {
+        "gold": "People in this industry used \"try-pots,\" which were large cauldrons, to boil certain material. In 1820 some workers in this industry turned to cannibalism to survive after the destruction of the Essex.",
+        "silver": "This industry, whose workers carved scrimshaw art on teeth, was largely based in New Bedford and Nantucket in Massachusetts.",
+        "bronze": "For 10 points—what 19th-century industry involved gathering oil and blubber from sea creatures?"
+      },
+      "explainer": {
+        "summary": "In the 19th century, American whaling—centered in New Bedford and Nantucket, Massachusetts—was a booming maritime industry that hunted whales for lamp oil, candles, and baleen. The true disaster of the whaleship Essex, sunk by an angry sperm whale in 1820, inspired Herman Melville's classic novel Moby-Dick.",
+        "funFact": "During long years at sea, bored sailors carved intricate pictures and designs onto whale teeth and bone, creating a folk art form known as scrimshaw.",
+        "articleTitle": "Whaling",
+        "articleUrl": "https://en.wikipedia.org/wiki/Whaling",
+        "videoTitle": "The History of American Whaling and the Essex",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "19th century whaling industry New Bedford Nantucket Essex history"
+      }
+    },
+    {
+      "id": "msnct26-p23-t04",
+      "category": "U.S. History & Civics",
+      "answer": "Populist Party",
+      "acceptable": [
+        "Populist Party",
+        "Populist",
+        "Populists",
+        "People's Party",
+        "Peoples Party"
+      ],
+      "clues": {
+        "gold": "In North Carolina, this third party was part of the Fusionist movement that was targeted in the Wilmington insurrection. This party nominated Thomas E. Watson for vice president in a year it nominated a 36-year-old Democrat for president.",
+        "silver": "This party formed in 1892 in a merger of the Greenback Party and the Farmers' Alliance.",
+        "bronze": "In 1896 William Jennings Bryan was endorsed by—for 10 points—what agrarian, anti-establishment U.S. political party?"
+      },
+      "explainer": {
+        "summary": "The Populist Party, officially the People's Party, was a major American third party in the 1890s that championed farmers and workers, calling for free silver, railroad regulation, and direct election of senators.",
+        "funFact": "Many historians note that although the Populists faded after the 1896 election, several of their boldest ideas—including the graduated income tax and the direct election of U.S. senators—later became constitutional amendments.",
+        "articleTitle": "People's Party (United States)",
+        "articleUrl": "https://en.wikipedia.org/wiki/People%27s_Party_(United_States)",
+        "videoTitle": "The Populist Party and the Election of 1896",
+        "videoChannel": "Heimler's History",
+        "videoSearchQuery": "Populist Party William Jennings Bryan US history explained"
+      }
+    },
+    {
+      "id": "msnct26-p23-t15",
+      "category": "U.S. History & Civics",
+      "answer": "Kent State shootings",
+      "acceptable": [
+        "Kent State shootings",
+        "Kent State shooting",
+        "Kent State massacre",
+        "Kent State",
+        "Kent State University shootings",
+        "May 4 massacre"
+      ],
+      "clues": {
+        "gold": "After the president commented on this event, Allison Krause's father said \"my child was not a bum.\" Governor Jim Rhodes threatened martial law the day before this event, during which Mary Ann Vecchio was photographed screaming over a body.",
+        "silver": "During this event, a crowd opposing the \"Cambodian campaign\" confronted the Ohio National Guard.",
+        "bronze": "For 10 points, in what 1970 event were four college students killed during a Vietnam War protest in Ohio?"
+      },
+      "explainer": {
+        "summary": "On May 4, 1970, Ohio National Guard troops fired into a crowd of students protesting the expansion of the Vietnam War into Cambodia at Kent State University, killing four students and wounding nine others.",
+        "funFact": "John Filo's photograph of 14-year-old Mary Ann Vecchio kneeling over fallen student Jeffrey Miller won the Pulitzer Prize and became one of the most iconic images of the Vietnam War era.",
+        "articleTitle": "Kent State shootings",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kent_State_shootings",
+        "videoTitle": "The Kent State Shootings Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Kent State shootings 1970 Vietnam War protests history"
+      }
+    },
+    {
+      "id": "msnct26-p23-t19",
+      "category": "U.S. History & Civics",
+      "answer": "Samuel Morse",
+      "acceptable": [
+        "Samuel Morse",
+        "Morse",
+        "Samuel F. B. Morse",
+        "Samuel Finley Breese Morse",
+        "Samuel Finnley Breese Morse",
+        "Morse code"
+      ],
+      "clues": {
+        "gold": "The Farnsworth Method can be used to learn a system named after this man. While studying in Paris, this man made 38 miniature paintings and displayed them in his Gallery of the Louvre.",
+        "silver": "In 1844 this man sent a message to a B&O railway station in Baltimore consisting of the question \"what hath God wrought?\"",
+        "bronze": "The electric telegraph was invented by—for 10 points—what American inventor who names a \"code\" consisting of dots and dashes?"
+      },
+      "explainer": {
+        "summary": "Samuel F. B. Morse was an accomplished American portrait painter who co-developed the single-wire electric telegraph and Morse code, revolutionizing long-distance communication in 1844 with the first Washington-to-Baltimore telegraph message.",
+        "funFact": "Morse was inspired to invent faster communication in 1825 after a letter telling him his wife was gravely ill arrived too late for him to make it home in time.",
+        "articleTitle": "Samuel Morse",
+        "articleUrl": "https://en.wikipedia.org/wiki/Samuel_Morse",
+        "videoTitle": "Samuel Morse and the Invention of the Telegraph",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Samuel Morse telegraph and Morse code history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p23-t21",
+      "category": "Ancient History",
+      "answer": "Alexander the Great",
+      "acceptable": [
+        "Alexander the Great",
+        "Alexander III of Macedon",
+        "Alexander III",
+        "Alexander",
+        "Aléxandros ho Mégas",
+        "Alexandros ho Megas"
+      ],
+      "clues": {
+        "gold": "This commander defeated a revolt led by Glaukias and the son of Bardylis by besieging Pelium, shortly after he ordered Pindar's house spared while razing Thebes. This person asked the Siwa oracle to deify his lover Hephaestion, who fought at the Battle of the Hydaspes during this king's invasion of India.",
+        "silver": "This man won the Battle of Gaugamela against Persian king Darius III.",
+        "bronze": "For 10 points, name the ancient Macedonian conqueror who built a vast empire from Greece across Persia to India."
+      },
+      "explainer": {
+        "summary": "Alexander the Great (Alexander III of Macedon) was one of history's most successful military commanders, never losing a battle as he conquered the Persian Empire and expanded Greek culture from Egypt to northwestern India.",
+        "funFact": "As a teenager, Alexander was tutored by the famous Greek philosopher Aristotle, and he founded more than 20 cities named after himself—most famously Alexandria in Egypt.",
+        "articleTitle": "Alexander the Great",
+        "articleUrl": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+        "videoTitle": "Alexander the Great and the Situation ... the Great?",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Alexander the Great ancient history summary for students"
+      }
+    },
+    {
+      "id": "msnct26-p24-t03",
+      "category": "U.S. History & Civics",
+      "answer": "Noah Webster",
+      "acceptable": [
+        "Noah Webster",
+        "Webster",
+        "Merriam-Webster"
+      ],
+      "clues": {
+        "gold": "This founder of the American Minerva newspaper was the main lobbyist for the Copyright Act of 1831. William McGuffey's books supplanted a \"Blue-Backed\" book by this man as a main text for teaching children.",
+        "silver": "An 1828 reference book by this man popularized the American spelling of the word \"color.\"",
+        "bronze": "George and Charles Merriam acquired the rights to—for 10 points—what author's An American Dictionary of the English Language?"
+      },
+      "explainer": {
+        "summary": "Noah Webster was an American lexicographer and educator whose 1828 dictionary helped standardize American English spelling and usage. His famous \"Blue-Backed Speller\" taught generations of American schoolchildren how to read and spell.",
+        "funFact": "Webster successfully popularized spellings like \"color\" and \"center\" over British \"colour\" and \"centre,\" though some of his other proposals—like spelling \"women\" as \"wimmen\"—never caught on.",
+        "articleTitle": "Noah Webster",
+        "articleUrl": "https://en.wikipedia.org/wiki/Noah_Webster",
+        "videoTitle": "Noah Webster and the Birth of the American Dictionary",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Noah Webster American dictionary spelling reform history"
+      }
+    },
+    {
+      "id": "msnct26-p24-t09",
+      "category": "World History",
+      "answer": "Vienna",
+      "acceptable": [
+        "Vienna",
+        "Wien",
+        "Battle of Vienna",
+        "Siege of Vienna"
+      ],
+      "clues": {
+        "gold": "Lawrence Wright suggested that a 17th-century event in this city inspired the chosen date for the 9/11 attacks. At a battle in this city, forces under John III Sobieski routed an army led by Kara Mustafa Pasha, who was strangled soon after.",
+        "silver": "A charge of thousands of winged hussars broke a 1683 siege of this capital city by the Ottoman Empire.",
+        "bronze": "The Hapsburgs ruled from—for 10 points—what capital of Austria?"
+      },
+      "explainer": {
+        "summary": "Vienna is the capital of Austria and was the imperial seat of the Habsburg monarchy for centuries. In September 1683, Polish-led cavalry forces famously broke the Ottoman Siege of Vienna in a turning point of European history.",
+        "funFact": "The Polish \"winged hussars\" who charged down the hills at the 1683 Battle of Vienna wore tall wooden frames covered in eagle or ostrich feathers strapped to their backs or saddles.",
+        "articleTitle": "Vienna",
+        "articleUrl": "https://en.wikipedia.org/wiki/Vienna",
+        "videoTitle": "The 1683 Battle of Vienna and the Winged Hussars",
+        "videoChannel": "Kings and Generals",
+        "videoSearchQuery": "Battle of Vienna 1683 winged hussars history explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t14",
+      "category": "World History",
+      "answer": "Mustafa Kemal Atatürk",
+      "acceptable": [
+        "Mustafa Kemal Atatürk",
+        "Mustafa Kemal Ataturk",
+        "Kemal Atatürk",
+        "Kemal Ataturk",
+        "Atatürk",
+        "Ataturk",
+        "Kemal",
+        "Mustafa Kemal"
+      ],
+      "clues": {
+        "gold": "This leader gave a 36-hour-long address to the CHP known as the \"Nutuk\". This leader's political ideology includes principles like secularism and nationalism among the Six Arrows. This man led troops that repelled the Allied forces at the 1915 Battle of Gallipoli.",
+        "silver": "Under this man's leadership, the Hagia Sophia was converted from a mosque into a museum.",
+        "bronze": "For 10 points, name the first president of Turkey."
+      },
+      "explainer": {
+        "summary": "Mustafa Kemal Atatürk was the military commander and statesman who founded the modern Republic of Turkey in 1923 after the fall of the Ottoman Empire. As Turkey's first president, he launched sweeping reforms that modernized education, law, women's rights, and the Turkish alphabet.",
+        "funFact": "In 1934, Turkey's parliament gave him the honorary surname \"Atatürk,\" which translates to \"Father of the Turks,\" and banned anyone else from using it.",
+        "articleTitle": "Mustafa Kemal Atatürk",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+        "videoTitle": "Mustafa Kemal Atatürk and the Founding of Modern Turkey",
+        "videoChannel": "Kings and Generals",
+        "videoSearchQuery": "Mustafa Kemal Ataturk first president of Turkey history"
+      }
+    },
+    {
+      "id": "msnct26-p24-t19",
+      "category": "U.S. History & Civics",
+      "answer": "Tennessee",
+      "acceptable": [
+        "Tennessee",
+        "TN",
+        "Army of Tennessee"
+      ],
+      "clues": {
+        "gold": "Much of this state was overrun during the Tullahoma campaign by William Rosecrans. In a battle outside this state's capital, George Thomas largely destroyed an army named for this state led by John Bell Hood.",
+        "silver": "In 1862 Albert Sidney Johnston died at the \"Hornets' Nest\" after fighting at the \"Peach Orchard\" in this state, as Ulysses Grant won the Battle of Shiloh.",
+        "bronze": "For 10 points, name the U.S. state where the Union took Chattanooga."
+      },
+      "explainer": {
+        "summary": "Tennessee was a major battleground of the American Civil War's Western Theater, hosting pivotal Union victories at Shiloh, Chattanooga, and Nashville. Controlling its rivers and railroads gave Union armies a gateway deep into the Confederacy.",
+        "funFact": "More Civil War battles were fought in Tennessee than in any state except Virginia, and it was the very last state to secede from the Union—and the first Confederate state readmitted after the war.",
+        "articleTitle": "Tennessee",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tennessee",
+        "videoTitle": "The Civil War in Tennessee: Shiloh and Chattanooga",
+        "videoChannel": "American Battlefield Trust",
+        "videoSearchQuery": "Battle of Shiloh and Chattanooga Tennessee Civil War explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t24",
+      "category": "U.S. History & Civics",
+      "answer": "United States Marine Corps",
+      "acceptable": [
+        "United States Marine Corps",
+        "U.S. Marine Corps",
+        "US Marine Corps",
+        "Marine Corps",
+        "USMC",
+        "United States Marines",
+        "U.S. Marines",
+        "US Marines",
+        "Marines",
+        "The Marines' Hymn",
+        "Marines' Hymn"
+      ],
+      "clues": {
+        "gold": "According to this group's traditions, its first recruitment drive took place at Tun Tavern in Philadelphia. As a result of this group's participation in the Battle of Chapultepec, the phrase \"from the halls of Montezuma\" appears in this group's \"hymn.\"",
+        "silver": "The motto \"Semper Fidelis\" is used by this branch of the armed services.",
+        "bronze": "For 10 points, what sister service to the Navy is known for rapid deployment in amphibious warfare?"
+      },
+      "explainer": {
+        "summary": "The United States Marine Corps is a branch of the U.S. Armed Forces specializing in expeditionary and amphibious operations, operating within the Department of the Navy. Founded in 1775, its motto is \"Semper Fidelis,\" Latin for \"Always Faithful.\"",
+        "funFact": "The opening lines of the Marines' Hymn—\"From the Halls of Montezuma to the shores of Tripoli\"—celebrate two early 19th-century campaigns in Mexico and North Africa.",
+        "articleTitle": "United States Marine Corps",
+        "articleUrl": "https://en.wikipedia.org/wiki/United_States_Marine_Corps",
+        "videoTitle": "History of the United States Marine Corps",
+        "videoChannel": "Smithsonian Channel",
+        "videoSearchQuery": "United States Marine Corps history Semper Fidelis explained"
+      }
+    },
+    {
+      "id": "msnct26-pe-t03",
+      "category": "U.S. History & Civics",
+      "answer": "Gerald Ford",
+      "acceptable": [
+        "Ford",
+        "Gerald Rudolph Ford Jr.",
+        "Gerald R. Ford",
+        "Leslie Lynch King Jr.",
+        "Leslie King"
+      ],
+      "clues": {
+        "gold": "In one month, this president survived two assassination attempts, one of which was made by \"Squeaky\" Fromme.",
+        "silver": "This president declared \"our long national nightmare is over\" when he took office in 1974 after his predecessor resigned.",
+        "bronze": "For 10 points—what Republican pardoned his former boss Richard Nixon?"
+      },
+      "explainer": {
+        "summary": "Gerald Ford served as the 38th U.S. president from 1974 to 1977, taking office after Richard Nixon resigned following the Watergate scandal. He controversially pardoned Nixon a month later in an effort to help the nation move forward.",
+        "funFact": "Ford is the only U.S. president who was never elected as either president or vice president—he was appointed vice president under the 25th Amendment after Spiro Agnew resigned.",
+        "articleTitle": "Gerald Ford — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Gerald_Ford",
+        "videoTitle": "Gerald Ford: The 38th U.S. President",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "Gerald Ford presidency Richard Nixon pardon explained for students"
+      }
+    },
+    {
+      "id": "msnct26-pe-t06",
+      "category": "World History",
+      "answer": "Great Wall of China",
+      "acceptable": [
+        "Great Wall",
+        "The Great Wall",
+        "The Great Wall of China",
+        "Wanli Changcheng",
+        "Changcheng"
+      ],
+      "clues": {
+        "gold": "This structure was dramatically expanded after the Tumu Crisis, a major victory for the Oirats.",
+        "silver": "Early portions of this structure were built to guard against attacks by the Xiongnu people against the lands of Qin Shi Huang.",
+        "bronze": "For 10 points—name this massive defensive fortification in northern China."
+      },
+      "explainer": {
+        "summary": "The Great Wall of China is a vast series of stone, brick, and earthen fortifications built across northern China over many centuries—from the Qin dynasty to the Ming dynasty—to defend against nomadic invasions.",
+        "funFact": "Contrary to a popular myth, the Great Wall is actually very difficult to see from space with the naked eye because its narrow width blends into the surrounding landscape.",
+        "articleTitle": "Great Wall of China — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "videoTitle": "How and Why the Great Wall of China Was Built",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "history of the Great Wall of China Qin Ming dynasties for students"
+      }
+    },
+    {
+      "id": "msnct26-xe-t03",
+      "category": "U.S. History & Civics",
+      "answer": "Martin Van Buren",
+      "acceptable": [
+        "Van Buren",
+        "Maarten Van Buren"
+      ],
+      "clues": {
+        "gold": "This man’s nomination to become ambassador to the U.K. was rejected when John C. Calhoun cast the deciding vote. This leader of the Bucktails faction formed the Albany Regency political machine.",
+        "silver": "This president, who was dubbed the “Little Magician,” proposed an independent treasury as a response to the Panic of 1837.",
+        "bronze": "For 10 points, what man, who succeeded Andrew Jackson as president, was descended from Dutch settlers?"
+      },
+      "explainer": {
+        "summary": "Martin Van Buren was the eighth President of the United States (1837–1841) and a key organizer of the modern Democratic Party. He was the first president born as a U.S. citizen after the American Revolution and spoke Dutch as his first language.",
+        "funFact": "His nickname “Old Kinderhook,” from his hometown in New York, helped popularize the abbreviation “OK.”",
+        "articleTitle": "Martin Van Buren",
+        "articleUrl": "https://en.wikipedia.org/wiki/Martin_Van_Buren",
+        "videoTitle": "Martin Van Buren - 8th President of the United States",
+        "videoChannel": "Mr. Beat",
+        "videoSearchQuery": "Martin Van Buren biography Panic of 1837 for students"
+      }
+    }
+  ]
+}

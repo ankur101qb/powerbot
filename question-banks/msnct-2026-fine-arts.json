@@ -1,0 +1,970 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "msnct-2026-fine-arts",
+  "title": "2026 MSNCT Complete — Fine Arts",
+  "description": "Pyramidal fine arts tossups from all 24 packets plus Prelims and Playoffs Extra Questions of the 2026 NAQT Middle School National Championship Tournament.",
+  "author": "Coach",
+  "subject": {
+    "id": "fine-arts",
+    "name": "Fine Arts",
+    "shortName": "Fine Arts",
+    "categories": [
+      "Visual Arts",
+      "Architecture",
+      "Classical Music"
+    ]
+  },
+  "questions": [
+    {
+      "id": "msnct26-p1-t13",
+      "category": "Classical Music",
+      "answer": "clarinet",
+      "acceptable": [
+        "clarinets",
+        "B-flat clarinet"
+      ],
+      "clues": {
+        "gold": "This single-reed instrument evolved from the Baroque chalumeau, whose name is still used for its rich, warm low register.",
+        "silver": "Since the 1920s, it has typically carried the melody in Jewish klezmer bands, and it was famously played by swing bandleader Benny Goodman.",
+        "bronze": "For 10 points, name this traditionally black, mellow-toned woodwind instrument featured in both orchestras and jazz bands."
+      },
+      "explainer": {
+        "summary": "The clarinet is a single-reed woodwind instrument developed around 1700 that spans a wide pitch range from its deep chalumeau register to bright high notes, making it a staple of classical, jazz, and klezmer music.",
+        "funFact": "Its name comes from the Italian word 'clarinetto,' meaning 'little trumpet,' because its bright upper register reminded early listeners of a trumpet.",
+        "articleTitle": "Clarinet — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Clarinet",
+        "videoTitle": "Meet the Clarinet — Instrument Guide",
+        "videoChannel": "Educational Music",
+        "videoSearchQuery": "how the clarinet works woodwind instrument for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t05",
+      "category": "Classical Music",
+      "answer": "flat",
+      "acceptable": [
+        "flats",
+        "flat sign",
+        "flat symbol",
+        "B flat",
+        "B-flat"
+      ],
+      "clues": {
+        "gold": "In German music, this concept can be indicated by appending \"-es\" to a note name.",
+        "silver": "This symbol distinguishes B from H in German notation and is found once in the key signature of F major.",
+        "bronze": "For 10 points, what musical accidental, which resembles a stylized lowercase \"b,\" lowers a note's pitch by a half-step?"
+      },
+      "explainer": {
+        "summary": "In music notation, a flat (♭) lowers a note's pitch by one half-step (semitone). In German notation, B-flat is called \"B\" while B-natural is called \"H,\" and F major has a single flat (B-flat) in its key signature.",
+        "funFact": "Because of German note naming, composer Johann Sebastian Bach could spell his own last name in musical notes: B-flat, A, C, B-natural!",
+        "articleTitle": "Flat (music)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Flat_(music)",
+        "videoTitle": "Sharps, Flats, and Naturals",
+        "videoChannel": "Music Theory Academy",
+        "videoSearchQuery": "music theory flats sharps accidentals explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p02-t18",
+      "category": "Visual Arts",
+      "answer": "Georgia O'Keeffe",
+      "acceptable": [
+        "O'Keeffe",
+        "OKeeffe",
+        "Georgia Totto O'Keeffe"
+      ],
+      "clues": {
+        "gold": "This painter showed an object hovering over reddish sandy hills in From the Faraway, Nearby.",
+        "silver": "Much of this painter's later life was spent at Ghost Ranch, a studio in New Mexico.",
+        "bronze": "For 10 points, what U.S. painter, who was married to Alfred Stieglitz, is known for her many images of flowers and skulls?"
+      },
+      "explainer": {
+        "summary": "Georgia O'Keeffe is celebrated as the \"Mother of American Modernism,\" best known for dramatic close-up paintings of flowers, New York skyscrapers, and desert landscapes and animal skulls inspired by New Mexico.",
+        "funFact": "O'Keeffe collected bleached animal bones in the New Mexico desert because she felt they captured the crisp beauty and resilience of the Southwest rather than sadness.",
+        "articleTitle": "Georgia O'Keeffe",
+        "articleUrl": "https://en.wikipedia.org/wiki/Georgia_O%27Keeffe",
+        "videoTitle": "Georgia O'Keeffe: Mother of American Modernism",
+        "videoChannel": "The Art Assignment",
+        "videoSearchQuery": "Georgia O'Keeffe art flowers New Mexico Ghost Ranch for kids"
+      }
+    },
+    {
+      "id": "msnct26-p03-t13",
+      "category": "Classical Music",
+      "answer": "Dmitri Shostakovich",
+      "acceptable": [
+        "Dmitri Shostakovich",
+        "Shostakovich",
+        "Dmitri Dmitriyevich Shostakovich"
+      ],
+      "clues": {
+        "gold": "At least seven works by this composer feature the motif \"D, E flat, C, B natural,\" a cryptogram based on his name.",
+        "silver": "This man created a repeating \"invasion theme\" in a symphony dedicated to a besieged Russian city.",
+        "bronze": "The Leningrad Symphony is by—for 10 points—what 20th-century Soviet composer?"
+      },
+      "explainer": {
+        "summary": "Dmitri Shostakovich was a renowned 20th-century Soviet composer known for his 15 symphonies and 15 string quartets. His Seventh Symphony, the \"Leningrad,\" became an iconic symbol of resilience during the World War II Siege of Leningrad.",
+        "funFact": "In German musical notation, the notes D, E-flat (Es), C, and B-natural (H) spell DSCH—a musical signature Shostakovich embedded in many of his compositions.",
+        "articleTitle": "Dmitri Shostakovich",
+        "articleUrl": "https://en.wikipedia.org/wiki/Dmitri_Shostakovich",
+        "videoTitle": "Shostakovich Symphony No. 7 'Leningrad' Explained",
+        "videoChannel": "Inside the Score",
+        "videoSearchQuery": "Dmitri Shostakovich Leningrad Symphony DSCH motif"
+      }
+    },
+    {
+      "id": "msnct26-p04-t22",
+      "category": "Classical Music",
+      "answer": "saxophone",
+      "acceptable": [
+        "saxophone",
+        "saxophones",
+        "alto saxophone",
+        "alto saxophones",
+        "sax"
+      ],
+      "clues": {
+        "gold": "Paul Desmond played the melody on this instrument on the 1959 jazz standard \"Take Five.\"",
+        "silver": "Dave Koz played this instrument's E flat-pitched alto version, as did Charlie Parker.",
+        "bronze": "For 10 points, what single-reed woodwind that is roughly \"J\"-shaped is named after its Belgian inventor?"
+      },
+      "explainer": {
+        "summary": "The saxophone is a family of conical-bore, single-reed woodwind instruments invented in the 1840s by Belgian instrument maker Adolphe Sax. Although typically made of brass, it is classified as a woodwind because sound is produced by a vibrating cane reed, and it became an iconic voice in jazz and concert bands.",
+        "funFact": "Adolphe Sax originally designed the saxophone to bridge the gap in sound between orchestral woodwinds and brass instruments.",
+        "articleTitle": "Saxophone",
+        "articleUrl": "https://en.wikipedia.org/wiki/Saxophone",
+        "videoTitle": "The Invention and History of the Saxophone",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "how the saxophone was invented Adolphe Sax jazz"
+      }
+    },
+    {
+      "id": "msnct26-p05-t09",
+      "category": "Classical Music",
+      "answer": "Messiah",
+      "acceptable": [
+        "Handel's Messiah",
+        "The Messiah",
+        "Messiah, HWV 56"
+      ],
+      "clues": {
+        "gold": "This musical work features the aria \"I know that my Redeemer liveth\" and has a libretto adapted from the King James Bible by Charles Jennens.",
+        "silver": "George III allegedly began the tradition of standing during this work's \"Hallelujah Chorus.\"",
+        "bronze": "For 10 points, name this oratorio by George Frideric Handel."
+      },
+      "explainer": {
+        "summary": "Composed in 1741 by George Frideric Handel, Messiah is a famous Baroque English-language oratorio telling the story of Jesus through scripture, best known for its triumphant 'Hallelujah Chorus.'",
+        "funFact": "Handel reportedly composed the entire 260-page score of Messiah in an astonishing burst of just 24 days, barely stopping to eat or sleep!",
+        "articleTitle": "Messiah (Handel) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Messiah_(Handel)",
+        "videoTitle": "The Story Behind Handel's Messiah and the Hallelujah Chorus",
+        "videoChannel": "Educational Music",
+        "videoSearchQuery": "Handel Messiah Hallelujah Chorus history explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t23",
+      "category": "Visual Arts",
+      "answer": "American Gothic",
+      "acceptable": [],
+      "clues": {
+        "gold": "The background of this painting shows several structures of the Dibble House property.",
+        "silver": "This painting shows a woman whose hair is pulled back in a bun, modeled after its artist's sister, Nan.",
+        "bronze": "For 10 points, name this painting by Grant Wood that shows a stern-looking farmer holding a pitchfork."
+      },
+      "explainer": {
+        "summary": "Painted in 1930 by Regionalist artist Grant Wood, American Gothic is one of the most recognizable works of 20th-century American art, depicting a farmer and his daughter standing before a white Iowa house with a Gothic-style upper window.",
+        "funFact": "The two people in American Gothic are meant to be a father and daughter—not husband and wife—and Grant Wood used his sister Nan and his own dentist, Dr. Byron McKeeby, as the models!",
+        "articleTitle": "American Gothic — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/American_Gothic",
+        "videoTitle": "The Story Behind Grant Wood's American Gothic",
+        "videoChannel": "Educational Art History",
+        "videoSearchQuery": "Grant Wood American Gothic painting history explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p06-t13",
+      "category": "Classical Music",
+      "answer": "Accordion",
+      "acceptable": [
+        "Accordions",
+        "Squeezebox",
+        "Squeezeboxes"
+      ],
+      "clues": {
+        "gold": "This instrument was patented in 1829 by Cyrill Demian, who stressed its bisonority.",
+        "silver": "Some forms of this instrument save space by using buttons instead of vertical piano-style keys.",
+        "bronze": "A bellows is core to—for 10 points—what folk instrument nicknamed a \"squeezebox\" that is emblematic of polka music?"
+      },
+      "explainer": {
+        "summary": "The accordion is a portable free-reed instrument played by compressing and expanding a bellows while pressing buttons or piano-style keys to direct air over metal reeds.",
+        "funFact": "On early bisonoric button accordions, pushing and pulling the bellows while holding the exact same button produces two different musical notes, just like breathing in and out on a harmonica!",
+        "articleTitle": "Accordion",
+        "articleUrl": "https://en.wikipedia.org/wiki/Accordion",
+        "videoTitle": "How an Accordion Works",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "how does an accordion work musical instrument explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t23",
+      "category": "Visual Arts",
+      "answer": "Leonardo da Vinci",
+      "acceptable": [
+        "Leonardo da Vinci",
+        "Leonardo",
+        "da Vinci",
+        "Leonardo di ser Piero da Vinci"
+      ],
+      "clues": {
+        "gold": "This man demonstrated octant map projections in his Codex Atlanticus.",
+        "silver": "A name derived from the author of De architectura titles a drawing by this artist in which a circle connects the fingers and toes of a man superimposed in two different poses.",
+        "bronze": "For 10 points, name this artist of Vitruvian Man."
+      },
+      "explainer": {
+        "summary": "Leonardo da Vinci was an Italian Renaissance polymath famed for masterpieces like the Mona Lisa, The Last Supper, and his anatomical proportion drawing Vitruvian Man. His notebooks, including the Codex Atlanticus, overflow with inventions, maps, and scientific studies.",
+        "funFact": "Leonardo wrote most of his personal notebooks in \"mirror writing\" from right to left—possibly because he was left-handed and wanted to avoid smudging wet ink.",
+        "articleTitle": "Leonardo da Vinci",
+        "articleUrl": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+        "videoTitle": "Leonardo da Vinci and the Vitruvian Man",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Leonardo da Vinci Vitruvian Man Codex Atlanticus Renaissance explained"
+      }
+    },
+    {
+      "id": "msnct26-p08-t12",
+      "category": "Classical Music",
+      "answer": "Leonard Bernstein",
+      "acceptable": [
+        "Leonard Bernstein",
+        "Louis Bernstein",
+        "Bernstein"
+      ],
+      "clues": {
+        "gold": "This composer called for a countertenor or boy treble to sing Hebrew texts in his Chichester Psalms.",
+        "silver": "This composer wrote the balcony duet \"Tonight\" for a 1957 musical with lyrics by Stephen Sondheim.",
+        "bronze": "For 10 points, name this composer who wrote the music to West Side Story."
+      },
+      "explainer": {
+        "summary": "Leonard Bernstein was a celebrated American composer, pianist, and long-time conductor of the New York Philharmonic. He bridged classical concert works like Chichester Psalms and Broadway hits like West Side Story, a modern retelling of Romeo and Juliet.",
+        "funFact": "Bernstein helped introduce millions of children to classical music through his televised Young People's Concerts, which aired from 1958 to 1972.",
+        "articleTitle": "Leonard Bernstein - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
+        "videoTitle": "Leonard Bernstein's Music and West Side Story",
+        "videoChannel": "New York Philharmonic",
+        "videoSearchQuery": "Leonard Bernstein West Side Story Young People's Concerts"
+      }
+    },
+    {
+      "id": "msnct26-p08-t22",
+      "category": "Architecture",
+      "answer": "Spain",
+      "acceptable": [
+        "Spain",
+        "Kingdom of Spain",
+        "Reino de España",
+        "Spanish mission style"
+      ],
+      "clues": {
+        "gold": "A \"mosque-cathedral\" in this country is filled with red-and-white striped arches.",
+        "silver": "Red tile roofs are common on houses built in this country's namesake \"mission style.\"",
+        "bronze": "For 10 points, the Alhambra, a northern Moorish fortress, is in what homeland of Antoni Gaudí, the architect of the Sagrada Familia?"
+      },
+      "explainer": {
+        "summary": "Spain boasts a rich architectural heritage blending Roman, Moorish, Gothic, and Modernist styles—from the Mosque-Cathedral of Córdoba and Granada's Alhambra palace to Antoni Gaudí's towering Sagrada Familia basilica in Barcelona. Its colonial architecture also inspired the red-tiled \"Spanish mission\" style across the Americas.",
+        "funFact": "Construction on Antoni Gaudí's Sagrada Familia began in 1882 and has continued for more than 140 years, making it one of the longest-running building projects in modern history.",
+        "articleTitle": "Spain - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Spain",
+        "videoTitle": "Architecture of Spain: From the Alhambra to Gaudí",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Spain architecture Alhambra Sagrada Familia Antoni Gaudí explained"
+      }
+    },
+    {
+      "id": "msnct26-p09-t11",
+      "category": "Visual Arts",
+      "answer": "Norman Rockwell",
+      "acceptable": [
+        "Norman Rockwell",
+        "Rockwell",
+        "Norman Percevel Rockwell"
+      ],
+      "clues": {
+        "gold": "This painter showed a student leaning in to study a portrait in The Art Critic.",
+        "silver": "A working-class man addresses a town meeting in Vermont in an oft-reproduced painting from this man's Four Freedoms series.",
+        "bronze": "For 10 points—name this American painter who made many covers for The Saturday Evening Post."
+      },
+      "explainer": {
+        "summary": "Norman Rockwell (1894–1978) was an iconic American painter and illustrator best known for his warm, detailed depictions of everyday life on over 300 covers of The Saturday Evening Post. During World War II, he created the celebrated Four Freedoms series inspired by President Franklin D. Roosevelt's 1941 speech.",
+        "funFact": "Rockwell frequently used his real-life neighbors in Arlington, Vermont, and Stockbridge, Massachusetts, as models for his paintings.",
+        "articleTitle": "Norman Rockwell — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Norman_Rockwell",
+        "videoTitle": "Norman Rockwell and the Four Freedoms",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Norman Rockwell Four Freedoms Saturday Evening Post art explained"
+      }
+    },
+    {
+      "id": "msnct26-p09-t22",
+      "category": "Classical Music",
+      "answer": "Johannes Brahms",
+      "acceptable": [
+        "Johannes Brahms",
+        "Brahms",
+        "Brahms' Lullaby",
+        "Brahms's Lullaby"
+      ],
+      "clues": {
+        "gold": "This composer was inspired by Richard Mühlfeld to write his Clarinet Quintet in B minor.",
+        "silver": "In 1868 this composer finished a work that unusually used biblical texts translated by Martin Luther, A German Requiem.",
+        "bronze": "For 10 points—what German Romantic composer, one of the \"three B's,\" wrote a namesake \"Lullaby\"?"
+      },
+      "explainer": {
+        "summary": "Johannes Brahms (1833–1897) was a leading German composer of the Romantic era, grouped alongside Bach and Beethoven as one of classical music's \"Three B's.\" He composed four symphonies, A German Requiem, Hungarian Dances, and the famous cradle song \"Wiegenlied\" (\"Brahms' Lullaby\").",
+        "funFact": "Brahms was such a perfectionist that it took him over 20 years to finish and publish his First Symphony because he felt intimidated by Beethoven's musical legacy.",
+        "articleTitle": "Johannes Brahms — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+        "videoTitle": "Johannes Brahms Biography and Famous Works",
+        "videoChannel": "Classics for Kids",
+        "videoSearchQuery": "Johannes Brahms composer biography Three Bs lullaby for kids"
+      }
+    },
+    {
+      "id": "msnct26-p10-t05",
+      "category": "Classical Music",
+      "answer": "Madame Butterfly",
+      "acceptable": [
+        "Madama Butterfly"
+      ],
+      "clues": {
+        "gold": "In this opera, the chant 'oh eh, oh eh!' and the Humming Chorus are both sung by offstage sailors.",
+        "silver": "This opera's title character envisions the return of her husband's ship in the aria 'Un bel dì.'",
+        "bronze": "For 10 points, name this Giacomo Puccini opera in which Pinkerton jilts Cio-Cio San, his Japanese lover."
+      },
+      "explainer": {
+        "summary": "Giacomo Puccini's tragic 1904 opera 'Madama Butterfly' tells the story of Cio-Cio San, a young Japanese geisha in Nagasaki who waits faithfully for U.S. naval officer B. F. Pinkerton to return.",
+        "funFact": "At its 1904 premiere at La Scala in Milan, the opera was booed off the stage—so Puccini revised it, and just three months later it became one of the most beloved operas ever written.",
+        "articleTitle": "Madama Butterfly — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Madama_Butterfly",
+        "videoTitle": "Introduction to Puccini's Madama Butterfly",
+        "videoChannel": "Educational Classical Music",
+        "videoSearchQuery": "Madama Butterfly Puccini story and Un bel di explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t11",
+      "category": "Visual Arts",
+      "answer": "Statue of Liberty",
+      "acceptable": [
+        "the Statue of Liberty",
+        "Liberty Enlightening the World",
+        "La Liberté éclairant le monde"
+      ],
+      "clues": {
+        "gold": "To complete this object's base, a campaign of mostly one-dollar donations was run by Joseph Pulitzer.",
+        "silver": "This object's internal framework was engineered by Gustave Eiffel, and it was designed by Frédéric-Auguste Bartholdi.",
+        "bronze": "A woman holds a torch in—for 10 points—what sculpture in New York Harbor?"
+      },
+      "explainer": {
+        "summary": "The Statue of Liberty (officially Liberty Enlightening the World) is a colossal copper sculpture in New York Harbor gifted by France to the United States in 1886. Sculptor Frédéric-Auguste Bartholdi designed its exterior while Gustave Eiffel built the iron skeleton inside.",
+        "funFact": "The statue was originally shiny reddish-brown like a new penny, and it took about 20 years of exposure to salty sea air for the copper to oxidize into its iconic green patina.",
+        "articleTitle": "Statue of Liberty - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "videoTitle": "How Was the Statue of Liberty Built?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Statue of Liberty history Bartholdi Eiffel explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p11-t18",
+      "category": "Classical Music",
+      "answer": "Igor Stravinsky",
+      "acceptable": [
+        "Stravinsky",
+        "Igor Fyodorovich Stravinsky"
+      ],
+      "clues": {
+        "gold": "This composer combined clashing C major and F sharp major chords in a chord named after his ballet about a puppet.",
+        "silver": "A Lithuanian folk tune informed a bassoon solo that this composer of Petrushka used to open a ballet about a pagan sacrifice.",
+        "bronze": "For 10 points, what Russian composed The Rite of Spring?"
+      },
+      "explainer": {
+        "summary": "Igor Stravinsky (1882–1971) was a revolutionary Russian composer known for his groundbreaking ballets The Firebird, Petrushka, and The Rite of Spring. His bold rhythms and clashing harmonies reshaped 20th-century classical music.",
+        "funFact": "When The Rite of Spring premiered in Paris in 1913, its jagged rhythms and unconventional choreography shocked the audience so much that shouting and scuffles broke out in the theater!",
+        "articleTitle": "Igor Stravinsky - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+        "videoTitle": "Why Stravinsky's The Rite of Spring Caused a Riot",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Igor Stravinsky The Rite of Spring Petrushka explained"
+      }
+    },
+    {
+      "id": "msnct26-p12-t07",
+      "category": "Visual Arts",
+      "answer": "Raphael",
+      "acceptable": [
+        "Raffaello Sanzio",
+        "Raffaello Sanzio da Urbino",
+        "Raffaello",
+        "Sanzio",
+        "Raphael Santi",
+        "Santi",
+        "Raphael Rooms",
+        "Stanze di Raffaello"
+      ],
+      "clues": {
+        "gold": "This artist's paintings The Parnassus and La Disputa are in rooms named after him in the Vatican.",
+        "silver": "A fresco by this man shows such scholars as Heraclitus and Diogenes around the central pair of Plato and Aristotle.",
+        "bronze": "For 10 points, what artist of the Italian Renaissance painted The School of Athens?"
+      },
+      "explainer": {
+        "summary": "Raphael was a master painter and architect of the High Renaissance, celebrated for his harmonious compositions and his famous Vatican fresco The School of Athens.",
+        "funFact": "In The School of Athens, Raphael secretly painted himself into the crowd on the far right, looking straight out at the viewer.",
+        "articleTitle": "Raphael",
+        "articleUrl": "https://en.wikipedia.org/wiki/Raphael",
+        "videoTitle": "Raphael, School of Athens",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Raphael The School of Athens Renaissance art explained"
+      }
+    },
+    {
+      "id": "msnct26-p13-t04",
+      "category": "Classical Music",
+      "answer": "Antonín Dvořák",
+      "acceptable": [
+        "Antonin Dvorak",
+        "Antonín Leopold Dvořák",
+        "Dvořák",
+        "Dvorak"
+      ],
+      "clues": {
+        "gold": "This composer dedicated his Cello Concerto in B minor to Hanus Wihan and wrote it to honor his sister-in-law Josefina.",
+        "silver": "A symphony written while this man was in New York features a Largo movement inspired by Native American music.",
+        "bronze": "For 10 points, what Czech composer wrote the New World Symphony?"
+      },
+      "explainer": {
+        "summary": "Antonín Dvořák was a 19th-century Czech Romantic composer famous for weaving folk melodies into orchestral masterpieces like his Symphony No. 9, \"From the New World.\"",
+        "funFact": "Neil Armstrong carried a recording of Dvořák's New World Symphony aboard Apollo 11 during the first Moon landing in 1969.",
+        "articleTitle": "Antonín Dvořák — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+        "videoTitle": "Antonín Dvořák and the New World Symphony",
+        "videoChannel": "Educational Classical Music",
+        "videoSearchQuery": "Antonin Dvorak New World Symphony explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t12",
+      "category": "Visual Arts",
+      "answer": "Frida Kahlo",
+      "acceptable": [
+        "Kahlo",
+        "Frida Kahlo de Rivera",
+        "Magdalena Carmen Frieda Kahlo y Calderón",
+        "Magdalena Carmen Frieda Kahlo y Calderon"
+      ],
+      "clues": {
+        "gold": "In a painting by this artist, a black cat and a monkey sit on the shoulders of a woman wearing a thorn necklace.",
+        "silver": "After a bus accident, this artist depicted her spine as a broken column.",
+        "bronze": "For 10 points, the wife of Diego Rivera was what Mexican painter of many self-portraits showing her unibrow?"
+      },
+      "explainer": {
+        "summary": "Frida Kahlo was a renowned Mexican painter whose deeply personal self-portraits blended folk art traditions, vivid symbolism, and reflections on her identity and lifelong recovery from a teenage bus accident.",
+        "funFact": "While recovering in bed in a full-body cast after her bus accident, Kahlo began painting using a special easel and a mirror mounted to the canopy above her bed.",
+        "articleTitle": "Frida Kahlo — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+        "videoTitle": "The Art and Life of Frida Kahlo",
+        "videoChannel": "Educational Art History",
+        "videoSearchQuery": "Frida Kahlo self-portraits biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t04",
+      "category": "Visual Arts",
+      "answer": "Pietà",
+      "acceptable": [
+        "Pietà",
+        "Pieta",
+        "La Pietà",
+        "La Pieta",
+        "Madonna della Pietà",
+        "Madonna della Pieta",
+        "Pietà Vaticana",
+        "Pieta Vaticana"
+      ],
+      "clues": {
+        "gold": "This sculpture's elliptical pedestal was made by Francesco Borromini while it was still in the Chapel of St. Petronilla. This sculpture's pyramidal composition follows the elaborately carved folds of a subject's dress.",
+        "silver": "The rock of Golgotha supports a seated woman in this sculpture, who has a body laid across her lap.",
+        "bronze": "For 10 points, St. Peter's Basilica now hosts what Michelangelo sculpture of Mary holding the dead Jesus?"
+      },
+      "explainer": {
+        "summary": "Michelangelo's Pietà is a Renaissance marble masterpiece completed around 1499 depicting the Virgin Mary cradling the body of Jesus after the Crucifixion. Housed in St. Peter's Basilica in Vatican City, it is celebrated for its lifelike drapery and balanced triangular composition.",
+        "funFact": "The Pietà is the only sculpture Michelangelo ever signed; he carved his name onto the sash across Mary's chest after overhearing visitors credit another artist.",
+        "articleTitle": "Pietà (Michelangelo)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)",
+        "videoTitle": "Michelangelo's Pietà Explained",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Michelangelo Pieta sculpture St Peters Basilica Smarthistory"
+      }
+    },
+    {
+      "id": "msnct26-p14-t12",
+      "category": "Classical Music",
+      "answer": "Beethoven's Fifth Symphony",
+      "acceptable": [
+        "Beethoven's Fifth Symphony",
+        "Beethoven's Fifth",
+        "Beethoven's 5th Symphony",
+        "Beethoven's 5th",
+        "Symphony No. 5",
+        "Symphony No. 5 in C minor",
+        "Ludwig van Beethoven's Fifth Symphony"
+      ],
+      "clues": {
+        "gold": "This symphony's last movement introduced a near-unprecedented use of piccolo, contrabassoon, and trombone. Though this symphony begins in C minor, it ends with 29 bars of fortissimo chords in C major.",
+        "silver": "The first movement of this symphony opens with notes described by Anton Schindler as \"fate knocking at the door.\"",
+        "bronze": "For 10 points, what symphony opens with a four-note \"short-short-short-long\" motif?"
+      },
+      "explainer": {
+        "summary": "Ludwig van Beethoven's Symphony No. 5 in C minor (premiered in 1808) is one of the most recognizable works in classical music, opening with its dramatic four-note 'short-short-short-long' motif. Over four movements, it journeys from stormy C minor to a triumphant C major finale.",
+        "funFact": "During World War II, the BBC used the opening four notes of Beethoven's Fifth as a victory signal because 'short-short-short-long' matches the letter 'V' in Morse code.",
+        "articleTitle": "Symphony No. 5 (Beethoven)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)",
+        "videoTitle": "Why Beethoven's 5th Symphony Is So Famous",
+        "videoChannel": "Classic FM",
+        "videoSearchQuery": "Beethoven Fifth Symphony four note motif explained"
+      }
+    },
+    {
+      "id": "msnct26-p15-t04",
+      "category": "Classical Music",
+      "answer": "Frédéric Chopin",
+      "acceptable": [
+        "Chopin",
+        "Frederic Chopin",
+        "Frédéric François Chopin",
+        "Frederic Francois Chopin",
+        "Fryderyk Franciszek Szopen",
+        "Fryderyk Chopin",
+        "Szopen"
+      ],
+      "clues": {
+        "gold": "Franz Liszt transcribed several of this composer's song settings of the poetry of Stefan Witwicki. This man's Opus 2 is a set of variations for piano and orchestra based on \"Là ci darem la mano,\" from the opera Don Giovanni.",
+        "silver": "Apocryphally, a stormy C minor piano work by this man was inspired by the November Uprising and an assault on Warsaw.",
+        "bronze": "The \"Revolutionary Étude\" is by—for 10 points—what Polish pianist and composer?"
+      },
+      "explainer": {
+        "summary": "Frédéric Chopin (1810–1849) was a Polish Romantic composer and virtuoso pianist who wrote almost exclusively for solo piano. His expressive nocturnes, mazurkas, polonaises, and études—including the dramatic \"Revolutionary Étude\"—often drew inspiration from Polish folk music and patriotism.",
+        "funFact": "Although Chopin was buried in Paris, his sister smuggled his heart back to Poland in a jar of cognac, where it rests inside a pillar of Warsaw's Holy Cross Church.",
+        "articleTitle": "Frédéric Chopin",
+        "articleUrl": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+        "videoTitle": "Who Was Frédéric Chopin? Classical Music History",
+        "videoChannel": "Classic FM",
+        "videoSearchQuery": "Frederic Chopin biography and Revolutionary Etude for kids"
+      }
+    },
+    {
+      "id": "msnct26-p16-t08",
+      "category": "Visual Arts",
+      "answer": "Francisco Goya",
+      "acceptable": [
+        "Francisco Goya",
+        "Goya",
+        "Francisco José de Goya y Lucientes",
+        "Francisco Jose de Goya y Lucientes"
+      ],
+      "clues": {
+        "gold": "This artist's companion, whose surname was Weiss, may be the melancholy woman in his painting La Leocadia. This artist's Witches' Sabbath was one of the 14 artworks he painted on the walls of the Quinta del Sordo in the 1820s.",
+        "silver": "In a work by this artist, a man in a white shirt raises his hands as he faces a firing squad.",
+        "bronze": "The Black Paintings are by—for 10 points—what Spanish painter of The Third of May, 1808?"
+      },
+      "explainer": {
+        "summary": "Francisco Goya was a master Spanish Romantic painter and printmaker who served as court painter to the Spanish crown. After losing his hearing and witnessing the horrors of the Napoleonic Wars, his art grew intensely dark, culminating in The Third of May, 1808 and the haunting Black Paintings.",
+        "funFact": "Goya never intended the 14 Black Paintings to be shown in a museum—he painted them directly onto the plaster walls of his own dining room and living room in his country house, the Quinta del Sordo.",
+        "articleTitle": "Francisco Goya",
+        "articleUrl": "https://en.wikipedia.org/wiki/Francisco_Goya",
+        "videoTitle": "Francisco Goya: The Third of May, 1808 and the Black Paintings",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Francisco Goya Third of May 1808 Black Paintings art history"
+      }
+    },
+    {
+      "id": "msnct26-p16-t14",
+      "category": "Classical Music",
+      "answer": "blues",
+      "acceptable": [
+        "blues",
+        "the blues",
+        "Crazy Blues",
+        "Empress of the Blues",
+        "Queen of the Blues",
+        "Father of the Blues",
+        "St. Louis Blues"
+      ],
+      "clues": {
+        "gold": "A song titled for this genre, which Perry Bradford partly titled for the word \"crazy,\" was sung by its so-called \"queen\" Mamie Smith. A song titled for this genre that partly uses an AAB lyrical pattern was sung by its \"empress\" Bessie Smith and written by its \"father\" W. C. Handy.",
+        "silver": "A song in this genre titled for St. Louis partly uses a \"twelve-bar\" format.",
+        "bronze": "For 10 points, name this African-American genre of often mournful songs."
+      },
+      "explainer": {
+        "summary": "The blues is an iconic African-American musical genre that developed in the Deep South in the late 1800s from spirituals, work songs, and field hollers. Known for its twelve-bar chord progression, AAB lyric structure, and expressive 'blue notes,' it laid the foundation for jazz, R&B, and rock and roll.",
+        "funFact": "Mamie Smith's 1920 recording of 'Crazy Blues' sold over 75,000 copies in its first month, proving to record companies that there was huge demand for Black vocalists.",
+        "articleTitle": "Blues",
+        "articleUrl": "https://en.wikipedia.org/wiki/Blues",
+        "videoTitle": "The History of the Blues and the 12-Bar Structure",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "history of the blues 12 bar blues WC Handy Bessie Smith"
+      }
+    },
+    {
+      "id": "msnct26-p17-t09",
+      "category": "Visual Arts",
+      "answer": "Napoleon Bonaparte",
+      "acceptable": [
+        "Napoleon Bonaparte",
+        "Napoleon",
+        "Bonaparte",
+        "Napoleone Buonaparte",
+        "Napoleon I",
+        "Bonaparte Crossing the Alps",
+        "Napoleon Crossing the Alps",
+        "Napoleon at the Great St. Bernard Pass",
+        "Bonaparte franchissant les Alpes",
+        "Napoleon franchissant le Grand-Saint-Bernard"
+      ],
+      "clues": {
+        "gold": "A J. M. W. Turner painting shows this man examining a \"rock limpet.\" This man rides a mule next to a man struggling with a walking staff in a portrait by Paul Delaroche.",
+        "silver": "In a painting set at the Great St. Bernard Pass, this man extends his right arm and wears a bicorne hat while sitting on a rearing horse.",
+        "bronze": "For 10 points, name this leader whom Jacques-Louis David painted \"crossing the Alps.\""
+      },
+      "explainer": {
+        "summary": "French military leader and emperor Napoleon Bonaparte was the subject of iconic Neoclassical artworks, most famously Jacques-Louis David's dramatic equestrian portrait Napoleon Crossing the Alps.",
+        "funFact": "While David painted Napoleon triumphantly riding a rearing white stallion across the Alps, Paul Delaroche's later painting was closer to reality—Napoleon actually crossed the icy mountain pass on a sure-footed mule.",
+        "articleTitle": "Napoleon",
+        "articleUrl": "https://en.wikipedia.org/wiki/Napoleon",
+        "videoTitle": "David's Napoleon Crossing the Alps Explained",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Jacques Louis David Napoleon Crossing the Alps art history"
+      }
+    },
+    {
+      "id": "msnct26-p17-t13",
+      "category": "Visual Arts",
+      "answer": "Edvard Munch",
+      "acceptable": [
+        "Edvard Munch",
+        "Munch"
+      ],
+      "clues": {
+        "gold": "This artist depicted grieving family members in his painting Death in the Sickroom. A red halo appears behind the head of a long-haired woman in Madonna, an entry from this painter's Frieze of Life series.",
+        "silver": "A volcanic eruption may have inspired the orange sky of an 1893 painting by this artist, which portrays a figure with hands pressed against an agonized face.",
+        "bronze": "For 10 points, name this Norwegian artist of The Scream."
+      },
+      "explainer": {
+        "summary": "Edvard Munch was a Norwegian Expressionist painter who explored intense emotions like anxiety and grief, most famously in his 1893 masterpiece The Scream.",
+        "funFact": "Scientists think the fiery red-orange sky in The Scream may have been inspired by vivid sunsets in Norway caused by volcanic ash from the massive 1883 eruption of Krakatoa.",
+        "articleTitle": "Edvard Munch",
+        "articleUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+        "videoTitle": "Why Is The Scream So Famous?",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Edvard Munch The Scream art history explained"
+      }
+    },
+    {
+      "id": "msnct26-p18-t11",
+      "category": "Classical Music",
+      "answer": "harp",
+      "acceptable": [
+        "harp",
+        "harps",
+        "concert harp",
+        "pedal harp",
+        "jazz harp"
+      ],
+      "clues": {
+        "gold": "Dorothy Ashby and Alice Coltrane were \"jazz\" musicians who played this instrument. The clarseach is a Celtic variety of this instrument. This instrument plays a cadenza at the beginning of Pyotr Tchaikovsky's Waltz of the Flowers.",
+        "silver": "Wind powers the \"aeolian\" variant of this instrument, whose \"concert\" variety has seven pedals and 47 strings.",
+        "bronze": "For 10 points, what string instrument has a triangular frame?"
+      },
+      "explainer": {
+        "summary": "The harp is one of the world's oldest plucked string instruments, recognized by its triangular frame and its shimmering concert sound heard in works like Tchaikovsky's Nutcracker.",
+        "funFact": "On a modern concert pedal harp, the red strings are always C and the dark blue or black strings are always F so the musician can quickly find every note.",
+        "articleTitle": "Harp",
+        "articleUrl": "https://en.wikipedia.org/wiki/Harp",
+        "videoTitle": "Instruments of the Orchestra: The Harp",
+        "videoChannel": "Philharmonia Orchestra",
+        "videoSearchQuery": "how the concert harp works orchestra instrument for kids"
+      }
+    },
+    {
+      "id": "msnct26-p19-t03",
+      "category": "Classical Music",
+      "answer": "Hector Berlioz",
+      "acceptable": [
+        "Berlioz",
+        "Louis-Hector Berlioz"
+      ],
+      "clues": {
+        "gold": "This composer called for multiple church bells to parody funeral rites in the finale of a work that ends with its title character encountering \"brigands.\" In another work by this composer, a fortissimo G minor chord represents the stroke of a guillotine.",
+        "silver": "This composer of Harold in Italy wrote a programmatic work including a \"March to the Scaffold.\"",
+        "bronze": "For 10 points, name this French composer of Symphonie fantastique."
+      },
+      "explainer": {
+        "summary": "Hector Berlioz was a 19th-century French Romantic composer famous for expanding the size and color of the modern orchestra. His masterpiece Symphonie fantastique tells a dramatic story through music, including a vivid \"March to the Scaffold.\"",
+        "funFact": "Berlioz originally studied medicine to please his father before dropping out to pursue music, and he never became skilled at playing the piano—he played guitar and flute instead.",
+        "articleTitle": "Hector Berlioz",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hector_Berlioz",
+        "videoTitle": "Berlioz's Symphonie Fantastique Explained",
+        "videoChannel": "Classic FM",
+        "videoSearchQuery": "Hector Berlioz Symphonie fantastique explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p19-t17",
+      "category": "Architecture",
+      "answer": "Doric order",
+      "acceptable": [
+        "Doric",
+        "Doric corner conflict",
+        "Doric columns"
+      ],
+      "clues": {
+        "gold": "This style names a \"corner conflict\" which concerns the placements of blocks with two grooves called triglyphs, as well as of their adjoining metopes. The Tuscan style simplified this style by removing fluting.",
+        "silver": "The Parthenon exemplifies this earliest order of classical architecture, which features plain capitals and columns.",
+        "bronze": "For 10 points, what architectural order preceded the Ionic and Corinthian orders?"
+      },
+      "explainer": {
+        "summary": "The Doric order is the earliest and simplest of the three classical Greek architectural orders, followed by the Ionic and Corinthian orders. Doric columns are sturdy and fluted, stand directly on the temple platform without a separate base, and are topped by plain, cushion-like capitals—as seen on the Parthenon in Athens.",
+        "funFact": "The Lincoln Memorial in Washington, D.C. uses 36 monumental Doric columns, one for each state in the Union at the time of Abraham Lincoln's death.",
+        "articleTitle": "Doric order",
+        "articleUrl": "https://en.wikipedia.org/wiki/Doric_order",
+        "videoTitle": "The Classical Orders of Architecture Explained",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Doric Ionic Corinthian columns classical architecture explained"
+      }
+    },
+    {
+      "id": "msnct26-p20-t13",
+      "category": "Architecture",
+      "answer": "lighthouses",
+      "acceptable": [
+        "lighthouses",
+        "lighthouse",
+        "Lindau Lighthouse",
+        "To the Lighthouse",
+        "Lighthouse of Alexandria"
+      ],
+      "clues": {
+        "gold": "One of these buildings that unusually has a clock on its façade is named Lindau and overlooks Germany's Lake Constance. A 1927 novel in which James Ramsay hopes to travel to one of these buildings on the Isle of Skye was written by Virginia Woolf.",
+        "silver": "The Fresnel lens was developed for use in these buildings, one of which was an ancient wonder in Alexandria.",
+        "bronze": "For 10 points, what coastal buildings serve as beacons for ships?"
+      },
+      "explainer": {
+        "summary": "Lighthouses are tall coastal towers equipped with powerful lamps and lenses to warn ships away from dangerous rocks and guide them into harbors. One of the Seven Wonders of the Ancient World was the Lighthouse of Alexandria in Egypt.",
+        "funFact": "The stepped Fresnel lens, invented in the 1820s, allowed lighthouse beams to be seen more than 20 miles away while using far less glass weight than solid lenses.",
+        "articleTitle": "Lighthouse",
+        "articleUrl": "https://en.wikipedia.org/wiki/Lighthouse",
+        "videoTitle": "How Lighthouses and Fresnel Lenses Work",
+        "videoChannel": "Practical Engineering",
+        "videoSearchQuery": "how lighthouses work Fresnel lens explained"
+      }
+    },
+    {
+      "id": "msnct26-p20-t14",
+      "category": "Visual Arts",
+      "answer": "Nighthawks",
+      "acceptable": [
+        "Nighthawks"
+      ],
+      "clues": {
+        "gold": "A parody of this painting titled Boulevard of Broken Dreams replaces two of its figures with Elvis Presley and Marilyn Monroe but retains a cash register far in its background.",
+        "silver": "On this painting's right, a brown door on a pale yellow wall stands behind two tall metal coffee urns.",
+        "bronze": "A woman gazes at what may be a matchbook in her hands while sitting at a counter in—for 10 points—what painting of a diner by Edward Hopper?"
+      },
+      "explainer": {
+        "summary": "Nighthawks is a famous 1942 oil painting by American realist Edward Hopper showing four people inside a brightly lit corner diner late at night. It is admired for its stark lighting and sense of quiet urban loneliness.",
+        "funFact": "If you look closely at Nighthawks, there is no visible door leading from the outside street into the diner.",
+        "articleTitle": "Nighthawks (Hopper)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)",
+        "videoTitle": "Edward Hopper's Nighthawks Explained",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Edward Hopper Nighthawks painting analysis"
+      }
+    },
+    {
+      "id": "msnct26-p21-t05",
+      "category": "Visual Arts",
+      "answer": "Steel",
+      "acceptable": [
+        "steel",
+        "stainless steel",
+        "carbon steel",
+        "COR-TEN steel"
+      ],
+      "clues": {
+        "gold": "This material was used to create the most expensive sculpture sold at auction by a living artist, namely Rabbit. Richard Serra created Tilted Arc out of this material's COR-TEN variety.",
+        "silver": "Jeff Koons is best-known for creating balloon animal sculptures out of a variety of this material, which Anish Kapoor used to create Chicago's Cloud Gate, nicknamed \"The Bean.\"",
+        "bronze": "For 10 points, name this alloy of iron and carbon."
+      },
+      "explainer": {
+        "summary": "Steel is an alloy made mostly of iron with a small amount of carbon, prized for its strength in both construction and modern sculpture. Artists like Jeff Koons and Anish Kapoor polish stainless steel to a mirror-like shine, while Richard Serra uses weathered COR-TEN steel.",
+        "funFact": "Chicago's Cloud Gate is built from 168 stainless steel plates welded together and polished so smoothly that no seams are visible.",
+        "articleTitle": "Steel",
+        "articleUrl": "https://en.wikipedia.org/wiki/Steel",
+        "videoTitle": "How Cloud Gate (The Bean) Was Built From Stainless Steel",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "Anish Kapoor Cloud Gate Jeff Koons stainless steel sculpture"
+      }
+    },
+    {
+      "id": "msnct26-p22-t12",
+      "category": "Classical Music",
+      "answer": "cello",
+      "acceptable": [
+        "cello",
+        "cellos",
+        "violoncello",
+        "violoncellos",
+        "celli"
+      ],
+      "clues": {
+        "gold": "In an 1886 suite, this instrument plays a gliding 6/4 melody over rippling sixteenth notes from two pianos. A Domenico Montagnana model of this instrument, nicknamed \"Petunia,\" was accidentally left in a New York taxi in 1999.",
+        "silver": "This instrument depicts \"The Swan\" in The Carnival of the Animals.",
+        "bronze": "Pablo Casals plays—for 10 points—what string instrument pitched an octave below the viola and is played by Yo-Yo Ma?"
+      },
+      "explainer": {
+        "summary": "The cello (short for violoncello) is a large, bowed string instrument in the violin family played upright between the musician's knees. Famous for its warm, singing tone—featured in Saint-Saëns's \"The Swan\"—it is championed by virtuosos like Pablo Casals and Yo-Yo Ma.",
+        "funFact": "In 1999, Yo-Yo Ma accidentally left his priceless 1733 \"Petunia\" cello in the trunk of a New York City cab, and police miraculously tracked down the taxi and returned it intact hours later!",
+        "articleTitle": "Cello",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cello",
+        "videoTitle": "Meet the Cello: Instrument Spotlight",
+        "videoChannel": "Philharmonia Orchestra",
+        "videoSearchQuery": "cello instrument The Swan Yo-Yo Ma explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p22-t15",
+      "category": "Visual Arts",
+      "answer": "John Singleton Copley",
+      "acceptable": [
+        "John Singleton Copley",
+        "Copley",
+        "John Copley"
+      ],
+      "clues": {
+        "gold": "This artist included the now-destroyed Armada Tapestries in the background of a painting of robed men gathering around the collapsed Earl of Chatham.",
+        "silver": "This artist depicted Morro Castle in the background of a painting made soon after he left America, in which a cabin boy reaches up to a group of men in a boat, one of whom is harpooning the title predator.",
+        "bronze": "For 10 points—name this painter of Watson and the Shark."
+      },
+      "explainer": {
+        "summary": "John Singleton Copley was the foremost portrait painter of colonial America before moving to London in 1774. In England he created dramatic history paintings like Watson and the Shark, showing the true story of a boy rescued from a shark attack in Havana harbor.",
+        "funFact": "Copley painted a famous portrait of Paul Revere holding a silver teapot, and Boston's Copley Square is named in his honor.",
+        "articleTitle": "John Singleton Copley",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Singleton_Copley",
+        "videoTitle": "Copley's Watson and the Shark Explained",
+        "videoChannel": "Smarthistory",
+        "videoSearchQuery": "John Singleton Copley Watson and the Shark art history"
+      }
+    },
+    {
+      "id": "msnct26-p23-t11",
+      "category": "Classical Music",
+      "answer": "Franz Schubert",
+      "acceptable": [
+        "Franz Schubert",
+        "Schubert",
+        "Franz Peter Schubert"
+      ],
+      "clues": {
+        "gold": "In a song by this composer, staccato piano chords represent a frozen river, into which the singer carves his beloved's name. Another song by this composer uses a droning open fifth to mimic a street musician playing a hurdy-gurdy.",
+        "silver": "This composer set poems by Wilhelm Müller in his song cycles Die schöne Müllerin and Winterreise.",
+        "bronze": "For 10 points, what Austrian composer wrote hundreds of lieder, including \"Erlkönig\"?"
+      },
+      "explainer": {
+        "summary": "Franz Schubert was an Austrian composer of the late Classical and early Romantic eras who wrote over 600 German art songs (lieder), including \"Erlkönig\" and the song cycles Die schöne Müllerin and Winterreise.",
+        "funFact": "Schubert composed the dramatic galloping song \"Erlkönig\" when he was only 18 years old, and he lived to be just 31 while producing more than 1,500 works.",
+        "articleTitle": "Franz Schubert",
+        "articleUrl": "https://en.wikipedia.org/wiki/Franz_Schubert",
+        "videoTitle": "Franz Schubert Erlkonig Explained",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Franz Schubert Erlkonig lieder classical music explained"
+      }
+    },
+    {
+      "id": "msnct26-p23-t20",
+      "category": "Visual Arts",
+      "answer": "The Garden of Earthly Delights",
+      "acceptable": [
+        "The Garden of Earthly Delights",
+        "Garden of Earthly Delights",
+        "De tuin der lusten"
+      ],
+      "clues": {
+        "gold": "On the exterior of this painting, the text \"ipse dixit et facta sunt\" appears above a transparent sphere. A figure in this painting peering over his shoulder is often dubbed \"Tree-Man\" and possesses a pale, hollow torso.",
+        "silver": "A giant knife blade is lodged between human ears in the rightmost panel of this painting.",
+        "bronze": "Bizarre creatures populate a hellish landscape in much of—for 10 points—what triptych painting by Hieronymus Bosch?"
+      },
+      "explainer": {
+        "summary": "The Garden of Earthly Delights is a famous early-1500s three-panel oil painting (triptych) by Dutch artist Hieronymus Bosch. Its panels move from the Garden of Eden on the left, to a crowded fantasy world in the center, to a surreal vision of Hell on the right.",
+        "funFact": "The rightmost panel even includes sheet music painted across a figure's body—and musicians in modern times actually transcribed and played the 500-year-old tune!",
+        "articleTitle": "The Garden of Earthly Delights",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+        "videoTitle": "Decoding Hieronymus Bosch's The Garden of Earthly Delights",
+        "videoChannel": "SmartHistory",
+        "videoSearchQuery": "Hieronymus Bosch Garden of Earthly Delights art history explained"
+      }
+    },
+    {
+      "id": "msnct26-pe-t01",
+      "category": "Visual Arts",
+      "answer": "Ansel Adams",
+      "acceptable": [
+        "Adams",
+        "Ansel Easton Adams"
+      ],
+      "clues": {
+        "gold": "This man and Fred Archer identified a scale of eleven grayscale \"tones\" in the \"zone system.\"",
+        "silver": "Images captured by this man include Clearing Winter Storm and Monolith, the latter of which depicts \"the face of Half Dome.\"",
+        "bronze": "For 10 points—what artist captured black-and-white photos of Yosemite National Park?"
+      },
+      "explainer": {
+        "summary": "Ansel Adams (1902–1984) was an American landscape photographer and environmentalist renowned for his crisp black-and-white photographs of the American West, especially Yosemite National Park. With Fred Archer, he co-developed the Zone System to control exposure and tonal contrast in darkroom printing.",
+        "funFact": "Adams originally trained to be a concert pianist and only pursued photography full-time after a childhood trip to Yosemite with a Kodak Brownie camera inspired him.",
+        "articleTitle": "Ansel Adams — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ansel_Adams",
+        "videoTitle": "Ansel Adams and the Art of Landscape Photography",
+        "videoChannel": "Educational Art History",
+        "videoSearchQuery": "Ansel Adams Yosemite black and white photography zone system for students"
+      }
+    },
+    {
+      "id": "msnct26-xe-t07",
+      "category": "Visual Arts",
+      "answer": "Homer",
+      "acceptable": [
+        "Homeros",
+        "Hómeros",
+        "The Apotheosis of Homer",
+        "Apotheosis of Homer",
+        "L'apothéose d'Homère",
+        "Homère déifié",
+        "Aristotle Contemplating a Bust of Homer",
+        "Aristotle with a Bust of Homer",
+        "Aristoteles bij de buste van Homerus"
+      ],
+      "clues": {
+        "gold": "Victory places a crown on this enthroned figure in a Jean-Auguste-Dominique Ingres painting of his “apotheosis.”",
+        "silver": "A pensive philosopher rests his hand on a sculpture of this figure in a Rembrandt painting titled for Aristotle “contemplating a bust of” him.",
+        "bronze": "Peter Paul Rubens’s Achilles Killing Hector was inspired by the work of, for 10 points, what ancient Greek poet of the Iliad?"
+      },
+      "explainer": {
+        "summary": "Homer is the legendary ancient Greek poet credited with composing the epic poems the Iliad and the Odyssey. His stories of the Trojan War and his iconic image as a blind bard inspired centuries of famous Western paintings by masters like Rembrandt, Rubens, and Ingres.",
+        "funFact": "Rembrandt’s painting Aristotle with a Bust of Homer broke auction records in 1961 when the Metropolitan Museum of Art bought it for $2.3 million—the highest price ever paid for a painting at the time.",
+        "articleTitle": "Homer",
+        "articleUrl": "https://en.wikipedia.org/wiki/Homer",
+        "videoTitle": "Who Was Homer? And How He Inspired Art and Literature",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Homer Iliad Odyssey Rembrandt Aristotle bust of Homer explained"
+      }
+    }
+  ]
+}

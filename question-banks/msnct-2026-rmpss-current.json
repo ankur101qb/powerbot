@@ -1,0 +1,3213 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "msnct-2026-rmpss-current",
+  "title": "2026 MSNCT Complete — RMPSS & Current Events",
+  "description": "Pyramidal religion, mythology, philosophy, social science, current events, and pop culture tossups from all 24 packets plus Prelims and Playoffs Extra Questions of the 2026 NAQT Middle School National Championship Tournament.",
+  "author": "Coach",
+  "subject": {
+    "id": "rmpss-current",
+    "name": "RMPSS & Current Events",
+    "shortName": "RMPSS",
+    "categories": [
+      "Mythology & Religion",
+      "Philosophy",
+      "Social Science",
+      "Current Events"
+    ]
+  },
+  "questions": [
+    {
+      "id": "msnct26-p1-t02",
+      "category": "Current Events",
+      "answer": "Sudan",
+      "acceptable": [
+        "Republic of the Sudan",
+        "the Sudan",
+        "Jumhuryat as-Sudan"
+      ],
+      "clues": {
+        "gold": "Paramilitary forces in this African country have been blamed for deadly attacks on its western Zamzam refugee camp during an ongoing civil war.",
+        "silver": "This country's city of El Fasher was besieged for over two years by the Rapid Support Forces, and its western region of Darfur has faced a severe humanitarian crisis.",
+        "bronze": "For 10 points, name this northeastern African country located south of Egypt whose capital is Khartoum."
+      },
+      "explainer": {
+        "summary": "Sudan is a large northeastern African nation along the Nile River whose capital is Khartoum, where the Blue Nile and White Nile meet; since 2023 it has been engulfed in a major conflict involving the Rapid Support Forces.",
+        "funFact": "Ancient Nubian kingdoms in what is now Sudan actually built more pyramids than Egypt—over 200 steep-sided pyramids still stand near Meroë.",
+        "articleTitle": "Sudan — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sudan",
+        "videoTitle": "Geography and History of Sudan",
+        "videoChannel": "Educational World News",
+        "videoSearchQuery": "Sudan geography Khartoum Darfur explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t03",
+      "category": "Current Events",
+      "answer": "Monopoly",
+      "acceptable": [
+        "Monopoly game",
+        "Mr. Monopoly",
+        "Monopoly Man"
+      ],
+      "clues": {
+        "gold": "In 2023 the makers of this classic tabletop game retired its unpopular 'T-Rex' playing token.",
+        "silver": "Its mustachioed mascot was originally named Rich Uncle Pennybags, and spaces around its board are named after real streets in Atlantic City, New Jersey.",
+        "bronze": "For 10 points, name this famous board game in which players buy and trade properties such as Park Place and Boardwalk."
+      },
+      "explainer": {
+        "summary": "Monopoly is one of the world's best-known board games, modeled on Elizabeth Magie's earlier 'The Landlord's Game' and popularized in the 1930s using street names from Atlantic City.",
+        "funFact": "Many people imagine the Monopoly mascot wearing a monocle, even though he has never actually worn one—a classic example of the 'Mandela effect.'",
+        "articleTitle": "Monopoly (game) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "videoTitle": "The Surprising History of Monopoly",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "history of Monopoly board game Elizabeth Magie for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t08",
+      "category": "Current Events",
+      "answer": "black",
+      "acceptable": [
+        "All Blacks",
+        "Black Sea",
+        "Black Panther",
+        "the color black"
+      ],
+      "clues": {
+        "gold": "The national rugby union team of New Zealand is named for this color, and a double-headed eagle of this color appears over a red background on the Albanian flag.",
+        "silver": "The Crimean Peninsula juts into a major sea between Eastern Europe and Western Asia named for this color.",
+        "bronze": "For 10 points, name this color that precedes 'Panther' in the superhero title of Wakanda's king in Marvel comics and films."
+      },
+      "explainer": {
+        "summary": "This 'common link' question connects New Zealand's All Blacks rugby team, Albania's eagle emblem, the Black Sea, and Marvel's Black Panther through the color black.",
+        "funFact": "The Black Sea likely got its name from ancient sailors who found its stormy winter waters dark and treacherous—or from ancient directional color naming where 'black' meant north.",
+        "videoTitle": "How Seas and Flags Got Their Colors and Names",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "why is the Black Sea called the Black Sea for students"
+      }
+    },
+    {
+      "id": "msnct26-p1-t20",
+      "category": "Mythology & Religion",
+      "answer": "women",
+      "acceptable": [
+        "woman",
+        "females",
+        "female",
+        "adult females",
+        "ladies"
+      ],
+      "clues": {
+        "gold": "A passage in 1 Corinthians 14 states that it is 'disgraceful' for these people to speak in church.",
+        "silver": "In 1851 the Congregational Church began the mainstream Protestant ordination of these people, who historians estimate made up about sixty percent of second-century Christians.",
+        "bronze": "For 10 points, name this group of people whose notable biblical figures include Priscilla and Mary Magdalene."
+      },
+      "explainer": {
+        "summary": "Women played vital roles as patrons, house-church leaders, and followers in early Christianity—including Priscilla and Mary Magdalene—and began gaining mainstream Protestant ordination in the United States in the 1850s.",
+        "funFact": "Antoinette Brown Blackwell became the first woman ordained as a mainstream Protestant minister in the United States in 1853 in a Congregational church in New York.",
+        "articleTitle": "Women in Christianity — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Women_in_Christianity",
+        "videoTitle": "History of Women in Early Christianity",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "role of women in early Christianity Mary Magdalene Priscilla"
+      }
+    },
+    {
+      "id": "msnct26-p1-t21",
+      "category": "Current Events",
+      "answer": "New Orleans",
+      "acceptable": [
+        "New Orleans, Louisiana",
+        "New Orleans LA",
+        "NOLA"
+      ],
+      "clues": {
+        "gold": "In 2026, sheriff Susan Hutson of this U.S. city was indicted over her handling of a May 2025 prison break.",
+        "silver": "In 2026, Helena Moreno became mayor of this city, succeeding former mayor LaToya Cantrell.",
+        "bronze": "For 10 points, name this Louisiana city famous for jazz and Mardi Gras that hosts the Sugar Bowl in its Superdome."
+      },
+      "explainer": {
+        "summary": "New Orleans is Louisiana's largest city, located near the mouth of the Mississippi River, famous for its French and Creole heritage, jazz music, Mardi Gras, and the Caesars Superdome.",
+        "funFact": "Because much of New Orleans lies below sea level in a bowl-shaped basin, the city relies on massive levees and giant pumping stations to stay dry.",
+        "articleTitle": "New Orleans — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/New_Orleans",
+        "videoTitle": "Geography and Culture of New Orleans",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "New Orleans geography history Mississippi River for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t13",
+      "category": "Current Events",
+      "answer": "Caitlin Clark",
+      "acceptable": [
+        "Clark",
+        "Caitlin Elizabeth Clark"
+      ],
+      "clues": {
+        "gold": "In 2025 this athlete introduced signature shoes called \"The Bellas\" and \"Cookie Monster.\"",
+        "silver": "This athlete, who is the all-time leading scorer in NCAA Division I history, was named Rookie of the Year after the 2024 WNBA season.",
+        "bronze": "For 10 points, what former Iowa basketball star plays point guard for the Indiana Fever?"
+      },
+      "explainer": {
+        "summary": "Caitlin Clark broke the all-time NCAA Division I scoring record at the University of Iowa before being drafted first overall by the Indiana Fever and winning the 2024 WNBA Rookie of the Year award.",
+        "funFact": "Her long-range three-point shooting and passing helped shatter television viewership and attendance records across both college and WNBA basketball.",
+        "articleTitle": "Caitlin Clark",
+        "articleUrl": "https://en.wikipedia.org/wiki/Caitlin_Clark",
+        "videoTitle": "Caitlin Clark's Historic Rise in Basketball",
+        "videoChannel": "ESPN",
+        "videoSearchQuery": "Caitlin Clark Iowa Indiana Fever WNBA biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t17",
+      "category": "Mythology & Religion",
+      "answer": "Oedipus",
+      "acceptable": [
+        "Oedipus Rex",
+        "Oedipus the King"
+      ],
+      "clues": {
+        "gold": "In exile, this figure fled to Colonus with his daughter as his guide.",
+        "silver": "This man killed Laius at a crossroads, and later blinded himself upon learning that Laius was his father.",
+        "bronze": "For 10 points, what Greek mythological figure answered \"man\" to the Sphinx's riddle and unknowingly married his mother?"
+      },
+      "explainer": {
+        "summary": "In Greek mythology and Sophocles's tragedies, Oedipus was a king of Thebes who solved the Sphinx's riddle but tragically fulfilled a prophecy by unknowingly killing his father Laius and marrying his mother Jocasta.",
+        "funFact": "The name Oedipus means \"swollen foot\" in ancient Greek, referring to the injury he suffered as a baby when he was abandoned on a mountainside.",
+        "articleTitle": "Oedipus",
+        "articleUrl": "https://en.wikipedia.org/wiki/Oedipus",
+        "videoTitle": "The Myth of Oedipus",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Oedipus and the Sphinx Greek mythology explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p02-t21",
+      "category": "Current Events",
+      "answer": "Golden",
+      "acceptable": [
+        "Golden"
+      ],
+      "clues": {
+        "gold": "This song and \"I Lied to You\" were the only nominees performed at a 2026 award ceremony.",
+        "silver": "This song's lyric \"waited so long to break these walls down\" was sung by Ejae.",
+        "bronze": "For 10 points, what song by Huntr/x from the movie KPop Demon Hunters features the line \"you know together we're glowing\"?"
+      },
+      "explainer": {
+        "summary": "\"Golden\" is the breakout song performed by the fictional girl group Huntr/x (featuring vocalist Ejae) in the animated musical action movie KPop Demon Hunters, earning major award recognition in 2026.",
+        "funFact": "In the movie, the members of Huntr/x balance life as chart-topping K-pop idols with secretly using their music to protect fans from supernatural demons.",
+        "videoTitle": "Huntr/x - Golden (From KPop Demon Hunters)",
+        "videoChannel": "Netflix",
+        "videoSearchQuery": "Golden Huntr/x KPop Demon Hunters Ejae song"
+      }
+    },
+    {
+      "id": "msnct26-p03-t02",
+      "category": "Current Events",
+      "answer": "IKEA",
+      "acceptable": [
+        "IKEA",
+        "IKEA effect"
+      ],
+      "clues": {
+        "gold": "An \"effect\" named for this company is a form of cognitive bias in which people put a higher value on products on which they work.",
+        "silver": "Kallax is a popular product sold by this company, which is the world's largest buyer of wood.",
+        "bronze": "The Billy bookcase is made by—for 10 points—what Swedish furniture chain?"
+      },
+      "explainer": {
+        "summary": "IKEA is a Swedish multinational furniture retailer famous for affordable, ready-to-assemble designs like the Billy bookcase and Kallax shelving unit. Psychologists coined the \"IKEA effect\" to describe how people value items more when they build them themselves.",
+        "funFact": "The name IKEA is an acronym formed from founder Ingvar Kamprad's initials, his family farm Elmtaryd, and his hometown Agunnaryd.",
+        "articleTitle": "IKEA",
+        "articleUrl": "https://en.wikipedia.org/wiki/IKEA",
+        "videoTitle": "How IKEA Took Over the World",
+        "videoChannel": "CNBC",
+        "videoSearchQuery": "how IKEA works Swedish furniture company history"
+      }
+    },
+    {
+      "id": "msnct26-p03-t03",
+      "category": "Current Events",
+      "answer": "Phineas and Ferb",
+      "acceptable": [
+        "Phineas and Ferb",
+        "Phineas and Ferb the Movie: Candace Against the Universe"
+      ],
+      "clues": {
+        "gold": "A 2020 film based on this TV show depicts the planet Feebla-Oot, where a \"Chicken-Replace-inator\" is used by Vanessa and her father Heinz.",
+        "silver": "This show's theme song describes \"104 days of summer vacation.\"",
+        "bronze": "For 10 points—in what Disney cartoon does Candace try to \"bust\" the inventive title stepbrothers?"
+      },
+      "explainer": {
+        "summary": "Phineas and Ferb is an animated Disney Channel series about two inventive stepbrothers who build elaborate backyard projects during summer vacation while their older sister Candace tries to expose them to their mom.",
+        "funFact": "Each episode also follows their pet platypus, Perry, who leads a secret double life as Agent P foiling the schemes of Dr. Heinz Doofenshmirtz.",
+        "articleTitle": "Phineas and Ferb",
+        "articleUrl": "https://en.wikipedia.org/wiki/Phineas_and_Ferb",
+        "videoTitle": "Phineas and Ferb Theme Song",
+        "videoChannel": "Disney Channel",
+        "videoSearchQuery": "Phineas and Ferb Disney cartoon history facts"
+      }
+    },
+    {
+      "id": "msnct26-p03-t09",
+      "category": "Current Events",
+      "answer": "Home Alone",
+      "acceptable": [
+        "Home Alone"
+      ],
+      "clues": {
+        "gold": "In this film, cousin Fuller is known to wet the bed.",
+        "silver": "A polka band gives a lift to a stranded woman in this film, whose young protagonist fears his neighbor, Old Man Marley.",
+        "bronze": "Harry and Marv are first foiled by booby traps in—for 10 points—what 1990 film in which Kevin is left behind at Christmas?"
+      },
+      "explainer": {
+        "summary": "Home Alone is a 1990 holiday comedy written by John Hughes and directed by Chris Columbus. It stars Macaulay Culkin as eight-year-old Kevin McCallister, who defends his family's Chicago home from two clumsy burglars after being accidentally left behind on a Christmas trip to Paris.",
+        "funFact": "Home Alone held the Guinness World Record as the highest-grossing live-action comedy film of all time for more than twenty years.",
+        "articleTitle": "Home Alone",
+        "articleUrl": "https://en.wikipedia.org/wiki/Home_Alone",
+        "videoTitle": "The Science of Home Alone Traps",
+        "videoChannel": "Vsauce3",
+        "videoSearchQuery": "Home Alone 1990 movie facts trivia"
+      }
+    },
+    {
+      "id": "msnct26-p03-t10",
+      "category": "Mythology & Religion",
+      "answer": "Psalms",
+      "acceptable": [
+        "Psalms",
+        "Book of Psalms",
+        "Psalm"
+      ],
+      "clues": {
+        "gold": "A chapter of this biblical book contains 22 sections, one for each letter of the Hebrew alphabet.",
+        "silver": "The 23rd chapter of this book begins by stating \"The Lord is my shepherd; I shall not want.\"",
+        "bronze": "For 10 points—the book of the Bible with the most chapters is what collection of Old Testament songs?"
+      },
+      "explainer": {
+        "summary": "The Book of Psalms is a collection of 150 sacred songs, hymns, and prayers in the Hebrew Bible and Christian Old Testament, many traditionally attributed to King David.",
+        "funFact": "Psalm 119 is the longest chapter in the Bible, containing 176 verses arranged as an acrostic covering all 22 letters of the Hebrew alphabet.",
+        "articleTitle": "Psalms",
+        "articleUrl": "https://en.wikipedia.org/wiki/Psalms",
+        "videoTitle": "Overview: Psalms",
+        "videoChannel": "BibleProject",
+        "videoSearchQuery": "Book of Psalms overview explained"
+      }
+    },
+    {
+      "id": "msnct26-p03-t17",
+      "category": "Mythology & Religion",
+      "answer": "Venus",
+      "acceptable": [
+        "Venus",
+        "Venus figurines",
+        "Venus of Willendorf",
+        "Venus de Milo"
+      ],
+      "clues": {
+        "gold": "This Roman deity's name was given to Paleolithic figurines found at Hohle Fels and Willendorf.",
+        "silver": "A statue of this Roman deity discovered in 1820 is attributed to Alexandros of Antioch and is missing its arms.",
+        "bronze": "A statue from Milos depicts—for 10 points—what Roman goddess of love?"
+      },
+      "explainer": {
+        "summary": "Venus is the Roman goddess of love and beauty, corresponding to the Greek goddess Aphrodite. Her name is associated with prehistoric \"Venus figurines\" like the Venus of Willendorf and the famous armless marble sculpture known as the Venus de Milo.",
+        "funFact": "Discovered on the Greek island of Milos in 1820, the Venus de Milo is now one of the most visited masterpieces in the Louvre Museum in Paris.",
+        "articleTitle": "Venus (mythology)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Venus_(mythology)",
+        "videoTitle": "The Mystery of the Venus de Milo",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Venus Roman goddess of love Venus de Milo Venus of Willendorf"
+      }
+    },
+    {
+      "id": "msnct26-p03-t22",
+      "category": "Current Events",
+      "answer": "Conversion therapy",
+      "acceptable": [
+        "conversion therapy",
+        "gay conversion therapy",
+        "LGBT conversion therapy",
+        "LGBTQ conversion therapy"
+      ],
+      "clues": {
+        "gold": "In a 2026 dissent concerning this practice, Ketanji Brown Jackson argued that states can regulate speech uttered as part of \"medical treatment.\"",
+        "silver": "Chiles v. Salazar struck down a ban on this practice passed by Colorado.",
+        "bronze": "For 10 points—what practice aims to change someone's sexual orientation?"
+      },
+      "explainer": {
+        "summary": "Conversion therapy refers to discredited efforts to change a person's sexual orientation or gender identity. In 2026, the U.S. Supreme Court addressed state bans on licensed counselors performing the practice in the First Amendment case Chiles v. Salazar.",
+        "funFact": "Major medical and psychological organizations—including the American Psychological Association and American Medical Association—oppose conversion therapy as ineffective and harmful.",
+        "articleTitle": "Conversion therapy",
+        "articleUrl": "https://en.wikipedia.org/wiki/Conversion_therapy",
+        "videoTitle": "Chiles v. Salazar Supreme Court Case Explained",
+        "videoChannel": "PBS NewsHour",
+        "videoSearchQuery": "Chiles v Salazar Supreme Court conversion therapy explained"
+      }
+    },
+    {
+      "id": "msnct26-p04-t05",
+      "category": "Mythology & Religion",
+      "answer": "Demeter",
+      "acceptable": [
+        "Demeter"
+      ],
+      "clues": {
+        "gold": "This deity tutored the prince Triptolemus, who rides a chariot led by serpents.",
+        "silver": "This goddess disguised herself as the old woman Doso and caused a famine while searching for her daughter, who had been abducted by Hades.",
+        "bronze": "For 10 points, what mother of Persephone was the Greek goddess of agriculture?"
+      },
+      "explainer": {
+        "summary": "Demeter was the ancient Greek Olympian goddess of agriculture, grain, and the harvest. In myth, her grief over Hades abducting her daughter Persephone to the underworld caused the earth to become barren, explaining the changing seasons.",
+        "funFact": "Demeter's Roman counterpart is Ceres, whose name gave us the English word \"cereal\" as well as the name of the largest object in the asteroid belt.",
+        "articleTitle": "Demeter",
+        "articleUrl": "https://en.wikipedia.org/wiki/Demeter",
+        "videoTitle": "The Myth of Demeter and Persephone",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Demeter and Persephone Greek mythology explained"
+      }
+    },
+    {
+      "id": "msnct26-p04-t07",
+      "category": "Social Science",
+      "answer": "unemployment rate",
+      "acceptable": [
+        "unemployment rate",
+        "unemployment",
+        "jobless rate",
+        "non-accelerating inflation rate of unemployment"
+      ],
+      "clues": {
+        "gold": "A theoretical level of this statistic proposed by Franco Modigliani is called the NAIRU.",
+        "silver": "An inverse relationship between this statistic and inflation is plotted on the Phillips curve.",
+        "bronze": "For 10 points, what economic statistic measures the number of people who are seeking but have not found work?"
+      },
+      "explainer": {
+        "summary": "The unemployment rate is a key economic indicator measuring the percentage of the labor force that is actively looking for a job but currently out of work. Economists study its link to inflation using concepts like the Phillips curve and NAIRU.",
+        "funFact": "People who are retired, full-time students, or not actively looking for work are not counted in the official unemployment rate.",
+        "articleTitle": "Unemployment",
+        "articleUrl": "https://en.wikipedia.org/wiki/Unemployment",
+        "videoTitle": "Unemployment Explained",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "unemployment rate Phillips curve economics for students"
+      }
+    },
+    {
+      "id": "msnct26-p04-t08",
+      "category": "Current Events",
+      "answer": "Wii",
+      "acceptable": [
+        "Wii",
+        "Nintendo Wii"
+      ],
+      "clues": {
+        "gold": "Games exclusive to this console introduced the recurring setting of Wuhu Island.",
+        "silver": "This console, the first to have a \"Virtual Console,\" came bundled with a game in which the Nunchuk attachment was used to play boxing.",
+        "bronze": "For 10 points, what 2006 Nintendo console featured a remote-like motion controller?"
+      },
+      "explainer": {
+        "summary": "The Wii is a home video game console released by Nintendo in 2006 that popularized motion-controlled gaming with its handheld Wii Remote and Nunchuk attachment. Bundled with Wii Sports in most regions, it became one of the best-selling game consoles of all time.",
+        "funFact": "Before its official name was announced, Nintendo developed the Wii under the code name \"Revolution.\"",
+        "articleTitle": "Wii",
+        "articleUrl": "https://en.wikipedia.org/wiki/Wii",
+        "videoTitle": "How the Nintendo Wii Changed Gaming",
+        "videoChannel": "Gaming Historian",
+        "videoSearchQuery": "history of the Nintendo Wii motion controls"
+      }
+    },
+    {
+      "id": "msnct26-p04-t11",
+      "category": "Current Events",
+      "answer": "Hamilton",
+      "acceptable": [
+        "Hamilton",
+        "Hamilton: An American Musical"
+      ],
+      "clues": {
+        "gold": "A man in this musical laments, \"I imagine death so much it feels more like a memory.\"",
+        "silver": "The charity \"Immigrants: We Get the Job Done\" took its name from a song in this musical that revisits the lyric \"I am not throwing away my shot.\"",
+        "bronze": "\"Yorktown\" is a song in—for 10 points—what Lin-Manuel Miranda musical?"
+      },
+      "explainer": {
+        "summary": "Hamilton is a hit Broadway musical written by Lin-Manuel Miranda that tells the life story of American Founding Father Alexander Hamilton through hip-hop, R&B, and show tunes. Inspired by Ron Chernow's biography, it won 11 Tony Awards and the 2016 Pulitzer Prize for Drama.",
+        "funFact": "Hamilton packs over 20,000 words into its score—so fast that if it were sung at the pace of a typical Broadway musical, the show would last four to six hours.",
+        "articleTitle": "Hamilton (musical)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+        "videoTitle": "How Lin-Manuel Miranda Wrote Hamilton",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Hamilton musical Lin-Manuel Miranda explained"
+      }
+    },
+    {
+      "id": "msnct26-p04-t13",
+      "category": "Current Events",
+      "answer": "Jerusalem",
+      "acceptable": [
+        "Jerusalem",
+        "Yerushalayim",
+        "al-Quds"
+      ],
+      "clues": {
+        "gold": "In April 2026 a man in this city attacked a French nun and archaeologist near a historical site called the Cenacle.",
+        "silver": "This city's Church of All Nations is on the Mount of Olives, while its \"Latin Patriarchate\" is based at the Church of the Holy Sepulchre.",
+        "bronze": "For 10 points, name this holy city in Israel."
+      },
+      "explainer": {
+        "summary": "Jerusalem is an ancient Middle Eastern city sacred to Judaism, Christianity, and Islam, home to landmarks such as the Western Wall, the Church of the Holy Sepulchre, and the Dome of the Rock. Its Old City and surrounding Mount of Olives contain thousands of years of religious and archaeological history.",
+        "funFact": "Jerusalem's Old City is surrounded by stone walls built in the 1500s by Ottoman Sultan Suleiman the Magnificent and is divided into four historic quarters.",
+        "articleTitle": "Jerusalem",
+        "articleUrl": "https://en.wikipedia.org/wiki/Jerusalem",
+        "videoTitle": "History of Jerusalem Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Jerusalem history and holy sites explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p04-t20",
+      "category": "Current Events",
+      "answer": "aluminum",
+      "acceptable": [
+        "aluminum",
+        "aluminium",
+        "Al",
+        "aluminum foil",
+        "aluminum foils"
+      ],
+      "clues": {
+        "gold": "In March 2026 the world's largest smelter for this metal in Bahrain cut capacity in response to the Iran War.",
+        "silver": "Guinea's Boke and Australia's Weipa are the largest mines of this metal's precursor, bauxite.",
+        "bronze": "Chinalco and Alcoa are major sellers of—for 10 points—what metal used in food-wrap \"foils\"?"
+      },
+      "explainer": {
+        "summary": "Aluminum is a lightweight, silvery metal refined from bauxite ore and widely used in airplanes, beverage cans, and kitchen foil. Refining it requires huge amounts of electricity, making global smelters like Bahrain's Alba sensitive to regional energy and conflict disruptions.",
+        "funFact": "Before modern refining was invented in the 1880s, aluminum was rarer and more expensive than gold—the capstone of the Washington Monument was made of aluminum as a show of prestige.",
+        "articleTitle": "Aluminium",
+        "articleUrl": "https://en.wikipedia.org/wiki/Aluminium",
+        "videoTitle": "How Aluminum Is Made from Bauxite",
+        "videoChannel": "SciShow",
+        "videoSearchQuery": "how aluminum is made from bauxite ore explained"
+      }
+    },
+    {
+      "id": "msnct26-p05-t01",
+      "category": "Current Events",
+      "answer": "pennies",
+      "acceptable": [
+        "penny",
+        "one-cent coin",
+        "one-cent coins",
+        "one cent coin",
+        "one cent coins"
+      ],
+      "clues": {
+        "gold": "Some of these objects produced in 2025 were given a privy mark of an omega.",
+        "silver": "After 238 years, the last of these objects was produced in Philadelphia in November 2025 because their production cost was four times their value.",
+        "bronze": "For 10 points, what one-cent coins has the U.S. Mint stopped producing?"
+      },
+      "explainer": {
+        "summary": "The United States penny, officially the one-cent coin, had been struck since the 1790s before the U.S. Mint ended its production in November 2025 because each coin cost roughly four cents to make and distribute.",
+        "funFact": "Since 1982, U.S. pennies have actually been 97.5% zinc coated with just a thin 2.5% copper plating, yet rising metal and manufacturing costs still pushed their cost well above one cent.",
+        "articleTitle": "Penny (United States coin) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Penny_(United_States_coin)",
+        "videoTitle": "Why the U.S. Mint Stopped Making Pennies",
+        "videoChannel": "Educational Current Events",
+        "videoSearchQuery": "why did the US stop making pennies U.S. Mint explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t05",
+      "category": "Mythology & Religion",
+      "answer": "jötunns",
+      "acceptable": [
+        "jotunns",
+        "jötuns",
+        "jotuns",
+        "jötnar",
+        "jotnar",
+        "giants",
+        "giant",
+        "fire giants",
+        "giantesses",
+        "giantess"
+      ],
+      "clues": {
+        "gold": "Two of these creatures have their spines snapped when they try to smash a seated god's chair up against the ceiling.",
+        "silver": "One of these beings who wields a fiery sword is named Surtr and dwells in Muspelheim.",
+        "bronze": "For 10 points, what beings from Norse mythology are often very strong and are frequently defeated by Thor?"
+      },
+      "explainer": {
+        "summary": "In Norse mythology, jötunns (often translated as giants) are powerful supernatural beings who dwell primarily in Jötunheimr and Muspelheim and frequently clash with the Aesir gods, especially Thor.",
+        "funFact": "Although jötunns are commonly called 'giants,' they weren't always huge in Old Norse stories—many were human-sized, and several gods, including Odin and Loki, had jötunn ancestry.",
+        "articleTitle": "Jötunn — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/J%C3%B6tunn",
+        "videoTitle": "Giants (Jötnar) in Norse Mythology Explained",
+        "videoChannel": "Educational Mythology",
+        "videoSearchQuery": "Norse mythology giants jotunn Thor Surtr explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t12",
+      "category": "Philosophy",
+      "answer": "Confucius",
+      "acceptable": [
+        "Kongzi",
+        "Kong Qiu",
+        "Zhongni",
+        "Kong Fuzi",
+        "K'ung Fu-tzu",
+        "Kung Fu-tzu"
+      ],
+      "clues": {
+        "gold": "One of the largest temples to this person, which contains the Apricot Platform, was besieged by Red Guards in Qufu in 1966.",
+        "silver": "This man is traditionally credited with editing the Five Classics, such as the I Ching.",
+        "bronze": "For 10 points, name this 6th-century BC philosopher of social relations in China."
+      },
+      "explainer": {
+        "summary": "Confucius (Kongzi) was an ancient Chinese teacher and philosopher whose ideas on ethics, family loyalty (filial piety), and good governance were collected by his followers in the Analects.",
+        "funFact": "The name 'Confucius' is a Latinized version of 'Kong Fuzi' ('Master Kong'), coined by 16th-century European Jesuit missionaries who translated his teachings.",
+        "articleTitle": "Confucius — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Confucius",
+        "videoTitle": "Who Was Confucius?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "who was Confucius Chinese philosophy Analects explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t13",
+      "category": "Social Science",
+      "answer": "credit cards",
+      "acceptable": [
+        "credit card",
+        "debit cards",
+        "debit card",
+        "charge cards",
+        "charge card"
+      ],
+      "clues": {
+        "gold": "Many of these objects use EMV technology to reduce fraud.",
+        "silver": "A three- or four-digit CVV appears on one side of these objects, which may prompt users to verify their registered ZIP code.",
+        "bronze": "For 10 points, what plastic objects with magnetic stripes are issued by Capital One and Discover and used in lieu of cash?"
+      },
+      "explainer": {
+        "summary": "Credit cards are payment cards issued by financial companies that let cardholders borrow funds up to a set limit to pay for goods and services, protected by security features like EMV microchips and CVV codes.",
+        "funFact": "The small metallic square on modern cards is called an EMV chip—named after Europay, Mastercard, and Visa—which creates a unique one-time code for every single purchase to block counterfeiters.",
+        "articleTitle": "Credit card — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Credit_card",
+        "videoTitle": "How Credit Cards and EMV Chips Work",
+        "videoChannel": "Educational Economics",
+        "videoSearchQuery": "how credit cards work EMV chip CVV explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p05-t14",
+      "category": "Current Events",
+      "answer": "Lego",
+      "acceptable": [
+        "Lego Systems",
+        "The Lego Group",
+        "Lego Group",
+        "Legos",
+        "Lego brick",
+        "Lego bricks"
+      ],
+      "clues": {
+        "gold": "This company created the Toa, a heroic group who appears in the Bionicle series.",
+        "silver": "This company, whose name references a phrase meaning \"play well,\" manufactures Duplo toys.",
+        "bronze": "For 10 points, what Danish company makes interlocking plastic construction blocks and created the Ninjago brand?"
+      },
+      "explainer": {
+        "summary": "Founded in Denmark in 1932 by Ole Kirk Christiansen, The Lego Group takes its name from the Danish phrase 'leg godt' ('play well') and produces the world's most popular interlocking plastic building bricks.",
+        "funFact": "Lego bricks are molded to such exact tolerances—within 0.002 millimeters—that a brick made in 1958 still snaps securely onto a brand-new brick made today!",
+        "articleTitle": "Lego — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Lego",
+        "videoTitle": "The History and Engineering of Lego Bricks",
+        "videoChannel": "Educational History",
+        "videoSearchQuery": "history of Lego Denmark play well how Lego bricks are made for kids"
+      }
+    },
+    {
+      "id": "msnct26-p05-t21",
+      "category": "Current Events",
+      "answer": "swimming",
+      "acceptable": [
+        "swimmers",
+        "swimmer"
+      ],
+      "clues": {
+        "gold": "A coach in this sport named Bob Bowman works with Canadian athlete Summer McIntosh.",
+        "silver": "This is the sport of the U.S.'s most decorated female Olympian, who is a specialist in its \"freestyle\" discipline.",
+        "bronze": "For 10 points, what sport's athletes include nine-time Olympic gold medalist Katie Ledecky?"
+      },
+      "explainer": {
+        "summary": "Competitive swimming features four main strokes—freestyle, backstroke, breaststroke, and butterfly—and is one of the premier sports of the Summer Olympics, led by stars like Katie Ledecky and Summer McIntosh.",
+        "funFact": "At the 2024 Paris Olympics, Katie Ledecky reached 14 career Olympic medals (including 9 golds), making her the most decorated American female Olympian in history.",
+        "articleTitle": "Swimming (sport) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Swimming_(sport)",
+        "videoTitle": "Olympic Swimming and Katie Ledecky's Dominance",
+        "videoChannel": "Educational Sports",
+        "videoSearchQuery": "Katie Ledecky Olympic swimming freestyle records explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p06-t01",
+      "category": "Current Events",
+      "answer": "Houston Astros",
+      "acceptable": [
+        "Houston",
+        "Astros"
+      ],
+      "clues": {
+        "gold": "Before the 2025 season, this team moved a nine-time All-Star second baseman to left field.",
+        "silver": "From 2017 to 2023 this team reached the ALCS every year, six times after winning the AL West division.",
+        "bronze": "Yordan Alvarez and José Altuve play on—for 10 points—what MLB team based on the Gulf Coast of Texas?"
+      },
+      "explainer": {
+        "summary": "The Houston Astros are a Major League Baseball team based in Houston, Texas, that has been a dominant force in the American League West with star players like José Altuve and Yordan Alvarez.",
+        "funFact": "Originally called the Colt .45s when they joined MLB in 1962, the team renamed itself the Astros in 1965 to honor Houston's connection to NASA's space program.",
+        "articleTitle": "Houston Astros",
+        "articleUrl": "https://en.wikipedia.org/wiki/Houston_Astros",
+        "videoTitle": "History of the Houston Astros",
+        "videoChannel": "MLB",
+        "videoSearchQuery": "Houston Astros baseball history highlights for kids"
+      }
+    },
+    {
+      "id": "msnct26-p06-t14",
+      "category": "Current Events",
+      "answer": "Gaza Strip",
+      "acceptable": [
+        "Gaza",
+        "Qita Gazzah"
+      ],
+      "clues": {
+        "gold": "In July 2025 shelling in this region killed three people at the Holy Family Church, its only Catholic church.",
+        "silver": "An October ceasefire in this region included the return of hostages seized two years earlier in the October 7 attacks.",
+        "bronze": "Israel targeted Hamas in—for 10 points—what Palestinian territory on the Mediterranean coast?"
+      },
+      "explainer": {
+        "summary": "The Gaza Strip is a narrow, densely populated Palestinian territory along the eastern Mediterranean coast bordering Israel and Egypt, and it has been the center of a major conflict following the October 7, 2023 attacks.",
+        "funFact": "Despite being only about 25 miles long and 4 to 7 miles wide, the Gaza Strip is home to more than two million people.",
+        "articleTitle": "Gaza Strip",
+        "articleUrl": "https://en.wikipedia.org/wiki/Gaza_Strip",
+        "videoTitle": "Geography and History of the Gaza Strip",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Gaza Strip geography and current events overview"
+      }
+    },
+    {
+      "id": "msnct26-p06-t21",
+      "category": "Current Events",
+      "answer": "Bowser",
+      "acceptable": [
+        "Bowser Sr.",
+        "King Bowser",
+        "King Koopa"
+      ],
+      "clues": {
+        "gold": "This adult character threatens to \"burn the skin\" off a man's bones after being told his painting is \"trash.\"",
+        "silver": "In a prison, Lumalee threatens this character, who now exists in a skeletal form.",
+        "bronze": "Jack Black voices—for 10 points—what villain, who joins his son to do evil in The Super Mario Galaxy Movie?"
+      },
+      "explainer": {
+        "summary": "Bowser, King of the Koopas, is the fire-breathing arch-nemesis of Mario in Nintendo's Super Mario franchise and is voiced by actor Jack Black in the animated Super Mario films.",
+        "funFact": "Bowser's famous ballad \"Peaches\" from the 2023 Super Mario Bros. Movie became a surprise Billboard Hot 100 hit for Jack Black.",
+        "videoTitle": "Jack Black Talks Voicing Bowser",
+        "videoChannel": "Illumination",
+        "videoSearchQuery": "Jack Black Bowser Super Mario movie character explained"
+      }
+    },
+    {
+      "id": "msnct26-p06-t22",
+      "category": "Philosophy",
+      "answer": "John Locke",
+      "acceptable": [
+        "Locke"
+      ],
+      "clues": {
+        "gold": "This author excluded atheists in his Letter Concerning Toleration.",
+        "silver": "In a 1689 book, this thinker argued that the power to rule derives from the consent of the governed.",
+        "bronze": "For 10 points, what English philosopher's Second Treatise of Government asserts people have rights to \"life, liberty, and property\"?"
+      },
+      "explainer": {
+        "summary": "John Locke was a 17th-century English Enlightenment philosopher whose Second Treatise of Government argued that all people possess natural rights and that governments require the consent of the governed.",
+        "funFact": "Thomas Jefferson drew heavily on Locke's ideas when writing the U.S. Declaration of Independence, famously echoing \"life, liberty, and property\" as \"life, liberty, and the pursuit of happiness.\"",
+        "articleTitle": "John Locke",
+        "articleUrl": "https://en.wikipedia.org/wiki/John_Locke",
+        "videoTitle": "John Locke and Natural Rights",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "John Locke Second Treatise of Government natural rights for kids"
+      }
+    },
+    {
+      "id": "msnct26-p07-t03",
+      "category": "Social Science",
+      "answer": "Kwanzaa",
+      "acceptable": [
+        "Kwanzaa",
+        "Kwanza"
+      ],
+      "clues": {
+        "gold": "During this occasion, a kinara holds the mishumaa saba, which is an array of candles.",
+        "silver": "This celebration was created in 1966 by a professor at California State Long Beach, Maulana Karenga.",
+        "bronze": "A Swahili phrase names—for 10 points—what winter holiday celebrating African American heritage?"
+      },
+      "explainer": {
+        "summary": "Kwanzaa is a week-long cultural holiday observed from December 26 to January 1 that honors African American heritage, community, and seven core principles (Nguzo Saba). Its name comes from the Swahili phrase \"matunda ya kwanza,\" meaning \"first fruits.\"",
+        "funFact": "Maulana Karenga added an extra \"a\" at the end of the Swahili word \"kwanza\" so that the holiday's name would have seven letters—one for each child participating in the first celebration.",
+        "articleTitle": "Kwanzaa",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kwanzaa",
+        "videoTitle": "What Is Kwanzaa?",
+        "videoChannel": "PBS LearningMedia",
+        "videoSearchQuery": "Kwanzaa history kinara seven principles explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p07-t07",
+      "category": "Current Events",
+      "answer": "Chile",
+      "acceptable": [
+        "Chile",
+        "Republic of Chile",
+        "República de Chile",
+        "Republica de Chile"
+      ],
+      "clues": {
+        "gold": "In 2026 Smiljan Clarke, an architect from this country, won the Pritzker Prize.",
+        "silver": "In December 2025 this country elected a far-right president, the son of a former Nazi officer, who is named José Antonio Kast.",
+        "bronze": "For 10 points, name this Latin American country where President José Antonio Kast was inaugurated in Santiago."
+      },
+      "explainer": {
+        "summary": "Chile is a long, narrow South American nation stretching along the Pacific coast with its capital at Santiago. In December 2025, voters elected José Antonio Kast as president, and in 2026 Chilean architect Smiljan Radić Clarke won the prestigious Pritzker Architecture Prize.",
+        "funFact": "Chile spans more than 2,600 miles from north to south—from the ultra-dry Atacama Desert to the glaciers of Patagonia—yet averages only about 110 miles wide.",
+        "articleTitle": "Chile",
+        "articleUrl": "https://en.wikipedia.org/wiki/Chile",
+        "videoTitle": "Geography and Government of Chile",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Chile geography Santiago current events overview"
+      }
+    },
+    {
+      "id": "msnct26-p07-t11",
+      "category": "Current Events",
+      "answer": "Renée Good",
+      "acceptable": [
+        "Renée Good",
+        "Renee Good",
+        "Good",
+        "Renée Nicole Macklin Good",
+        "Renee Nicole Macklin Good"
+      ],
+      "clues": {
+        "gold": "This person said \"That's fine, dude. I'm not mad at you\" before trying to drive a Honda Pilot forward.",
+        "silver": "The Department of Homeland Security falsely labeled this mother of three as a domestic terrorist after Jonathan Ross killed her.",
+        "bronze": "In 2026 an ICE agent shot—for 10 points—what Minneapolis resident?"
+      },
+      "explainer": {
+        "summary": "Renée Nicole Macklin Good was a Minneapolis resident and mother of three who was fatally shot by an ICE agent in 2026, drawing major national news coverage and public scrutiny over federal law enforcement accountability and official statements.",
+        "videoTitle": "2026 News Review: Minneapolis ICE Shooting Investigation",
+        "videoChannel": "PBS NewsHour",
+        "videoSearchQuery": "Renee Good Minneapolis 2026 ICE shooting news report"
+      }
+    },
+    {
+      "id": "msnct26-p07-t13",
+      "category": "Current Events",
+      "answer": "McCarthy",
+      "acceptable": [
+        "McCarthy",
+        "Melissa McCarthy",
+        "Melissa Ann McCarthy",
+        "Cormac McCarthy",
+        "Charles Joseph McCarthy Jr.",
+        "Joseph McCarthy",
+        "Joseph Raymond McCarthy",
+        "Joe McCarthy"
+      ],
+      "clues": {
+        "gold": "An actress with this last name played Molly on CBS's Mike & Molly.",
+        "silver": "The author of the novel The Road had this last name, as did a U.S. politician who, in 1954, was asked \"Have you no sense of decency, sir?\"",
+        "bronze": "For 10 points, give this surname of fiercely anti-communist Wisconsin senator Joseph."
+      },
+      "explainer": {
+        "summary": "This \"common link\" question connects three famous figures sharing the surname McCarthy: comedy actress Melissa McCarthy, Pulitzer-winning novelist Cormac McCarthy (The Road), and 1950s Wisconsin Senator Joseph McCarthy, whose anti-communist hearings coined the term \"McCarthyism.\"",
+        "funFact": "Army chief counsel Joseph Welch's famous rebuke—\"Have you no sense of decency, sir?\"—during the televised 1954 Army-McCarthy hearings marked the turning point in Senator McCarthy's political downfall.",
+        "videoTitle": "What Was McCarthyism?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Joseph McCarthy McCarthyism Red Scare 1954 explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t15",
+      "category": "Current Events",
+      "answer": "Benson Boone",
+      "acceptable": [
+        "Benson Boone",
+        "Boone",
+        "Benson James Boone"
+      ],
+      "clues": {
+        "gold": "One song by this artist laments how \"you walk up to the table with an order of fries\" but he is \"here for someone else.\"",
+        "silver": "A 2024 hit by this artist begs \"please stay\" and \"don't take\" the title things \"that I've got.\"",
+        "bronze": "For 10 points, what \"Beautiful Things\" singer mentions \"moonbeam ice cream\" in \"Mystical Magical\"?"
+      },
+      "explainer": {
+        "summary": "Benson Boone is an American pop singer-songwriter who rose to global fame with his 2024 smash hit \"Beautiful Things,\" followed by singles like \"Sorry I'm Here for Someone Else\" and \"Mystical Magical.\"",
+        "funFact": "Before signing with Imagine Dragons frontman Dan Reynolds's label, Benson Boone first went viral on TikTok and briefly competed on American Idol before withdrawing to develop his own music.",
+        "articleTitle": "Benson Boone",
+        "articleUrl": "https://en.wikipedia.org/wiki/Benson_Boone",
+        "videoTitle": "How Benson Boone Rose to Pop Stardom",
+        "videoChannel": "Billboard",
+        "videoSearchQuery": "Benson Boone Beautiful Things biography career explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t20",
+      "category": "Mythology & Religion",
+      "answer": "Zoroastrianism",
+      "acceptable": [
+        "Zoroastrianism",
+        "Mazdayasna",
+        "Zoroastrians",
+        "Zoroastrian"
+      ],
+      "clues": {
+        "gold": "Initiated members of this religion wear a cord called the kusti.",
+        "silver": "This religion's priests, called mobeds, continuously tend to a sacred hearth in this religion's fire temples.",
+        "bronze": "India's Parsi community, which worships Ahura Mazda, is part of—for 10 points—what originally Iranian religion?"
+      },
+      "explainer": {
+        "summary": "Zoroastrianism is one of the world's oldest continuously practiced religions, founded in ancient Iran based on the teachings of the prophet Zoroaster. Followers revere the supreme creator Ahura Mazda, emphasize good thoughts, good words, and good deeds, and treat fire as a symbol of purity.",
+        "funFact": "The Parsis of India—whose name means \"Persians\"—descend from Zoroastrians who migrated from Persia to western India over a thousand years ago; rock legend Freddie Mercury was born into a Parsi family.",
+        "articleTitle": "Zoroastrianism",
+        "articleUrl": "https://en.wikipedia.org/wiki/Zoroastrianism",
+        "videoTitle": "Zoroastrianism: The Ancient Persian Religion",
+        "videoChannel": "ReligionForBreakfast",
+        "videoSearchQuery": "Zoroastrianism Ahura Mazda fire temples Parsi explained"
+      }
+    },
+    {
+      "id": "msnct26-p07-t24",
+      "category": "Mythology & Religion",
+      "answer": "Frigga",
+      "acceptable": [
+        "Frigga",
+        "Frigg"
+      ],
+      "clues": {
+        "gold": "This goddess is mocked for her foster child Agnar, who is compared very unfavorably to King Geirrod.",
+        "silver": "Fulla serves this goddess, who makes every object on earth except mistletoe pledge never to harm Baldr, who is this goddess's son.",
+        "bronze": "For 10 points, what Norse goddess of marriage is the wife of Odin?"
+      },
+      "explainer": {
+        "summary": "Frigga (or Frigg) is the queen of Asgard in Norse mythology, associated with marriage, motherhood, and foresight. Wife of Odin and mother of Baldr, she famously tried to protect Baldr from harm by making everything in the world swear an oath—overlooking only mistletoe.",
+        "funFact": "The English weekday name \"Friday\" comes from Old English Frīgedæg—\"Frigg's Day.\"",
+        "articleTitle": "Frigg",
+        "articleUrl": "https://en.wikipedia.org/wiki/Frigg",
+        "videoTitle": "Norse Mythology: Frigg and the Death of Baldr",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Frigga Frigg Norse mythology Odin Baldr mistletoe explained"
+      }
+    },
+    {
+      "id": "msnct26-p08-t02",
+      "category": "Mythology & Religion",
+      "answer": "Vedas",
+      "acceptable": [
+        "Vedas",
+        "Veda",
+        "the Vedas",
+        "Sama Veda"
+      ],
+      "clues": {
+        "gold": "One of these texts contains a set of arcika poems corresponding to a list of gana melodies. Astika considers these texts authoritative.",
+        "silver": "Philosophical components of these texts are known as the Upanishads.",
+        "bronze": "For 10 points, name this set of the four oldest Hindu scriptures, which includes the Rig."
+      },
+      "explainer": {
+        "summary": "The Vedas are the four oldest sacred scriptures of Hinduism, composed in ancient Sanskrit: the Rigveda, Samaveda, Yajurveda, and Atharvaveda. They contain hymns, chants, rituals, and philosophical teachings such as the Upanishads.",
+        "funFact": "For centuries before being written down, the Vedas were preserved with extraordinary accuracy through strict oral memorization and chanting traditions.",
+        "articleTitle": "Vedas - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Vedas",
+        "videoTitle": "The Vedas and Ancient Hinduism Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Vedas four Hindu scriptures Rigveda Upanishads explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p08-t06",
+      "category": "Current Events",
+      "answer": "Mali",
+      "acceptable": [
+        "Mali",
+        "Republic of Mali",
+        "République de Mali"
+      ],
+      "clues": {
+        "gold": "An April 2026 car bombing in this country's town of Kati killed its defense minister Sadio Camara.",
+        "silver": "Fuel blockades in this country have resulted from attacks on oil trucks by the Islamist insurgent group JNIM.",
+        "bronze": "For 10 points, what West African country is named after the 14th-century empire led by Mansa Musa?"
+      },
+      "explainer": {
+        "summary": "Mali is a landlocked country in West Africa governed from Bamako that has faced ongoing political instability and security challenges from insurgent groups in the Sahel region. Historically, it takes its name from the wealthy medieval Mali Empire, whose ruler Mansa Musa made Timbuktu a renowned center of learning.",
+        "funFact": "During his famous 1324 pilgrimage to Mecca, Mansa Musa reportedly gave away so much gold in Cairo that its value dropped for years afterward.",
+        "articleTitle": "Mali - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mali",
+        "videoTitle": "Mali and the Empire of Mansa Musa",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Mali West Africa Mansa Musa geography and history for students"
+      }
+    },
+    {
+      "id": "msnct26-p08-t13",
+      "category": "Current Events",
+      "answer": "Cartoon Network",
+      "acceptable": [
+        "Cartoon Network"
+      ],
+      "clues": {
+        "gold": "A show on HBO Max and this TV channel features YouTuber ProZD as the evil AI Badcomputer.",
+        "silver": "The suffix \"-ito\" was used for a preschool-age programming block on this channel that airs Batwheels.",
+        "bronze": "For 10 points, We Baby Bears and Teen Titans Go! air on what cable channel named for its focus on animation?"
+      },
+      "explainer": {
+        "summary": "Cartoon Network is an American cable television channel launched in 1992 by Turner Broadcasting that is dedicated to animated shows. Over the decades, it has aired hit series ranging from Dexter's Laboratory and Adventure Time to Teen Titans Go! and We Baby Bears.",
+        "funFact": "The very first program broadcast when Cartoon Network launched on October 1, 1992, was the 1946 Looney Tunes short \"The Great Piggy Bank Robbery.\"",
+        "articleTitle": "Cartoon Network - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cartoon_Network",
+        "videoTitle": "The History of Cartoon Network",
+        "videoChannel": "WatchMojo",
+        "videoSearchQuery": "history of Cartoon Network animation shows"
+      }
+    },
+    {
+      "id": "msnct26-p08-t19",
+      "category": "Current Events",
+      "answer": "Final Fantasy",
+      "acceptable": [
+        "Final Fantasy",
+        "Fainaru Fantaji",
+        "Dissidia Final Fantasy",
+        "Final Fantasy VII",
+        "Final Fantasy 7"
+      ],
+      "clues": {
+        "gold": "Characters from this franchise are summoned by Cosmos and Chaos in the 2008 game Dissidia.",
+        "silver": "A 1997 game in this franchise introduced the song \"One-Winged Angel\" as a theme for Sephiroth.",
+        "bronze": "For 10 points, Cloud Strife is the protagonist of the seventh game in what long-running Square Enix JRPG series?"
+      },
+      "explainer": {
+        "summary": "Final Fantasy is a landmark Japanese role-playing game (JRPG) franchise created by Hironobu Sakaguchi and published by Square (now Square Enix) starting in 1987. Each mainline entry tells a new fantasy or sci-fi story, with Final Fantasy VII (1997)—starring Cloud Strife and villain Sephiroth—becoming one of the most influential games of all time.",
+        "funFact": "Despite its name, each numbered Final Fantasy game takes place in its own standalone world, though recurring elements like chocobo birds, moogles, and a character named Cid appear throughout the series.",
+        "articleTitle": "Final Fantasy - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Final_Fantasy",
+        "videoTitle": "The History of Final Fantasy",
+        "videoChannel": "DidYouKnowGaming",
+        "videoSearchQuery": "Final Fantasy video game series history Cloud Strife Sephiroth"
+      }
+    },
+    {
+      "id": "msnct26-p08-t21",
+      "category": "Current Events",
+      "answer": "Bill Cosby",
+      "acceptable": [
+        "Bill Cosby",
+        "William Henry Cosby Jr.",
+        "William Henry Cosby",
+        "Cosby"
+      ],
+      "clues": {
+        "gold": "In 2026 a California jury resolved a case against this man by awarding 59 million dollars to Donna Motsinger, a former waitress.",
+        "silver": "In 2021 Pennsylvania vacated this man's conviction for assaulting Andrea Constand.",
+        "bronze": "For 10 points, over 60 women made abuse allegations against what Black sitcom star?"
+      },
+      "explainer": {
+        "summary": "Bill Cosby was a famous American stand-up comedian and actor who starred in the 1980s hit sitcom The Cosby Show. His legacy was overshadowed by widespread misconduct allegations, a 2018 Pennsylvania criminal conviction later overturned on procedural grounds in 2021, and subsequent civil verdicts against him.",
+        "articleTitle": "Bill Cosby - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bill_Cosby",
+        "videoTitle": "Bill Cosby Legal Cases Overview",
+        "videoChannel": "PBS NewsHour",
+        "videoSearchQuery": "Bill Cosby career and court cases news summary"
+      }
+    },
+    {
+      "id": "msnct26-p09-t08",
+      "category": "Current Events",
+      "answer": "Pride",
+      "acceptable": [
+        "pride",
+        "proud",
+        "swallowing one's pride",
+        "Pride and Prejudice"
+      ],
+      "clues": {
+        "gold": "According to Proverbs 16:18, this emotion \"goeth before destruction.\"",
+        "silver": "This canonically-worst of the Seven Deadly Sins has an extreme form called hubris.",
+        "bronze": "People who endure embarrassment are said to \"swallow\"—for 10 points—what emotion paired in the title of a Jane Austen novel with \"prejudice\"?"
+      },
+      "explainer": {
+        "summary": "Pride can mean healthy self-respect, but in classical and religious traditions excessive pride (known in ancient Greece as hubris) is considered the most dangerous of the Seven Deadly Sins. It also appears in everyday idioms like \"swallow your pride\" and in Jane Austen's classic 1813 novel Pride and Prejudice.",
+        "funFact": "Proverbs 16:18 actually reads \"Pride goeth before destruction, and an haughty spirit before a fall,\" which is why people commonly shorten it to \"Pride comes before a fall.\"",
+        "articleTitle": "Pride — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Pride",
+        "videoTitle": "What Is Hubris? From Greek Myths to Modern Stories",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "hubris and pride seven deadly sins literature explained"
+      }
+    },
+    {
+      "id": "msnct26-p09-t10",
+      "category": "Current Events",
+      "answer": "Pittsburgh",
+      "acceptable": [
+        "Pittsburgh",
+        "Pittsburgh, Pennsylvania",
+        "Pittsburgh, PA"
+      ],
+      "clues": {
+        "gold": "In 2026 this city's largest newspaper was purchased by the nonprofit that owns the Baltimore Banner, halting plans to shutter this city's Post-Gazette after a long-running strike.",
+        "silver": "Media in this city cover the Three Rivers Arts Festival.",
+        "bronze": "U.S. Steel is based in—for 10 points—what Pennsylvania city?"
+      },
+      "explainer": {
+        "summary": "Pittsburgh is a major city in western Pennsylvania located where the Allegheny and Monongahela rivers meet to form the Ohio River. Historically known as the \"Steel City\" for companies like U.S. Steel, it made headlines in 2026 when a nonprofit buyer stepped in to save its historic Post-Gazette newspaper.",
+        "funFact": "Because of its rivers and steep hills, Pittsburgh has more than 440 bridges—giving it the nickname \"The City of Bridges.\"",
+        "articleTitle": "Pittsburgh — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Pittsburgh",
+        "videoTitle": "How Pittsburgh Became the Steel City",
+        "videoChannel": "History",
+        "videoSearchQuery": "Pittsburgh Pennsylvania Steel City Three Rivers history and geography"
+      }
+    },
+    {
+      "id": "msnct26-p09-t16",
+      "category": "Mythology & Religion",
+      "answer": "Echo",
+      "acceptable": [
+        "Echo"
+      ],
+      "clues": {
+        "gold": "This resident of Mount Cithaeron was cursed by Hera because she kept distracting Hera from her husband's infidelity.",
+        "silver": "This Oread nymph was spurned by a man who wasted away by a pool of water.",
+        "bronze": "For 10 points—name this lover of Narcissus who, like a namesake effect, could only repeat others' words."
+      },
+      "explainer": {
+        "summary": "In Greek mythology, Echo was a talkative mountain nymph whom the goddess Hera cursed to repeat only the last words spoken by others. When Echo fell in love with the handsome Narcissus and was rejected, she faded away until only her repeating voice remained.",
+        "funFact": "Her myth explains the origin of the English word \"echo\" for a sound wave bouncing back off a hard surface like a canyon wall.",
+        "articleTitle": "Echo (mythology) — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Echo_(mythology)",
+        "videoTitle": "The Myth of Echo and Narcissus",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Echo and Narcissus Greek mythology story TED-Ed"
+      }
+    },
+    {
+      "id": "msnct26-p09-t20",
+      "category": "Current Events",
+      "answer": "ABBA",
+      "acceptable": [
+        "ABBA"
+      ],
+      "clues": {
+        "gold": "After this band broke up in 1982, two members co-wrote the musical Chess.",
+        "silver": "A song by this band that asks, \"my, my / how can I resist you?\" titles a musical featuring \"S.O.S.\" and \"Take A Chance On Me.\"",
+        "bronze": "The musical Mamma Mia! uses the songs of—for 10 points—what Swedish pop band behind \"Dancing Queen\"?"
+      },
+      "explainer": {
+        "summary": "ABBA is a world-famous Swedish pop group formed in Stockholm in 1972 by Agnetha Fältskog, Björn Ulvaeus, Benny Andersson, and Anni-Frid Lyngstad. Their catchy hits like \"Dancing Queen\" and \"Mamma Mia\" inspired the smash-hit jukebox musical Mamma Mia! and its film adaptations.",
+        "funFact": "The band's name is an acronym made from the first letters of the four members' first names—Agnetha, Björn, Benny, and Anni-Frid—and is also a palindrome.",
+        "articleTitle": "ABBA — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/ABBA",
+        "videoTitle": "The Story of ABBA and Their Pop Music Legacy",
+        "videoChannel": "Polyphonic",
+        "videoSearchQuery": "ABBA Swedish pop band history Mamma Mia Dancing Queen"
+      }
+    },
+    {
+      "id": "msnct26-p09-t24",
+      "category": "Current Events",
+      "answer": "Louisiana",
+      "acceptable": [
+        "Louisiana",
+        "LA"
+      ],
+      "clues": {
+        "gold": "In this state's 2026 Senate race, Donald Trump endorsed Julia Letlow's challenge to Bill Cassidy, who voted to convict Trump in 2021.",
+        "silver": "The U.S.'s largest swamp, the Atchafalaya, sprawls across this state, where most of the U.S.'s Cajuns live.",
+        "bronze": "For 10 points—name this state governed from Baton Rouge."
+      },
+      "explainer": {
+        "summary": "Louisiana is a Gulf Coast state whose capital is Baton Rouge and whose largest city is New Orleans. Shaped by French, Spanish, African, and Cajun heritage, it is home to the vast Atchafalaya Swamp and made political headlines during its 2026 U.S. Senate primary.",
+        "funFact": "Instead of counties, Louisiana divides its local governments into 64 \"parishes\"—a carryover from its colonial French and Spanish Catholic heritage.",
+        "articleTitle": "Louisiana — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Louisiana",
+        "videoTitle": "Louisiana Geography, History, and Cajun Culture",
+        "videoChannel": "National Geographic Kids",
+        "videoSearchQuery": "Louisiana Baton Rouge Atchafalaya Swamp Cajun culture for kids"
+      }
+    },
+    {
+      "id": "msnct26-p10-t02",
+      "category": "Current Events",
+      "answer": "Spirit Airlines",
+      "acceptable": [
+        "Spirit",
+        "Spirit Airlines, Inc."
+      ],
+      "clues": {
+        "gold": "This company's bankruptcy caused the total desertion of a historic, mural-filled 'Marine' building built in 1940.",
+        "silver": "CEO Dave Davis cited high fuel costs after the Iran War as one reason for this company's May 2026 demise.",
+        "bronze": "For 10 points, name this ultra-low-cost American airline known for its bright yellow branding."
+      },
+      "explainer": {
+        "summary": "Spirit Airlines was a major American ultra-low-cost carrier recognized by its bright yellow planes; after bankruptcy and rising fuel costs, it ceased operations in May 2026, leaving LaGuardia Airport's historic Marine Air Terminal empty.",
+        "funFact": "LaGuardia's Art Deco Marine Air Terminal was originally built in 1940 for Pan Am's giant 'flying boat' Clipper seaplanes and features a famous 237-foot mural called Flight.",
+        "articleTitle": "Spirit Airlines — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Spirit_Airlines",
+        "videoTitle": "How Ultra-Low-Cost Airlines Work",
+        "videoChannel": "Educational Economics",
+        "videoSearchQuery": "how budget ultra-low-cost airlines business model works explained"
+      }
+    },
+    {
+      "id": "msnct26-p10-t12",
+      "category": "Current Events",
+      "answer": "Chicago Bears",
+      "acceptable": [
+        "Bears",
+        "Chicago"
+      ],
+      "clues": {
+        "gold": "This team forced overtime in a 2026 playoff game thanks to a last-minute touchdown pass caught by Cole Kmet, but went on to lose the game to the Rams.",
+        "silver": "This team used the first pick in the 2024 NFL draft on quarterback Caleb Williams.",
+        "bronze": "For 10 points, name this NFC North football team that plays in Illinois."
+      },
+      "explainer": {
+        "summary": "The Chicago Bears are a charter NFL franchise based in Illinois that competes in the NFC North division; they drafted quarterback Caleb Williams first overall in 2024 and play at Soldier Field.",
+        "funFact": "Before becoming the Bears in 1922, the franchise started out in Decatur, Illinois, as the Decatur Staleys—named after a cornstarch company.",
+        "articleTitle": "Chicago Bears — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Chicago_Bears",
+        "videoTitle": "History of the Chicago Bears and the NFL",
+        "videoChannel": "Educational Sports History",
+        "videoSearchQuery": "Chicago Bears NFL history NFC North explained"
+      }
+    },
+    {
+      "id": "msnct26-p10-t13",
+      "category": "Current Events",
+      "answer": "Pope Leo XIV",
+      "acceptable": [
+        "Leo XIV",
+        "Pope Leo the 14th",
+        "Leo the 14th",
+        "Pope Leo 14",
+        "Leo 14",
+        "Robert Francis Prevost",
+        "Robert Prevost",
+        "Prevost"
+      ],
+      "clues": {
+        "gold": "This person addressed 'love for the poor' in his first exhortation, Dilexi te. This leader spent years as a missionary in Peru after growing up in Chicago.",
+        "silver": "In 2025, white smoke signaled this man's election as the successor of Francis.",
+        "bronze": "For 10 points, name this current head of the Catholic Church."
+      },
+      "explainer": {
+        "summary": "Born Robert Francis Prevost in Chicago, Pope Leo XIV spent many years serving as a missionary and bishop in Peru before being elected in May 2025 as the first American-born pope.",
+        "funFact": "During a papal conclave, cardinals burn ballots with special chemicals so that black smoke signals no decision yet, while white smoke announces that a new pope has been chosen.",
+        "articleTitle": "Pope Leo XIV — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Pope_Leo_XIV",
+        "videoTitle": "How a New Pope Is Elected in a Conclave",
+        "videoChannel": "Educational World News",
+        "videoSearchQuery": "how papal conclave white smoke works Pope Leo XIV explained"
+      }
+    },
+    {
+      "id": "msnct26-p10-t20",
+      "category": "Current Events",
+      "answer": "JoJo",
+      "acceptable": [
+        "JoJos",
+        "JoJo's Bizarre Adventure",
+        "JoJo's Bizarre Adventure: The Animation",
+        "JoJo no Kimyo na Boken"
+      ],
+      "clues": {
+        "gold": "A heroine with this nickname is a cellmate of Gwess at Green Dolphin Street Prison.",
+        "silver": "A hero with this nickname generates the Star Platinum 'Stand.'",
+        "bronze": "For 10 points, name this nickname held by Johnny in the season 'Steel Ball Run' and used by members of the Joestar family in an anime about a 'bizarre adventure.'"
+      },
+      "explainer": {
+        "summary": "Created by Hirohiko Araki, 'JoJo's Bizarre Adventure' is a multi-generational manga and anime series where each part stars a different member of the Joestar family who shares the nickname 'JoJo.'",
+        "funFact": "Many characters and supernatural powers ('Stands') in the series are named after classic rock bands, musicians, and songs—from Dio and Speedwagon to Killer Queen.",
+        "articleTitle": "JoJo's Bizarre Adventure — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure",
+        "videoTitle": "Overview of JoJo's Bizarre Adventure",
+        "videoChannel": "Educational Pop Culture",
+        "videoSearchQuery": "JoJo's Bizarre Adventure Joestar family history anime explained"
+      }
+    },
+    {
+      "id": "msnct26-p10-t23",
+      "category": "Current Events",
+      "answer": "New Zealand",
+      "acceptable": [
+        "Aotearoa"
+      ],
+      "clues": {
+        "gold": "This country's government, which is based in the 'Beehive,' is led by National Party leader Christopher Luxon.",
+        "silver": "A former prime minister of this country, who moved across the Tasman Sea in 2026, is named Jacinda Ardern.",
+        "bronze": "For 10 points, name this country southeast of Australia."
+      },
+      "explainer": {
+        "summary": "New Zealand (Māori: Aotearoa) is an island nation in the southwestern Pacific southeast of Australia; its capital is Wellington—home to the distinctive round 'Beehive' parliament building—and its prime minister is Christopher Luxon.",
+        "funFact": "In 1893, New Zealand became the first self-governing country in the world to grant women the right to vote in national elections.",
+        "articleTitle": "New Zealand — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/New_Zealand",
+        "videoTitle": "Geography and Government of New Zealand",
+        "videoChannel": "Educational Geography",
+        "videoSearchQuery": "New Zealand geography Wellington Beehive government explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p11-t03",
+      "category": "Current Events",
+      "answer": "A Minecraft Movie",
+      "acceptable": [
+        "Minecraft Movie"
+      ],
+      "clues": {
+        "gold": "A flashback in this film reveals how a humiliating \"got talent\" dance audition caused \"all forms of creativity\" to be denounced by the villain Malgosha.",
+        "silver": "Jack Black plays a character in this film who says such lines as \"flint and steel\" and \"chicken jockey.\"",
+        "bronze": "For 10 points, what 2025 film is based on a blocky video game?"
+      },
+      "explainer": {
+        "summary": "A Minecraft Movie is a 2025 live-action adventure comedy based on the best-selling sandbox video game, starring Jack Black as Steve and Jason Momoa as Garrett as they defend the Overworld from the Piglin villain Malgosha.",
+        "funFact": "Jack Black's delivery of lines like \"chicken jockey\" and \"flint and steel\" went viral on social media, turning theater screenings into rowdy sing-along and cheer-along events.",
+        "articleTitle": "A Minecraft Movie - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/A_Minecraft_Movie",
+        "videoTitle": "How Minecraft Became the Best-Selling Video Game Ever",
+        "videoChannel": "Great Big Story",
+        "videoSearchQuery": "A Minecraft Movie 2025 behind the scenes family friendly"
+      }
+    },
+    {
+      "id": "msnct26-p11-t06",
+      "category": "Mythology & Religion",
+      "answer": "China",
+      "acceptable": [
+        "Chinese",
+        "Chinese culture",
+        "People's Republic of China",
+        "PRC",
+        "Zhongguo",
+        "Zhonghua Renmin Gongheguo",
+        "Chinese myth",
+        "Chinese mythology",
+        "Chinese zodiac"
+      ],
+      "clues": {
+        "gold": "In a myth from this culture, a rabbit lives with a goddess who stole an elixir of immortality and fled to the Moon.",
+        "silver": "In another myth from this culture, the Rat wins a \"great race\" that determines the order of the zodiac.",
+        "bronze": "For 10 points, the Jade Emperor rules heaven in what Asian culture's myth system?"
+      },
+      "explainer": {
+        "summary": "Chinese mythology features rich legends such as the Jade Emperor's Great Race (which established the 12-animal zodiac) and Chang'e, the moon goddess who lives on the Moon with the Jade Rabbit.",
+        "funFact": "According to the Great Race legend, the clever Rat won first place by riding across the river on the Ox's back and leaping onto the finish line at the very last second!",
+        "articleTitle": "Chinese mythology - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Chinese_mythology",
+        "videoTitle": "The Myth Behind the Chinese Zodiac",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Chinese zodiac great race and Jade Emperor myth TED-Ed"
+      }
+    },
+    {
+      "id": "msnct26-p11-t08",
+      "category": "Social Science",
+      "answer": "Karl Marx",
+      "acceptable": [
+        "Marx",
+        "Karl Heinrich Marx"
+      ],
+      "clues": {
+        "gold": "A three-volume book by this theorist claims that resources have both \"use-value\" and \"exchange-value.\"",
+        "silver": "That book by this German argues that the value of a commodity is determined by the labor time required to make it.",
+        "bronze": "For 10 points, what author of Das Kapital co-wrote \"The Communist Manifesto\"?"
+      },
+      "explainer": {
+        "summary": "Karl Marx (1818–1883) was a German philosopher, economist, and political theorist who analyzed capitalism in his three-volume work Das Kapital and co-authored The Communist Manifesto with Friedrich Engels in 1848.",
+        "funFact": "Marx spent decades researching Das Kapital in the Reading Room of the British Museum in London, where he was famously known for sitting at the same desk almost every day.",
+        "articleTitle": "Karl Marx - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Karl_Marx",
+        "videoTitle": "Karl Marx & Conflict Theory: Crash Course Sociology #6",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Karl Marx Das Kapital Crash Course history sociology"
+      }
+    },
+    {
+      "id": "msnct26-p11-t21",
+      "category": "Current Events",
+      "answer": "Tetris",
+      "acceptable": [
+        "Tetris Effect"
+      ],
+      "clues": {
+        "gold": "A version of this game whose Journey Mode introduced the \"Zone\" mechanic is partly titled \"Effect.\"",
+        "silver": "\"Rolling\" and \"hypertapping\" are NES controller techniques for this game, which was created by Alexey Pajitnov.",
+        "bronze": "For 10 points, name this puzzle game in which falling block shapes are used to clear lines."
+      },
+      "explainer": {
+        "summary": "Tetris is an iconic puzzle video game created in 1984 by Soviet software engineer Alexey Pajitnov, in which players rotate and fit seven falling four-square shapes (tetrominoes) to clear horizontal lines.",
+        "funFact": "Competitive players on the original Nintendo Entertainment System invented a super-fast tapping technique called \"rolling\"—drumming the back of the controller—which allowed a 13-year-old player in 2023 to become the first human ever to \"beat\" NES Tetris by pushing it to a kill-screen crash!",
+        "articleTitle": "Tetris - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tetris",
+        "videoTitle": "The Story of Tetris",
+        "videoChannel": "Gaming Historian",
+        "videoSearchQuery": "history of Tetris Alexey Pajitnov explained"
+      }
+    },
+    {
+      "id": "msnct26-p11-t23",
+      "category": "Current Events",
+      "answer": "Hezbollah",
+      "acceptable": [
+        "Hizballah",
+        "Hizbullah",
+        "Hizbollah"
+      ],
+      "clues": {
+        "gold": "This group runs the Al-Manar TV station and forms a parliamentary faction called the Loyalty to the Resistance Bloc.",
+        "silver": "In 2024 Naim Qassem took control of this group after the assassination of Hassan Nasrallah.",
+        "bronze": "The IDF used exploding pagers to target—for 10 points—what militant group in Lebanon?"
+      },
+      "explainer": {
+        "summary": "Hezbollah is a Shia Islamist political party and militant group based in Lebanon, founded in the 1980s with backing from Iran. In 2024, Israel targeted its communications devices in a widely reported pager operation and killed its longtime leader Hassan Nasrallah, after which Naim Qassem became its leader.",
+        "funFact": "Unlike many militant groups, Hezbollah also holds seats in Lebanon's national parliament and operates schools, hospitals, and its own television network.",
+        "articleTitle": "Hezbollah - Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hezbollah",
+        "videoTitle": "Hezbollah Explained: Politics and Conflict in Lebanon",
+        "videoChannel": "TLDR News Global",
+        "videoSearchQuery": "Hezbollah Lebanon current events explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p12-t02",
+      "category": "Current Events",
+      "answer": "Arizona",
+      "acceptable": [
+        "AZ"
+      ],
+      "clues": {
+        "gold": "In 2025 a former senator from this state was sued over an alleged affair with Matthew Ammel, her bodyguard.",
+        "silver": "This state's two current Democratic senators are Ruben Gallego and the husband of Gabby Giffords.",
+        "bronze": "Former astronaut Mark Kelly represents—for 10 points—what southwestern U.S. state?"
+      },
+      "explainer": {
+        "summary": "Arizona is a southwestern U.S. state currently represented in the U.S. Senate by Democrats Mark Kelly, a former NASA astronaut, and Ruben Gallego.",
+        "funFact": "Mark Kelly and his identical twin brother Scott Kelly both flew to space, making them the only siblings to have traveled into orbit.",
+        "articleTitle": "Arizona",
+        "articleUrl": "https://en.wikipedia.org/wiki/Arizona",
+        "videoTitle": "Arizona Geography and Civics Overview",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Arizona state facts and government for middle school"
+      }
+    },
+    {
+      "id": "msnct26-p12-t03",
+      "category": "Mythology & Religion",
+      "answer": "Sharia",
+      "acceptable": [
+        "Shari'ah",
+        "Sharia law",
+        "Shari'ah law",
+        "Islamic law",
+        "Islamic jurisprudence"
+      ],
+      "clues": {
+        "gold": "Tactics used within this system include qiyas, or inferring an analogy.",
+        "silver": "Maliki is one of the madhhabs, or schools of thought within this system, which may look to 'amal, or the customs of Medina, in the absence of a guideline in the hadith or Qur'an.",
+        "bronze": "For 10 points, give the term for Islamic law."
+      },
+      "explainer": {
+        "summary": "Sharia is the traditional system of Islamic religious law derived from the Qur'an, the hadith (sayings and actions of Muhammad), and centuries of scholarly interpretation.",
+        "funFact": "In Arabic, the word sharia literally translates to 'the clear, well-trodden path to water.'",
+        "articleTitle": "Sharia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sharia",
+        "videoTitle": "Islam, the Quran, and the Five Pillars All Without a Flamewar",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "what is sharia Islamic law explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p12-t05",
+      "category": "Current Events",
+      "answer": "Wilson",
+      "acceptable": [
+        "Woodrow Wilson",
+        "E. O. Wilson",
+        "Edward Osborne Wilson",
+        "Edward Wilson",
+        "Brian Wilson"
+      ],
+      "clues": {
+        "gold": "This is the last name of scientist Edward Osborne, or \"E. O.,\" who popularized the term \"sociobiology.\"",
+        "silver": "It is also the last name of Brian, who co-founded the Beach Boys, and the last name of a U.S. president who issued the Fourteen Points.",
+        "bronze": "For 10 points, what was the surname of U.S. president Woodrow?"
+      },
+      "explainer": {
+        "summary": "Wilson is the shared surname of famed biologist E. O. Wilson, Beach Boys co-founder Brian Wilson, and 28th U.S. president Woodrow Wilson.",
+        "funFact": "Woodrow Wilson is the only U.S. president to have earned a Ph.D., receiving his doctorate in political science from Johns Hopkins University.",
+        "videoTitle": "Woodrow Wilson and the Fourteen Points",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Woodrow Wilson Fourteen Points biography for students"
+      }
+    },
+    {
+      "id": "msnct26-p12-t11",
+      "category": "Mythology & Religion",
+      "answer": "Zeus",
+      "acceptable": [],
+      "clues": {
+        "gold": "When this figure was born, he was hidden in a cave on Mount Ida in Crete under the care of the goat Amalthea.",
+        "silver": "The Omphalos Stone was wrapped in swaddling clothes to mimic this figure, whom Rhea protected from being swallowed by his father Cronus.",
+        "bronze": "For 10 points, name the Greek god of lightning."
+      },
+      "explainer": {
+        "summary": "Zeus is the king of the Olympian gods in Greek mythology, ruler of the sky and thunder who overthrew his father Cronus and the Titans.",
+        "funFact": "The ancient Olympic Games were held in Olympia every four years specifically as a religious festival to honor Zeus.",
+        "articleTitle": "Zeus",
+        "articleUrl": "https://en.wikipedia.org/wiki/Zeus",
+        "videoTitle": "The Myth of Zeus and the Titans",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Zeus Greek mythology story for kids"
+      }
+    },
+    {
+      "id": "msnct26-p12-t14",
+      "category": "Current Events",
+      "answer": "Haiti",
+      "acceptable": [
+        "Republic of Haiti",
+        "République d'Haïti",
+        "Haïti",
+        "Ayiti",
+        "Repiblik d'Ayiti"
+      ],
+      "clues": {
+        "gold": "At a site in this country run by ISPAN, 30 tourists were crushed to death in an April 2026 stampede.",
+        "silver": "This country, home to Citadelle Laferrière, has failed to select a new president since the 2021 assassination of Jovenel Moïse.",
+        "bronze": "For 10 points, name the French- and Creole-speaking Caribbean nation."
+      },
+      "explainer": {
+        "summary": "Haiti occupies the western third of the Caribbean island of Hispaniola and has faced severe political instability following the 2021 assassination of President Jovenel Moïse.",
+        "funFact": "In 1804, Haiti became the first independent Black republic in the world and the only nation established by a successful revolt of enslaved people.",
+        "articleTitle": "Haiti",
+        "articleUrl": "https://en.wikipedia.org/wiki/Haiti",
+        "videoTitle": "Haitian Revolutions: Crash Course World History",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Haiti geography history and culture for students"
+      }
+    },
+    {
+      "id": "msnct26-p12-t19",
+      "category": "Current Events",
+      "answer": "Molly McGee",
+      "acceptable": [
+        "Molly",
+        "McGee",
+        "The Ghost and Molly McGee"
+      ],
+      "clues": {
+        "gold": "After using a portal created by Geoff, this character becomes a cheerful wraith. This girl with Thai and Irish ancestry lives near the Chens, who are paranormal investigators.",
+        "silver": "She befriends Scratch, a grouchy specter.",
+        "bronze": "For 10 points, a Disney Channel cartoon is named for \"the ghost and\" what girl?"
+      },
+      "explainer": {
+        "summary": "Molly McGee is the optimistic main character of the animated Disney Channel comedy series The Ghost and Molly McGee, who befriends a grumpy ghost named Scratch.",
+        "funFact": "Molly is voiced by Ashly Burch, while her grumpy ghost sidekick Scratch is voiced by comedian Dana Snyder.",
+        "videoTitle": "The Ghost and Molly McGee Theme Song",
+        "videoChannel": "Disney Channel",
+        "videoSearchQuery": "The Ghost and Molly McGee Disney Channel"
+      }
+    },
+    {
+      "id": "msnct26-p13-t05",
+      "category": "Current Events",
+      "answer": "Emmanuel Macron",
+      "acceptable": [
+        "Macron",
+        "Emmanuel Jean-Michel Frédéric Macron"
+      ],
+      "clues": {
+        "gold": "Early in his term, this president repealed a wealth tax and later proposed a fuel tax rise, which partly inspired the \"yellow vests\" protests.",
+        "silver": "This president's party Renaissance was formerly called En Marche!, which shared his initials.",
+        "bronze": "For 10 points, since 2017, who has been president of France?"
+      },
+      "explainer": {
+        "summary": "Emmanuel Macron became president of France in 2017 after founding the centrist political movement En Marche! (now called Renaissance), and was re-elected in 2022.",
+        "funFact": "When he took office at age 39 in May 2017, Macron became the youngest president in the history of the French Republic.",
+        "articleTitle": "Emmanuel Macron — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+        "videoTitle": "Who Is French President Emmanuel Macron?",
+        "videoChannel": "Educational Current Events",
+        "videoSearchQuery": "Emmanuel Macron president of France overview for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t07",
+      "category": "Mythology & Religion",
+      "answer": "horses",
+      "acceptable": [
+        "horse",
+        "mares",
+        "mare"
+      ],
+      "clues": {
+        "gold": "The harpy Podarge gave birth to two of these animals named Xanthus and Balius. Man-eating types of these animals were owned by Diomedes.",
+        "silver": "One of these animals, which sprang from Medusa's severed head, was used by Bellerophon and had the power to fly.",
+        "bronze": "For 10 points, what kind of animal was Pegasus?"
+      },
+      "explainer": {
+        "summary": "Horses appear throughout Greek mythology, from Achilles' immortal talking steeds Xanthus and Balius and the man-eating Mares of Diomedes to the famous winged horse Pegasus.",
+        "funFact": "In Greek myth, Poseidon—the god of the sea—was also the creator and patron god of horses, which is why Pegasus sprang from Medusa after her encounter with Poseidon.",
+        "articleTitle": "Pegasus — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Pegasus",
+        "videoTitle": "Famous Horses in Greek Mythology",
+        "videoChannel": "Educational Mythology",
+        "videoSearchQuery": "Pegasus and famous horses in Greek mythology for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t16",
+      "category": "Current Events",
+      "answer": "Mariah Carey",
+      "acceptable": [
+        "Carey"
+      ],
+      "clues": {
+        "gold": "All of this singer's first five singles were Billboard #1 hits, starting with 1990's \"Vision of Love.\"",
+        "silver": "Every year since 2019, this singer has topped the charts with a song that says, \"I just want you for my own.\"",
+        "bronze": "For 10 points, name this singer of the holiday hit \"All I Want For Christmas Is You.\""
+      },
+      "explainer": {
+        "summary": "Mariah Carey is an American singer-songwriter renowned for her five-octave vocal range and 19 Billboard Hot 100 #1 hits, including the perennial holiday classic \"All I Want For Christmas Is You.\"",
+        "funFact": "Although \"All I Want For Christmas Is You\" was released in 1994, it didn't reach #1 on the Billboard Hot 100 until 2019—25 years later—and has returned to #1 every holiday season since.",
+        "articleTitle": "Mariah Carey — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mariah_Carey",
+        "videoTitle": "How Mariah Carey Changed Pop Music",
+        "videoChannel": "Educational Music & Culture",
+        "videoSearchQuery": "Mariah Carey music career All I Want For Christmas Is You history"
+      }
+    },
+    {
+      "id": "msnct26-p13-t20",
+      "category": "Current Events",
+      "answer": "Sheldon Cooper",
+      "acceptable": [
+        "Sheldon Lee Cooper",
+        "Sheldon",
+        "Cooper",
+        "Young Sheldon"
+      ],
+      "clues": {
+        "gold": "After this character rides in an ambulance with his idol Professor Proton, he sings the get-well song \"Soft Kitty.\"",
+        "silver": "This character grew up in Medford, Texas, before attending CalTech.",
+        "bronze": "For 10 points, Jim Parsons narrated a CBS sitcom about the childhood of what physicist from The Big Bang Theory?"
+      },
+      "explainer": {
+        "summary": "Sheldon Cooper is a quirky theoretical physicist from the sitcom The Big Bang Theory, portrayed by Jim Parsons, whose childhood in Texas became the focus of the prequel series Young Sheldon.",
+        "funFact": "The real-life \"Soft Kitty\" lullaby sung to Sheldon when he's sick was adapted from a traditional Australian children's song called \"Warm Kitty.\"",
+        "articleTitle": "Sheldon Cooper — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sheldon_Cooper",
+        "videoTitle": "The Science Behind The Big Bang Theory",
+        "videoChannel": "Educational Pop Culture",
+        "videoSearchQuery": "Sheldon Cooper The Big Bang Theory physics trivia"
+      }
+    },
+    {
+      "id": "msnct26-p13-t21",
+      "category": "Social Science",
+      "answer": "family",
+      "acceptable": [
+        "families",
+        "beanpole family",
+        "extended family",
+        "nuclear family",
+        "blended family",
+        "beanpole families",
+        "extended families",
+        "nuclear families",
+        "blended families"
+      ],
+      "clues": {
+        "gold": "An increasingly common structure of this entity, resulting from lower fertility rates in Britain and the U.S., is dubbed the \"beanpole\" type.",
+        "silver": "This entity's size is larger in its \"extended\" type and lower for its \"nuclear\" type.",
+        "bronze": "For 10 points, remarriage may create a \"blended\" form of what household unit?"
+      },
+      "explainer": {
+        "summary": "In sociology, a family is a fundamental social and household unit that takes many forms, including nuclear, extended, blended, and \"beanpole\" (tall and narrow across multiple generations with fewer children per generation).",
+        "funFact": "The term \"beanpole family\" was coined by sociologists because people living longer while having fewer children makes the family tree look tall and thin like a beanpole.",
+        "articleTitle": "Family — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Family",
+        "videoTitle": "Types of Families in Sociology",
+        "videoChannel": "Educational Social Studies",
+        "videoSearchQuery": "nuclear extended blended beanpole family sociology explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p13-t24",
+      "category": "Mythology & Religion",
+      "answer": "Buddha",
+      "acceptable": [
+        "the Buddha",
+        "Siddhartha Gautama",
+        "Gautama Buddha",
+        "Shakyamuni Buddha"
+      ],
+      "clues": {
+        "gold": "This person's acceptance of milk-rice from Sujata symbolized the so-called Middle Way.",
+        "silver": "After witnessing a corpse and a sick man, this man renounced his palace life and sat under the bodhi tree.",
+        "bronze": "For 10 points, what spiritual leader introduced the Four Noble Truths after achieving enlightenment?"
+      },
+      "explainer": {
+        "summary": "Siddhartha Gautama, known as the Buddha (\"the Awakened One\"), founded Buddhism in ancient India after achieving enlightenment under the Bodhi tree and teaching the Four Noble Truths and the Noble Eightfold Path.",
+        "funFact": "According to Buddhist tradition, after realizing extreme starvation wouldn't bring wisdom, Siddhartha accepted a bowl of milk-rice from a village woman named Sujata, leading to his teaching of the \"Middle Way.\"",
+        "articleTitle": "The Buddha — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Buddha",
+        "videoTitle": "The Life and Teachings of the Buddha",
+        "videoChannel": "Educational World Religions",
+        "videoSearchQuery": "life of the Buddha Four Noble Truths explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t01",
+      "category": "Current Events",
+      "answer": "UFOs",
+      "acceptable": [
+        "UFOs",
+        "UFO",
+        "unidentified flying objects",
+        "unidentified flying object",
+        "unidentified aerial phenomena",
+        "unidentified anomalous phenomena",
+        "UAPs",
+        "UAP",
+        "flying saucers",
+        "flying saucer",
+        "spaceships",
+        "spaceship",
+        "alien ships",
+        "alien ship"
+      ],
+      "clues": {
+        "gold": "Stories surrounding these things were both exposed and created by James W. Moseley. Until 1969, a U.S. agency investigated these things through Project Blue Book.",
+        "silver": "In 1947, the U.S. Army claimed remains found by ranch foreman Mac Brazel in New Mexico were actually from a weather balloon, not one of these vehicles.",
+        "bronze": "For 10 points, name these aerial objects popularly thought of as vessels for extraterrestrials."
+      },
+      "explainer": {
+        "summary": "UFOs, or unidentified flying objects (now often called UAPs), are mysterious aerial phenomena whose origin is not immediately explained. Famous U.S. government investigations like Project Blue Book and the 1947 Roswell incident helped turn them into an enduring part of pop culture.",
+        "funFact": "Project Blue Book examined more than 12,600 sightings between 1952 and 1969, and 701 of them were still classified as 'unidentified' when the program closed.",
+        "articleTitle": "Unidentified flying object",
+        "articleUrl": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+        "videoTitle": "Project Blue Book and the History of UFO Investigations",
+        "videoChannel": "Smithsonian Channel",
+        "videoSearchQuery": "Project Blue Book Roswell UFO history explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p14-t02",
+      "category": "Current Events",
+      "answer": "Luiz Inácio Lula da Silva",
+      "acceptable": [
+        "Luiz Inácio Lula da Silva",
+        "Luiz Inacio Lula da Silva",
+        "Lula da Silva",
+        "Lula",
+        "da Silva"
+      ],
+      "clues": {
+        "gold": "In the late 1970s, this current world leader helped lead the ABC metalworker strikes. In a policy introduced under this leader, children must attend school and be vaccinated to be eligible for the \"Family Allowance\" or \"Bolsa Família.\"",
+        "silver": "At age 77, this member of the Workers' Party, who was born in Pernambuco, won a close 2022 presidential election against Jair Bolsonaro.",
+        "bronze": "For 10 points, name this current president of Brazil."
+      },
+      "explainer": {
+        "summary": "Luiz Inácio Lula da Silva, widely known as Lula, is a former union leader and co-founder of Brazil's Workers' Party who served as president from 2003 to 2010 before returning to office after winning the 2022 election. His Bolsa Família social program helped lift millions of Brazilians out of poverty.",
+        "funFact": "Lula grew up in poverty, worked as a shoeshine boy and metalworker, and lost his left pinky finger in a factory accident before entering politics.",
+        "articleTitle": "Luiz Inácio Lula da Silva",
+        "articleUrl": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+        "videoTitle": "Who Is Brazil's President Lula da Silva?",
+        "videoChannel": "BBC News",
+        "videoSearchQuery": "Luiz Inacio Lula da Silva Brazil president biography explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t09",
+      "category": "Current Events",
+      "answer": "Joji",
+      "acceptable": [
+        "Joji",
+        "George Miller",
+        "George Kusonoki Miller",
+        "Miller"
+      ],
+      "clues": {
+        "gold": "A song by this artist that repeats the phrase \"when I'm gone\" after he asks \"gimme gimme love\" features in his 2020 album Nectar. Another of his songs describes a woman who would \"take the world off my shoulders if it was ever hard to move.\"",
+        "silver": "A song by this artist of SMITHEREENS claims \"sometimes, I look in her eyes, and that's where I find\" the title concept.",
+        "bronze": "For 10 points, name this Japanese-Australian singer of \"Glimpse of Us.\""
+      },
+      "explainer": {
+        "summary": "Joji (born George Kusonoki Miller) is a Japanese-Australian singer, songwriter, and record producer known for melancholic R&B and lo-fi pop songs. His albums Nectar and SMITHEREENS produced major hits including 'Gimme Love,' 'Slow Dancing in the Dark,' and 'Glimpse of Us.'",
+        "funFact": "Before launching his music career as Joji, Miller was an early YouTube comedy creator whose viral videos helped launch the 2013 'Harlem Shake' meme.",
+        "articleTitle": "Joji (musician)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Joji_(musician)",
+        "videoTitle": "The Musical Evolution of Joji",
+        "videoChannel": "Genius",
+        "videoSearchQuery": "Joji Glimpse of Us Nectar music career explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t13",
+      "category": "Current Events",
+      "answer": "James Comey",
+      "acceptable": [
+        "James Comey",
+        "Comey",
+        "James Brien Comey Jr.",
+        "James Brien Comey",
+        "Jim Comey"
+      ],
+      "clues": {
+        "gold": "In 2025, an investigation into this man was barred from using data illegally seized from Columbia professor Daniel Richman. This man's memoir A Higher Loyalty describes actions he took against Michael Flynn. In 2016, this man reopened an investigation into Hillary Clinton.",
+        "silver": "A 2026 indictment cited his Instagram post showing seashells arranged into the numbers \"86 47.\"",
+        "bronze": "For 10 points, name this former director of the FBI."
+      },
+      "explainer": {
+        "summary": "James Comey served as the seventh director of the Federal Bureau of Investigation from 2013 until his dismissal by President Donald Trump in 2017. He played a central role in major 2016 election investigations and wrote the bestselling memoir A Higher Loyalty.",
+        "funFact": "Before leading the FBI, Comey served as the U.S. Attorney for the Southern District of New York and as Deputy Attorney General under President George W. Bush.",
+        "articleTitle": "James Comey",
+        "articleUrl": "https://en.wikipedia.org/wiki/James_Comey",
+        "videoTitle": "Who Is Former FBI Director James Comey?",
+        "videoChannel": "PBS NewsHour",
+        "videoSearchQuery": "James Comey former FBI director biography explained"
+      }
+    },
+    {
+      "id": "msnct26-p14-t19",
+      "category": "Mythology & Religion",
+      "answer": "Circe",
+      "acceptable": [
+        "Circe",
+        "Kírke",
+        "Kirke"
+      ],
+      "clues": {
+        "gold": "According to Hyginus, this figure poisoned the water that turned Scylla into a monster out of jealousy over her lover Glaucus. This figure gave birth to Latinus and Telegonus after spending a year with a hero who she advises to go to the underworld.",
+        "silver": "The island of Aeaea is the home of this figure, whose magic is resisted using the herb moly.",
+        "bronze": "For 10 points, Odysseus's crew of men are turned into swine by what sorceress?"
+      },
+      "explainer": {
+        "summary": "Circe is a powerful enchantress and minor goddess of magic in Greek mythology who lives on the island of Aeaea. In Homer's Odyssey, she transforms Odysseus's men into pigs, though Odysseus resists her spell with the protective herb moly given to him by Hermes.",
+        "funFact": "Circe was the daughter of the sun god Helios, which made her the aunt of another famous mythological sorceress, Medea.",
+        "articleTitle": "Circe",
+        "articleUrl": "https://en.wikipedia.org/wiki/Circe",
+        "videoTitle": "The Myth of Circe and Odysseus",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Circe Greek mythology Odyssey Aeaea explained"
+      }
+    },
+    {
+      "id": "msnct26-p15-t06",
+      "category": "Current Events",
+      "answer": "Atlanta Braves",
+      "acceptable": [
+        "Braves",
+        "Atlanta"
+      ],
+      "clues": {
+        "gold": "In 2023 this team tied the Twins' single-season record by hitting 307 home runs. That same year, this team's first baseman led all major leaguers with 54 home runs.",
+        "silver": "An outfielder on this team was the first player to record both 40 home runs and 70 stolen bases in a year during his 2023 NL MVP season.",
+        "bronze": "Matt Olson and Ronald Acuña Jr. play home games at Truist Park—for 10 points—for what MLB team based in Georgia?"
+      },
+      "explainer": {
+        "summary": "The Atlanta Braves are a Major League Baseball team in the National League East that plays at Truist Park in the Atlanta metropolitan area. In 2023, powered by first baseman Matt Olson and NL MVP Ronald Acuña Jr., the Braves tied the MLB single-season team record with 307 home runs.",
+        "funFact": "Founded in Boston in 1871 before moving to Milwaukee and then Atlanta in 1966, the Braves are the oldest continuously operating franchise in Major League Baseball.",
+        "articleTitle": "Atlanta Braves",
+        "articleUrl": "https://en.wikipedia.org/wiki/Atlanta_Braves",
+        "videoTitle": "Ronald Acuña Jr. 40-70 Historic 2023 MVP Highlights",
+        "videoChannel": "MLB",
+        "videoSearchQuery": "Atlanta Braves Ronald Acuna Jr 2023 season highlights"
+      }
+    },
+    {
+      "id": "msnct26-p15-t07",
+      "category": "Philosophy",
+      "answer": "Immanuel Kant",
+      "acceptable": [
+        "Kant"
+      ],
+      "clues": {
+        "gold": "This thinker compared looking at a house to looking at a boat on a river to illustrate that causality is necessary for experience.",
+        "silver": "This thinker examined the possibility of synthetic a priori knowledge in a book which introduces the table of categories and argues that the phenomena we experience are distinct from things-in-themselves.",
+        "bronze": "For 10 points, name this German philosopher who wrote the Critique of Pure Reason."
+      },
+      "explainer": {
+        "summary": "Immanuel Kant (1724–1804) was a German Enlightenment philosopher whose Critique of Pure Reason reshaped Western thought by arguing that the human mind actively organizes sensory experience using built-in concepts like space, time, and causality. He is also renowned for his ethical theory centered on the categorical imperative.",
+        "funFact": "Kant was famously a creature of habit in his hometown of Königsberg—neighbors joked they could set their clocks by the exact minute he took his daily afternoon walk.",
+        "articleTitle": "Immanuel Kant",
+        "articleUrl": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+        "videoTitle": "Philosophy - Immanuel Kant",
+        "videoChannel": "The School of Life",
+        "videoSearchQuery": "Immanuel Kant philosophy explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p15-t10",
+      "category": "Current Events",
+      "answer": "Sesame Street",
+      "acceptable": [],
+      "clues": {
+        "gold": "Many fictional game shows on this TV show were hosted by Guy Smiley. For decades, Caroll Spinney portrayed a character on this TV show who kept a pet worm named Slimey. A running joke on this show involves Rocco, the \"pet rock\" of Zoe.",
+        "silver": "This show's theme song begins \"sunny day, sweepin' the clouds away.\"",
+        "bronze": "For 10 points, what children's television show features such characters as Oscar the Grouch and Big Bird?"
+      },
+      "explainer": {
+        "summary": "Sesame Street is a groundbreaking American educational children's television series that debuted in 1969, combining Jim Henson's Muppets with live actors, animation, and music. Beloved characters like Big Bird, Elmo, Cookie Monster, and Oscar the Grouch teach early reading, math, and social skills.",
+        "funFact": "Puppeteer Caroll Spinney performed both Big Bird and Oscar the Grouch for nearly 50 years, from the show's premiere in 1969 until his retirement in 2018.",
+        "articleTitle": "Sesame Street",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sesame_Street",
+        "videoTitle": "The History of Sesame Street",
+        "videoChannel": "Sesame Street",
+        "videoSearchQuery": "history of Sesame Street Muppets Big Bird Oscar the Grouch"
+      }
+    },
+    {
+      "id": "msnct26-p15-t23",
+      "category": "Current Events",
+      "answer": "The Washington Post",
+      "acceptable": [
+        "Washington Post"
+      ],
+      "clues": {
+        "gold": "In 2026 this company's CEO Will Lewis resigned amid criticism of his appearance on the red carpet at the NFL Honors just days after announcing mass layoffs. After the Charlie Kirk shooting, this company fired Karen Attiah, its last Black opinion writer.",
+        "silver": "In 2025 this publication sank below 100,000 subscribers after its owner pulled an endorsement of Kamala Harris.",
+        "bronze": "Jeff Bezos controls—for 10 points—what major newspaper?"
+      },
+      "explainer": {
+        "summary": "The Washington Post is a major American daily newspaper founded in 1877 and owned since 2013 by Amazon founder Jeff Bezos. Historically famous for investigative journalism like its coverage of the Watergate scandal, it has faced major leadership shakeups, layoffs, and subscriber losses in 2024–2026.",
+        "funFact": "The Washington Post's official slogan, \"Democracy Dies in Darkness,\" was adopted in 2017 and appears right beneath its front-page masthead.",
+        "articleTitle": "The Washington Post",
+        "articleUrl": "https://en.wikipedia.org/wiki/The_Washington_Post",
+        "videoTitle": "The History of The Washington Post",
+        "videoChannel": "The Washington Post",
+        "videoSearchQuery": "The Washington Post newspaper history and journalism"
+      }
+    },
+    {
+      "id": "msnct26-p16-t05",
+      "category": "Current Events",
+      "answer": "Zootopia",
+      "acceptable": [
+        "Zootopia",
+        "Zootopia 2"
+      ],
+      "clues": {
+        "gold": "A mayor of this city—whose catch phrase is \"you say justice is dead? I say neigh!\"—is former actor Brian Winddancer. Ebenezer claimed to found this city after stealing Agnes's invention of weather walls.",
+        "silver": "The corrupt Lynxleys dominate this city, where, for decades, snakes were shunned as dangerous.",
+        "bronze": "Nick Wilde and Judy Hopps are cops in—for 10 points—what city populated by animals in a Disney film series?"
+      },
+      "explainer": {
+        "summary": "Zootopia is the bustling, mammal-populated metropolis at the heart of Disney's animated film series starring rabbit officer Judy Hopps and fox partner Nick Wilde. The city uses giant climate-controlling weather walls to maintain neighborhoods ranging from icy Tundratown to hot Sahara Square.",
+        "funFact": "In the 2025 sequel Zootopia 2, Judy and Nick uncover the hidden history of how the city's weather walls were invented and why reptiles were kept out for generations.",
+        "articleTitle": "Zootopia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Zootopia",
+        "videoTitle": "How Zootopia's World and Climate Zones Were Designed",
+        "videoChannel": "Walt Disney Animation Studios",
+        "videoSearchQuery": "Zootopia Disney Judy Hopps Nick Wilde world building"
+      }
+    },
+    {
+      "id": "msnct26-p16-t06",
+      "category": "Mythology & Religion",
+      "answer": "elephants",
+      "acceptable": [
+        "elephants",
+        "elephant"
+      ],
+      "clues": {
+        "gold": "A figure with the head of this animal was mocked by the moon for falling off of his mouse mount and bursting his stomach. A multi-headed, pure white one of these animals with 10 teeth representing different directions who serves as the mount of Indra is named Airavata.",
+        "silver": "The Mahabharata was written down by a god with the head of this animal.",
+        "bronze": "The Hindu god Ganesh had the head of—for 10 points—what long-trunked mammal?"
+      },
+      "explainer": {
+        "summary": "Elephants hold deep symbolic importance in Hindu mythology as emblems of wisdom, strength, and royalty. The beloved remover of obstacles, Ganesha (or Ganesh), has an elephant head and famously broke off one of his tusks to use as a pen to transcribe the epic Mahabharata.",
+        "funFact": "According to Hindu myth, Indra's divine white mount Airavata emerged from the Churning of the Ocean of Milk and helps produce rain clouds.",
+        "articleTitle": "Ganesha",
+        "articleUrl": "https://en.wikipedia.org/wiki/Ganesha",
+        "videoTitle": "Why Does Ganesha Have an Elephant Head?",
+        "videoChannel": "Mythology & Fiction Explained",
+        "videoSearchQuery": "Ganesha Airavata Hindu mythology elephants explained"
+      }
+    },
+    {
+      "id": "msnct26-p16-t15",
+      "category": "Mythology & Religion",
+      "answer": "Mecca",
+      "acceptable": [
+        "Mecca",
+        "Makkah"
+      ],
+      "clues": {
+        "gold": "A grand cloth unique to this city called the kiswah is adorned in ornate thuluth. Many visitors to this city temporarily leave it to go to a tent city in Mina to take part in the Stoning of the Devil.",
+        "silver": "People wear ihram during a trip to this city so that they can walk between its hills of Safa and Marwah and circle the Kaaba.",
+        "bronze": "Pilgrims on the hajj travel to—for 10 points—what holiest city in Islam?"
+      },
+      "explainer": {
+        "summary": "Mecca, located in western Saudi Arabia, is the birthplace of the Prophet Muhammad and the holiest city in Islam. Every year, millions of Muslims travel there for the hajj pilgrimage, circling the cube-shaped Kaaba inside the Great Mosque and performing ancient rites.",
+        "funFact": "Muslims all around the world face toward the Kaaba in Mecca—a direction called the qibla—during their five daily prayers.",
+        "articleTitle": "Mecca",
+        "articleUrl": "https://en.wikipedia.org/wiki/Mecca",
+        "videoTitle": "Inside the Hajj Pilgrimage to Mecca",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Mecca Kaaba Hajj pilgrimage Islam explained for students"
+      }
+    },
+    {
+      "id": "msnct26-p16-t16",
+      "category": "Current Events",
+      "answer": "Nepal",
+      "acceptable": [
+        "Nepal",
+        "Federal Democratic Republic of Nepal",
+        "Sanghiya Loktantrik Ganatantra Nepal"
+      ],
+      "clues": {
+        "gold": "A pair of hashtags denouncing nepotism rose in popularity in this country just as a ban on 26 social media platforms took effect in September 2025.",
+        "silver": "After setting several luxury hotels on fire, protestors dubbed \"Gen Z\" selected a new prime minister of this country via a Discord poll.",
+        "bronze": "Sushila Karki pledged to hand over power within six months in—for 10 points—what South Asian country that borders Tibet and India?"
+      },
+      "explainer": {
+        "summary": "Nepal is a landlocked Himalayan nation tucked between India and Tibet (China), home to Mount Everest. In September 2025, youth-led protests sparked by a sweeping social media ban toppled the government and led to former Chief Justice Sushila Karki becoming interim prime minister.",
+        "funFact": "Nepal is the only country in the world whose national flag is not a rectangle—it is made of two stacked crimson triangles!",
+        "articleTitle": "Nepal",
+        "articleUrl": "https://en.wikipedia.org/wiki/Nepal",
+        "videoTitle": "Nepal's 2025 Gen Z Protests and Interim Government Explained",
+        "videoChannel": "TLDR News Global",
+        "videoSearchQuery": "Nepal 2025 Gen Z protests Sushila Karki news explained"
+      }
+    },
+    {
+      "id": "msnct26-p16-t18",
+      "category": "Current Events",
+      "answer": "Colorado Rockies",
+      "acceptable": [
+        "Colorado Rockies",
+        "Rockies",
+        "Colorado"
+      ],
+      "clues": {
+        "gold": "In 1993 this team set MLB's all-time season attendance record in its first-ever season, which was also the first season for the Marlins. In its 2025 season, this team, which has never won a division title, won only 8 of its first 50 games.",
+        "silver": "This team installed a baseball humidor in its home ballpark, the extremely home run-friendly Coors Field.",
+        "bronze": "For 10 points, what National League team plays a \"mile high\" in Denver?"
+      },
+      "explainer": {
+        "summary": "The Colorado Rockies are Denver's Major League Baseball franchise, joining the National League as an expansion team in 1993. Because Denver sits a mile above sea level, the thinner air makes baseballs fly farther at Coors Field, prompting the team to store game balls in a special humidor.",
+        "funFact": "A row of purple seats in the upper deck of Coors Field marks the exact elevation of 5,280 feet—one mile—above sea level.",
+        "articleTitle": "Colorado Rockies",
+        "articleUrl": "https://en.wikipedia.org/wiki/Colorado_Rockies",
+        "videoTitle": "Why Baseballs Fly Farther at Coors Field",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Colorado Rockies Coors Field altitude humidor baseball science"
+      }
+    },
+    {
+      "id": "msnct26-p16-t21",
+      "category": "Current Events",
+      "answer": "Watson",
+      "acceptable": [
+        "Watson",
+        "Dr. Watson",
+        "Dr. John Watson",
+        "John Watson",
+        "Thomas Watson",
+        "Thomas John Watson",
+        "Thomas John Watson Sr.",
+        "John Broadus Watson"
+      ],
+      "clues": {
+        "gold": "A businessman with this last name, Thomas, provided data processing technology to Nazi Germany as CEO of IBM. Rosalie Rayner and a man with this surname used loud noises to induce a fear of furry objects in a child known as \"Little Albert.\"",
+        "silver": "A fictional character with this surname is a surgeon who moves into 221B Baker Street.",
+        "bronze": "For 10 points, give this surname of the physician who is the confidant of Sherlock Holmes."
+      },
+      "explainer": {
+        "summary": "This common-link question connects three famous Watsons: IBM's longtime CEO Thomas J. Watson, behaviorist psychologist John B. Watson (known for the Little Albert experiment), and Arthur Conan Doyle's fictional army doctor John H. Watson, who narrates Sherlock Holmes's adventures.",
+        "funFact": "IBM named its famous Jeopardy!-winning artificial intelligence computer 'Watson' after company founder Thomas J. Watson—not Sherlock Holmes's sidekick!",
+        "articleTitle": "Dr. Watson",
+        "articleUrl": "https://en.wikipedia.org/wiki/Dr._Watson",
+        "videoTitle": "Who Was the Real Inspiration for Dr. Watson?",
+        "videoChannel": "Mental Floss",
+        "videoSearchQuery": "Dr John Watson Sherlock Holmes John B Watson Thomas Watson IBM"
+      }
+    },
+    {
+      "id": "msnct26-p17-t01",
+      "category": "Mythology & Religion",
+      "answer": "Asgard",
+      "acceptable": [
+        "Asgard",
+        "Asgardr"
+      ],
+      "clues": {
+        "gold": "After taking the \"paths of the serpent\" to this realm, a king meets a man juggling seven daggers in a shield-roofed hall. A deity shape-shifted into a mare to hamper the building of walls around this realm, leading to the birth of Sleipnir.",
+        "silver": "The Bifrost bridge, guarded by Heimdall, connects the earthly realm of humans to this place.",
+        "bronze": "Valhalla is found within—for 10 points—what realm of the gods in Norse mythology?"
+      },
+      "explainer": {
+        "summary": "Asgard is the heavenly fortress and home of the Aesir gods—including Odin, Thor, and Frigg—in Norse mythology, connected to the human world of Midgard by the rainbow bridge Bifrost.",
+        "funFact": "In Norse myth, Loki tricked a giant builder's magical stallion Svadilfari by turning into a mare, which caused the giant to miss his deadline to finish Asgard's wall—and led to the birth of Odin's eight-legged horse, Sleipnir.",
+        "articleTitle": "Asgard",
+        "articleUrl": "https://en.wikipedia.org/wiki/Asgard",
+        "videoTitle": "Norse Mythology: Asgard and the Nine Realms Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Asgard Norse mythology nine realms explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p17-t02",
+      "category": "Mythology & Religion",
+      "answer": "Joseph Smith",
+      "acceptable": [
+        "Joseph Smith",
+        "Joseph Smith Jr.",
+        "Smith"
+      ],
+      "clues": {
+        "gold": "This man and Sidney Rigdon were blamed for the failure of a bank in Kirtland, Ohio. This man and his brother Hyrum were jailed in Carthage after ordering the destruction of a newspaper run by dissidents in Nauvoo.",
+        "silver": "This man, who was killed by a mob in Illinois in 1844, claimed to find a book of golden plates in western New York after being directed by the angel Moroni.",
+        "bronze": "For 10 points, name this founder of Mormonism."
+      },
+      "explainer": {
+        "summary": "Joseph Smith Jr. founded the Church of Jesus Christ of Latter-day Saints (Mormonism) in 1830 after publishing the Book of Mormon, which he said he translated from golden plates shown to him by the angel Moroni.",
+        "funFact": "After Joseph Smith's death in Carthage, Illinois, Brigham Young led thousands of Latter-day Saints west along the Mormon Trail to settle in Utah's Salt Lake Valley.",
+        "articleTitle": "Joseph Smith",
+        "articleUrl": "https://en.wikipedia.org/wiki/Joseph_Smith",
+        "videoTitle": "History of the Mormon Trail and Joseph Smith",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Joseph Smith founder of Mormonism history explained"
+      }
+    },
+    {
+      "id": "msnct26-p17-t04",
+      "category": "Current Events",
+      "answer": "eyeglasses",
+      "acceptable": [
+        "eyeglasses",
+        "glasses",
+        "bifocals",
+        "bifocal glasses",
+        "spectacles",
+        "recumbent glasses",
+        "reading glasses"
+      ],
+      "clues": {
+        "gold": "On these objects, \"riding bow,\" \"convertible,\" and \"library\" are types of \"temples\" that are distinguished by their material and bends. \"Recumbent\" types of these objects were designed to help bedridden individuals be able to read.",
+        "silver": "Benjamin Franklin is credited with inventing one type of these things with two distinct corrective areas.",
+        "bronze": "For 10 points, optometrists give prescriptions for what accessories that help people see?"
+      },
+      "explainer": {
+        "summary": "Eyeglasses use curved lenses to bend light so it focuses properly on the eye's retina, correcting nearsightedness, farsightedness, and astigmatism.",
+        "funFact": "In the 1780s, Benjamin Franklin grew tired of switching between two pairs of spectacles, so he cut the lenses in half and combined them in one frame to invent bifocals.",
+        "articleTitle": "Glasses",
+        "articleUrl": "https://en.wikipedia.org/wiki/Glasses",
+        "videoTitle": "How Do Glasses Help Us See?",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "how do eyeglasses work science explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p17-t08",
+      "category": "Current Events",
+      "answer": "Tampa Bay Buccaneers",
+      "acceptable": [
+        "Tampa Bay Buccaneers",
+        "Tampa Bay",
+        "Buccaneers",
+        "Tampa",
+        "Bucs"
+      ],
+      "clues": {
+        "gold": "This team, which has the worst all-time winning percentage of any NFL team, lost 26 straight games in its first two seasons. It was the first team to win a Super Bowl in its home stadium, doing so after the COVID-impacted 2020 season.",
+        "silver": "This team won that Super Bowl over the Chiefs with a 43-year-old quarterback who had recently left New England.",
+        "bronze": "Tom Brady ended his NFL career with—for 10 points—what team in Florida?"
+      },
+      "explainer": {
+        "summary": "The Tampa Bay Buccaneers are an NFL franchise in Florida that won Super Bowl XXXVII and Super Bowl LV, the latter led by veteran quarterback Tom Brady at their home stadium.",
+        "funFact": "Raymond James Stadium in Tampa features a 103-foot replica pirate ship in the north end zone that fires replica cannons whenever the Buccaneers score.",
+        "articleTitle": "Tampa Bay Buccaneers",
+        "articleUrl": "https://en.wikipedia.org/wiki/Tampa_Bay_Buccaneers",
+        "videoTitle": "Tampa Bay Buccaneers Super Bowl LV Story",
+        "videoChannel": "NFL",
+        "videoSearchQuery": "Tampa Bay Buccaneers Tom Brady Super Bowl LV highlights history"
+      }
+    },
+    {
+      "id": "msnct26-p17-t16",
+      "category": "Current Events",
+      "answer": "Claude",
+      "acceptable": [
+        "Claude",
+        "Claude Mythos"
+      ],
+      "clues": {
+        "gold": "A spinoff of this model became the first to achieve end-to-end solution of the \"Last Ones\" cyber range. Mythos is a version of this model focused on finding security vulnerabilities.",
+        "silver": "In May 2026 this model was given a feminine form of its name and dubbed \"conscious\" by Richard Dawkins.",
+        "bronze": "The Amodei siblings run the company Anthropic, which maintains—for 10 points—what large language model known by a French name?"
+      },
+      "explainer": {
+        "summary": "Claude is a family of large language models developed by the AI safety company Anthropic, co-founded by siblings Dario and Daniela Amodei.",
+        "funFact": "The model is named in honor of Claude Shannon, the 20th-century American mathematician known as the \"father of information theory.\"",
+        "articleTitle": "Claude (language model)",
+        "articleUrl": "https://en.wikipedia.org/wiki/Claude_(language_model)",
+        "videoTitle": "What Are Large Language Models?",
+        "videoChannel": "3Blue1Brown",
+        "videoSearchQuery": "Anthropic Claude AI large language model explained"
+      }
+    },
+    {
+      "id": "msnct26-p17-t21",
+      "category": "Current Events",
+      "answer": "cats",
+      "acceptable": [
+        "cats",
+        "cat",
+        "kittens",
+        "kitten",
+        "felines",
+        "feline",
+        "kitty",
+        "kitties"
+      ],
+      "clues": {
+        "gold": "One of these animals collects Shinies for Crow after falling out of a building at the beginning of a 2024 game set in a \"Big City.\" In a 2026 game from Super Meat Boy creator Edmund McMillen, the player breeds these animals for combat.",
+        "silver": "B-12 helps one of these animals defeat Zurks and talk to robots in a 2022 post-apocalyptic adventure game.",
+        "bronze": "For 10 points, what animals are the subject of such games as Mewgenics and Stray?"
+      },
+      "explainer": {
+        "summary": "Domestic cats have starred in several hit indie video games—including Stray, Little Kitty, Big City, and Mewgenics—where players explore cities and solve puzzles from a feline perspective.",
+        "funFact": "To make the orange tabby in Stray move realistically, the game's developers studied real studio cats—including an adopted stray named Murtaugh.",
+        "articleTitle": "Cat",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cat",
+        "videoTitle": "How Developers Animated the Cat in Stray",
+        "videoChannel": "IGN",
+        "videoSearchQuery": "Stray video game Little Kitty Big City cats explained"
+      }
+    },
+    {
+      "id": "msnct26-p18-t08",
+      "category": "Current Events",
+      "answer": "New Jersey",
+      "acceptable": [
+        "New Jersey",
+        "NJ"
+      ],
+      "clues": {
+        "gold": "A 2024 injunction in this state prevented the use of \"county line\" ballots that advantaged machine-backed candidates.",
+        "silver": "In 2024 Tammy Murphy, the wife of this state's former governor, ran to replace a senator who was later convicted of taking bribes from Egypt, Robert Menendez.",
+        "bronze": "For 10 points, Senator Cory Booker is running for re-election in what state whose governor, Mikie Sherrill, now serves in Trenton?"
+      },
+      "explainer": {
+        "summary": "New Jersey is the Mid-Atlantic U.S. state whose capital is Trenton, recently in the news for ending \"county line\" primary ballots, the bribery conviction of Senator Robert Menendez, and the election of Governor Mikie Sherrill.",
+        "funFact": "New Jersey is the most densely populated state in the United States and is nicknamed the Garden State.",
+        "articleTitle": "New Jersey",
+        "articleUrl": "https://en.wikipedia.org/wiki/New_Jersey",
+        "videoTitle": "New Jersey State Facts and Government",
+        "videoChannel": "Homeschool Pop",
+        "videoSearchQuery": "New Jersey Trenton state government facts for kids"
+      }
+    },
+    {
+      "id": "msnct26-p18-t20",
+      "category": "Current Events",
+      "answer": "A Christmas Story",
+      "acceptable": [
+        "A Christmas Story",
+        "Christmas Story"
+      ],
+      "clues": {
+        "gold": "This film's protagonist imagines his mother and teacher taunting him in unison after he receives his essay back with a grade of C+. In this film, Mr. Parker wins \"a major award\" that consists of a table lamp shaped like a woman's leg.",
+        "silver": "In this film, the protagonist is repeatedly told \"you'll shoot your eye out\" after requesting a Red Ryder.",
+        "bronze": "For 10 points, name the classic 1983 holiday film in which Ralphie wants a BB gun."
+      },
+      "explainer": {
+        "summary": "A Christmas Story is a beloved 1983 comedy film based on Jean Shepherd's humorous essays about 9-year-old Ralphie Parker trying to get a Red Ryder BB gun for Christmas.",
+        "funFact": "The house used for exterior filming in Cleveland, Ohio, is now a museum where fans can visit and even stay overnight.",
+        "articleTitle": "A Christmas Story",
+        "articleUrl": "https://en.wikipedia.org/wiki/A_Christmas_Story",
+        "videoTitle": "The Story Behind A Christmas Story",
+        "videoChannel": "WatchMojo",
+        "videoSearchQuery": "A Christmas Story 1983 movie facts trivia"
+      }
+    },
+    {
+      "id": "msnct26-p18-t21",
+      "category": "Current Events",
+      "answer": "Jordan",
+      "acceptable": [
+        "Jordan",
+        "Michael Jordan",
+        "Michael Jeffrey Jordan",
+        "Michael B. Jordan",
+        "Michael Bakari Jordan",
+        "Barbara Jordan",
+        "Barbara Charline Jordan"
+      ],
+      "clues": {
+        "gold": "A Texas congresswoman with this surname asked if the Constitution \"should be abandoned to a 20th-century paper shredder\" in a speech opening impeachment hearings against Richard Nixon. An actor with this surname played boxer Donnie Creed in and directed Creed III.",
+        "silver": "A basketball guard with this surname won six titles with Scottie Pippen on the Chicago Bulls.",
+        "bronze": "For 10 points, what is the surname of NBA legend Michael?"
+      },
+      "explainer": {
+        "summary": "Jordan is the shared last name of pioneering Texas congresswoman Barbara Jordan, acclaimed actor-director Michael B. Jordan, and six-time NBA champion Michael Jordan.",
+        "funFact": "Barbara Jordan was the first African American woman elected to the U.S. House of Representatives from a Southern state and later received the Presidential Medal of Freedom.",
+        "videoTitle": "Michael Jordan and Barbara Jordan: Icons Sharing a Name",
+        "videoChannel": "NBA",
+        "videoSearchQuery": "Michael Jordan Chicago Bulls NBA career highlights"
+      }
+    },
+    {
+      "id": "msnct26-p18-t22",
+      "category": "Current Events",
+      "answer": "food",
+      "acceptable": [
+        "food",
+        "World Food Programme",
+        "World Food Program",
+        "WFP"
+      ],
+      "clues": {
+        "gold": "The provision of this type of good is the subject of Sustainable Development Goal 2.",
+        "silver": "John McCain's widow Cindy is the executive director of an organization named for this good, which was awarded the Nobel Peace Prize in 2020 and which seeks to respond to the effects of disasters like locust swarms on agriculture.",
+        "bronze": "For 10 points, the U.N. operates a \"world programme\" named after what essential good that provides sustenance to humans?"
+      },
+      "explainer": {
+        "summary": "The United Nations World Food Programme (WFP) is the world's largest humanitarian organization fighting hunger and delivering emergency food assistance, winning the 2020 Nobel Peace Prize.",
+        "funFact": "U.N. Sustainable Development Goal 2 is called \"Zero Hunger\" and aims to end hunger and improve nutrition worldwide.",
+        "articleTitle": "Food",
+        "articleUrl": "https://en.wikipedia.org/wiki/Food",
+        "videoTitle": "How the World Food Programme Fights Global Hunger",
+        "videoChannel": "World Food Programme",
+        "videoSearchQuery": "United Nations World Food Programme Zero Hunger explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p19-t02",
+      "category": "Current Events",
+      "answer": "Billie Eilish",
+      "acceptable": [
+        "Eilish",
+        "Billie Eilish Pirate Baird O'Connell",
+        "O'Connell"
+      ],
+      "clues": {
+        "gold": "This singer reflected on her relationship with Devon Lee Carlson in a song that regretfully imagines her \"crying in the hotel\" on \"Valentine's Day.\"",
+        "silver": "This artist sings \"if I'm turning blue, please don't save me\" since \"there's nothing left to lose without my baby\" in a song that repeats \"we should stick together.\"",
+        "bronze": "The 2024 album Hit Me Hard and Soft is by—for 10 points—what singer of such hits as \"Wildflower\" and \"Birds of a Feather\"?"
+      },
+      "explainer": {
+        "summary": "Billie Eilish is an American singer-songwriter who rose to fame as a teenager and writes most of her music with her brother Finneas. Her third studio album, Hit Me Hard and Soft (2024), featured chart-topping hits like \"Birds of a Feather\" and \"Wildflower.\"",
+        "funFact": "Billie Eilish became the youngest person ever to win two Academy Awards for Best Original Song, winning for \"No Time to Die\" and \"What Was I Made For?\"",
+        "articleTitle": "Billie Eilish",
+        "articleUrl": "https://en.wikipedia.org/wiki/Billie_Eilish",
+        "videoTitle": "Billie Eilish Biography and Musical Style",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Billie Eilish biography and Hit Me Hard and Soft explained"
+      }
+    },
+    {
+      "id": "msnct26-p19-t07",
+      "category": "Current Events",
+      "answer": "Uganda",
+      "acceptable": [
+        "Republic of Uganda",
+        "Jamhuri ya Uganda"
+      ],
+      "clues": {
+        "gold": "An effort to overturn this country's 2014 Anti-Homosexuality Act was led by Pepe Julian Onziema, who was interviewed on NBS Television by Simon Kaggwa Njala in a now-viral video.",
+        "silver": "A law enacted in 2023 in this Christian-majority country makes \"aggravated homosexuality\" punishable by death.",
+        "bronze": "The fundamentalist Lord's Resistance Army has opposed Yoweri Museveni's government in—for 10 points—what country governed from Kampala?"
+      },
+      "explainer": {
+        "summary": "Uganda is a landlocked East African country whose capital is Kampala and which has been led by President Yoweri Museveni since 1986. In 2023, Uganda drew widespread international attention for enacting one of the world's strictest anti-LGBTQ+ laws.",
+        "funFact": "Uganda sits along the equator and borders Lake Victoria, the largest lake in Africa and the main reservoir of the Nile River.",
+        "articleTitle": "Uganda",
+        "articleUrl": "https://en.wikipedia.org/wiki/Uganda",
+        "videoTitle": "Geography Now: Uganda",
+        "videoChannel": "Geography Now",
+        "videoSearchQuery": "Uganda geography history and government overview"
+      }
+    },
+    {
+      "id": "msnct26-p19-t13",
+      "category": "Current Events",
+      "answer": "Carlos Alcaraz",
+      "acceptable": [
+        "Alcaraz",
+        "Carlos Alcaraz Garfia"
+      ],
+      "clues": {
+        "gold": "After this athlete's brother had a mishap with clippers in August 2025, this athlete wore a buzzcut hairstyle for a first-round match against Reilly Opelka.",
+        "silver": "At the 2025 U.S. Open, this athlete secured his first hard-court win over Novak Djokovic en route to the men's singles title.",
+        "bronze": "In 2025, the men's tennis Grand Slam titles were split between Italian rival Jannik Sinner and—for 10 points—what Spanish player?"
+      },
+      "explainer": {
+        "summary": "Carlos Alcaraz is a Spanish professional tennis player known for his explosive speed, power, and rivalry with Italian star Jannik Sinner. In 2025, Alcaraz captured the French Open and U.S. Open titles, continuing his meteoric rise as one of tennis's youngest all-surface champions.",
+        "funFact": "In 2022, at just 19 years old, Alcaraz won his first U.S. Open and became the youngest men's World No. 1 in ATP rankings history.",
+        "articleTitle": "Carlos Alcaraz",
+        "articleUrl": "https://en.wikipedia.org/wiki/Carlos_Alcaraz",
+        "videoTitle": "Carlos Alcaraz Tennis Highlights and Career",
+        "videoChannel": "US Open Tennis Championships",
+        "videoSearchQuery": "Carlos Alcaraz 2025 US Open tennis highlights"
+      }
+    },
+    {
+      "id": "msnct26-p19-t15",
+      "category": "Mythology & Religion",
+      "answer": "Noah",
+      "acceptable": [
+        "Noah's ark"
+      ],
+      "clues": {
+        "gold": "This man is the first to be told \"whoever sheds human blood, by humans shall their blood be shed.\" God sends a sign to this man in the form of a rainbow. After getting drunk on wine and laying naked, he utters a curse on Canaan as a punishment for his son, Ham.",
+        "silver": "This man releases a raven and a dove to see if it is safe to return to land.",
+        "bronze": "For 10 points, what character from the Book of Genesis builds an ark before a flood?"
+      },
+      "explainer": {
+        "summary": "In the Book of Genesis, Noah is a righteous patriarch whom God instructs to build a massive ark to save his family and pairs of animals from a great flood. After the waters recede and a dove returns with an olive leaf, God sets a rainbow in the sky as a covenant never to destroy the earth by flood again.",
+        "funFact": "Similar ancient flood stories appear in many cultures around the world, including the Mesopotamian Epic of Gilgamesh, where the survivor is named Utnapishtim.",
+        "articleTitle": "Noah",
+        "articleUrl": "https://en.wikipedia.org/wiki/Noah",
+        "videoTitle": "The Story of Noah and the Flood",
+        "videoChannel": "UsefulCharts",
+        "videoSearchQuery": "Noah and the Great Flood Book of Genesis explained"
+      }
+    },
+    {
+      "id": "msnct26-p19-t21",
+      "category": "Current Events",
+      "answer": "Andrew Cuomo",
+      "acceptable": [
+        "Cuomo",
+        "Andrew Mark Cuomo"
+      ],
+      "clues": {
+        "gold": "This politician was accused of using taxpayer dollars to write the book American Crisis about the COVID pandemic. A 2024 congressional report concluded that this founder of the Fight and Deliver Party downplayed mass deaths in nursing homes.",
+        "silver": "Eric Adams endorsed this man's campaign against Democratic nominee Zohran Mamdani.",
+        "bronze": "For 10 points, in 2025 what former governor ran as an independent for mayor of New York City?"
+      },
+      "explainer": {
+        "summary": "Andrew Cuomo served as governor of New York from 2011 until his resignation in 2021 amid multiple controversies, including scrutiny over COVID-19 nursing home data. In 2025, after losing the Democratic primary to Zohran Mamdani, Cuomo ran as an independent candidate for mayor of New York City.",
+        "funFact": "Andrew Cuomo is the son of Mario Cuomo, who also served three terms as governor of New York from 1983 to 1994.",
+        "articleTitle": "Andrew Cuomo",
+        "articleUrl": "https://en.wikipedia.org/wiki/Andrew_Cuomo",
+        "videoTitle": "2025 New York City Mayoral Race Explained",
+        "videoChannel": "PBS NewsHour",
+        "videoSearchQuery": "Andrew Cuomo 2025 New York City mayor race"
+      }
+    },
+    {
+      "id": "msnct26-p20-t03",
+      "category": "Current Events",
+      "answer": "Rudolph",
+      "acceptable": [
+        "Rudolph",
+        "Rudolph the Red-Nosed Reindeer"
+      ],
+      "clues": {
+        "gold": "This character happily jumps in the air and shouts \"I'm cute!\" after Clarice calls him cute. This character leaves King Moonracer's domain alone, worried that he will attract the vicious Bumble.",
+        "silver": "Along with aspiring dentist Hermey and prospector Yukon Cornelius, this son of Donner ends up on the Island of Misfit Toys.",
+        "bronze": "A 1964 stop-motion Christmas TV special is about—for 10 points—what red-nosed reindeer?"
+      },
+      "explainer": {
+        "summary": "Rudolph the Red-Nosed Reindeer was created in 1939 by Robert L. May for Montgomery Ward department stores and became famous through a 1949 song and the classic 1964 Rankin/Bass stop-motion television special. His glowing nose saves Christmas by guiding Santa's sleigh through a blizzard.",
+        "funFact": "The 1964 television special is the longest continuously running Christmas TV special in U.S. history.",
+        "articleTitle": "Rudolph the Red-Nosed Reindeer",
+        "articleUrl": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer",
+        "videoTitle": "The History of Rudolph the Red-Nosed Reindeer",
+        "videoChannel": "History",
+        "videoSearchQuery": "history of Rudolph the Red-Nosed Reindeer 1964 special"
+      }
+    },
+    {
+      "id": "msnct26-p20-t07",
+      "category": "Current Events",
+      "answer": "Viktor Orbán",
+      "acceptable": [
+        "Viktor Orbán",
+        "Viktor Orban",
+        "Orbán",
+        "Orban",
+        "Viktor Mihály Orbán",
+        "Viktor Mihaly Orban"
+      ],
+      "clues": {
+        "gold": "This world leader was praised by Rod Dreher, the author of The Benedict Option, after a stint at a think tank this man supported. This prime minister, who set up billboards denouncing his former mentor George Soros, was the opening speaker at CPAC in 2022.",
+        "silver": "This proponent of \"illiberal democracy\" consistently opposed EU assistance to Ukraine.",
+        "bronze": "For 10 points, what head of the Fidesz party was a far-right leader of Hungary?"
+      },
+      "explainer": {
+        "summary": "Viktor Orbán is a Hungarian politician and leader of the Fidesz party who served as Prime Minister of Hungary from 1998 to 2002 and again beginning in 2010. He became internationally known for promoting 'illiberal democracy' and frequently clashing with European Union leaders.",
+        "funFact": "Earlier in his youth, Orbán began his political career as a pro-democracy student activist calling for Soviet troops to leave Hungary in 1989.",
+        "articleTitle": "Viktor Orbán",
+        "articleUrl": "https://en.wikipedia.org/wiki/Viktor_Orb%C3%A1n",
+        "videoTitle": "Who Is Hungary's Viktor Orbán?",
+        "videoChannel": "DW News",
+        "videoSearchQuery": "Viktor Orban Hungary Fidesz explained"
+      }
+    },
+    {
+      "id": "msnct26-p20-t10",
+      "category": "Current Events",
+      "answer": "cheetah",
+      "acceptable": [
+        "cheetah",
+        "cheetahs",
+        "Acinonyx jubatus",
+        "Chester Cheetah",
+        "Chester the Cheetah"
+      ],
+      "clues": {
+        "gold": "In the anime Hunter x Hunter, a Chimera Ant that is half this animal is caught by the smoke-wielding Morel in an alternate dimension. Two of these animals pull a chariot in Titian's 1523 painting Bacchus and Ariadne.",
+        "silver": "\"Stutter-barks\" or \"chirps\" are sounds made by this animal, the primary predator of Thomson's gazelles.",
+        "bronze": "Frito-Lay's brand of cheese puffs are represented by a mascot based on—for 10 points—what speediest feline?"
+      },
+      "explainer": {
+        "summary": "The cheetah (Acinonyx jubatus) is the fastest land animal on Earth, capable of sprinting up to 70 miles per hour in short bursts. It has inspired everything from Renaissance paintings to Chester Cheetah, the mascot for Cheetos.",
+        "funFact": "Unlike lions and tigers, cheetahs cannot roar—instead, they purr, chirp, and make bird-like vocalizations.",
+        "articleTitle": "Cheetah",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cheetah",
+        "videoTitle": "Cheetahs 101",
+        "videoChannel": "Nat Geo WILD",
+        "videoSearchQuery": "cheetahs 101 National Geographic fastest land animal"
+      }
+    },
+    {
+      "id": "msnct26-p20-t15",
+      "category": "Social Science",
+      "answer": "Max Weber",
+      "acceptable": [
+        "Max Weber",
+        "Weber",
+        "Maximilian Karl Emil Weber"
+      ],
+      "clues": {
+        "gold": "This thinker created a tripartite classification of \"legitimate rule,\" which he detailed in an essay predicting a \"polar night of icy darkness and hardness.\"",
+        "silver": "This thinker described bureaucratic rationality as creating an \"iron cage\" in a book which argued that Calvinism drove the development of free market economics.",
+        "bronze": "For 10 points, name this German sociologist who wrote The Protestant Ethic and the Spirit of Capitalism."
+      },
+      "explainer": {
+        "summary": "Max Weber was a foundational German sociologist who studied how religion, law, and bureaucracy shape modern society. In The Protestant Ethic and the Spirit of Capitalism, he argued that Protestant work habits helped fuel the rise of modern capitalism.",
+        "funFact": "Weber defined the state as the institution that holds a 'monopoly on the legitimate use of physical force' within a given territory.",
+        "articleTitle": "Max Weber",
+        "articleUrl": "https://en.wikipedia.org/wiki/Max_Weber",
+        "videoTitle": "Max Weber & Modernity: Crash Course Sociology",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Max Weber Crash Course Sociology"
+      }
+    },
+    {
+      "id": "msnct26-p20-t18",
+      "category": "Current Events",
+      "answer": "Cynthia Erivo",
+      "acceptable": [
+        "Cynthia Erivo",
+        "Erivo",
+        "Cynthia Chinasaokwu Onyedinmanasu Owezuke Amarachukwu Echimino Erivo"
+      ],
+      "clues": {
+        "gold": "In 2024 this woman said that a fan-made edit of a movie poster that hid her eyes was the \"wildest, the most offensive thing.\" This woman played the Blue Fairy in the 2022 live-action version of Pinocchio.",
+        "silver": "This actress played a woman who releases a caged lion cub from Shiz University in a film in which she sings \"Defying Gravity.\"",
+        "bronze": "For 10 points, what British actress of Nigerian heritage plays Elphaba in the Wicked movies?"
+      },
+      "explainer": {
+        "summary": "Cynthia Erivo is an acclaimed British actress and singer who starred as Elphaba Thropp in the film adaptations of Wicked. She previously earned Tony, Grammy, and Daytime Emmy awards for her role as Celie in the Broadway revival of The Color Purple.",
+        "funFact": "With a Tony, Grammy, and Emmy already won, Cynthia Erivo needs only an Academy Award to achieve EGOT status.",
+        "articleTitle": "Cynthia Erivo",
+        "articleUrl": "https://en.wikipedia.org/wiki/Cynthia_Erivo",
+        "videoTitle": "Cynthia Erivo on Playing Elphaba in Wicked",
+        "videoChannel": "Universal Pictures",
+        "videoSearchQuery": "Cynthia Erivo Wicked Elphaba Defying Gravity"
+      }
+    },
+    {
+      "id": "msnct26-p20-t24",
+      "category": "Mythology & Religion",
+      "answer": "Sisyphus",
+      "acceptable": [
+        "Sisyphus",
+        "Sísuphos",
+        "Sisuphos"
+      ],
+      "clues": {
+        "gold": "This figure received a spring from the river god Asopus in exchange for revealing the location of Asopus's daughter Aegina. This man's wife threw his corpse into the middle of a public square after he claimed to be testing her love.",
+        "silver": "Thanatos was chained up by this figure, who was sent to Tartarus for cheating death multiple times.",
+        "bronze": "For 10 points, what Greek king was condemned to roll a boulder up a hill for eternity?"
+      },
+      "explainer": {
+        "summary": "Sisyphus was the cunning mythological king of Corinth who angered the gods by betraying Zeus's secrets and twice tricking death. As punishment in the underworld, he was forced to push a massive boulder up a steep hill only to watch it roll back down forever.",
+        "funFact": "Today, any endless and pointless task is called 'Sisyphean' in reference to his eternal punishment.",
+        "articleTitle": "Sisyphus",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sisyphus",
+        "videoTitle": "The Myth of Sisyphus",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "myth of Sisyphus TED-Ed Greek mythology"
+      }
+    },
+    {
+      "id": "msnct26-p21-t02",
+      "category": "Mythology & Religion",
+      "answer": "Typhon",
+      "acceptable": [
+        "Typhon",
+        "Typhoeus",
+        "Typhaon",
+        "Typhos"
+      ],
+      "clues": {
+        "gold": "The Iliad says that this figure's \"couch\" is in the land of the Arimoi. In the Dionysiaca, Pan gives Cadmus pipes to distract this figure.",
+        "silver": "Out of anger over the deaths of the Giants, Gaia birthed this figure, who himself sired such offspring as the dragon Ladon and the Nemean Lion with Echidna.",
+        "bronze": "Zeus's sinews were cut out during a fight with—for 10 points—what serpentine monster who was buried under Mount Etna?"
+      },
+      "explainer": {
+        "summary": "Typhon was the deadliest monster in Greek mythology, born to Gaia to challenge the Olympian gods. After a fierce battle in which Typhon temporarily stole Zeus's sinews, Zeus trapped him beneath Sicily's Mount Etna.",
+        "funFact": "Ancient Greeks blamed Mount Etna's volcanic eruptions and fiery blasts on Typhon struggling beneath the mountain, and his name is linked to the word \"typhoon.\"",
+        "articleTitle": "Typhon",
+        "articleUrl": "https://en.wikipedia.org/wiki/Typhon",
+        "videoTitle": "Typhon: The Deadliest Monster in Greek Mythology",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Typhon Greek mythology monster Mount Etna explained"
+      }
+    },
+    {
+      "id": "msnct26-p21-t08",
+      "category": "Current Events",
+      "answer": "Five Nights at Freddy's",
+      "acceptable": [
+        "Five Nights at Freddy's",
+        "Five Nights at Freddys",
+        "FNAF",
+        "Five Nights at Freddy's: Secret of the Mimic"
+      ],
+      "clues": {
+        "gold": "In one game in this series, a technician named Arnold uses a Data Diver as he explores the factory of Murray's Costume Manor.",
+        "silver": "Audience reaction to the cast of the game Chipper & Sons Lumber Co. inspired this series, whose most recent entry is Secret of the Mimic.",
+        "bronze": "Serial killer William Afton is the main antagonist of—for 10 points—what Scott Cawthon horror series set in a pizzeria filled with haunted animatronics?"
+      },
+      "explainer": {
+        "summary": "Five Nights at Freddy's (FNAF) is a hit survival horror game franchise created by Scott Cawthon in 2014. Players typically act as night guards trying to survive haunted animatronic mascots tied to the villain William Afton.",
+        "funFact": "Scott Cawthon came up with the idea after players joked that the cute beaver characters in his earlier family-friendly game looked like creepy animatronics.",
+        "articleTitle": "Five Nights at Freddy's",
+        "articleUrl": "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s",
+        "videoTitle": "How Five Nights at Freddy's Became a Gaming Phenomenon",
+        "videoChannel": "The Game Theorists",
+        "videoSearchQuery": "Five Nights at Freddys history Scott Cawthon explained"
+      }
+    },
+    {
+      "id": "msnct26-p21-t19",
+      "category": "Current Events",
+      "answer": "The Floor",
+      "acceptable": [
+        "The Floor",
+        "Floor"
+      ],
+      "clues": {
+        "gold": "In a TikTok sound drawn from this TV show filmed in Ireland, a chime follows a man saying \"Taco Bell.\"",
+        "silver": "The fourth season of this show recruited two representatives from each of the 50 U.S. states, and introduced a so-called \"Golden Square\" that awarded a $10,000 bonus.",
+        "bronze": "Chess-style 45-second clocks time trivia duels on—for 10 points—what Fox game show hosted by Rob Lowe, whose title game area is a 10-by-10 grid?"
+      },
+      "explainer": {
+        "summary": "The Floor is a Fox trivia game show hosted by actor Rob Lowe in which 100 contestants stand on a giant 10-by-10 LED grid, each defending a specialty category. Players challenge neighbors to timed head-to-head duels to conquer squares and win the grand prize.",
+        "funFact": "Although the show features American contestants, the U.S. version is actually filmed in a massive studio in Dublin, Ireland, using the same glowing grid set built for European editions.",
+        "videoTitle": "How The Floor Game Show Works",
+        "videoChannel": "FOX",
+        "videoSearchQuery": "The Floor Fox game show Rob Lowe trivia duels"
+      }
+    },
+    {
+      "id": "msnct26-p21-t23",
+      "category": "Current Events",
+      "answer": "Utah",
+      "acceptable": [
+        "Utah",
+        "UT"
+      ],
+      "clues": {
+        "gold": "In a 2022 Senate race in this state, the Democratic Party did not nominate a candidate and backed independent Evan McMullin instead. In 2025, this state became the first to ban water fluoridation.",
+        "silver": "During an outdoor campus debate in this state in 2025, Turning Point USA founder Charlie Kirk was murdered.",
+        "bronze": "Mike Lee is a senator from—for 10 points—what U.S. state whose previous senators have included Mitt Romney?"
+      },
+      "explainer": {
+        "summary": "Utah is a western U.S. state whose politics and national news have featured senators such as Mike Lee and Mitt Romney, along with major 2025 headlines including a statewide ban on adding fluoride to public drinking water.",
+        "funFact": "Utah is nicknamed the \"Beehive State,\" a symbol representing industry and community cooperation that also appears on the state flag.",
+        "articleTitle": "Utah",
+        "articleUrl": "https://en.wikipedia.org/wiki/Utah",
+        "videoTitle": "Utah Geography and Government Overview",
+        "videoChannel": "National Geographic Kids",
+        "videoSearchQuery": "Utah state facts geography government for students"
+      }
+    },
+    {
+      "id": "msnct26-p22-t01",
+      "category": "Mythology & Religion",
+      "answer": "Shakers",
+      "acceptable": [
+        "Shakers",
+        "Shaker",
+        "United Society of Believers in Christ's Second Appearing",
+        "Shaker tilting chair",
+        "Shaker tilting chairs",
+        "Shaker furniture"
+      ],
+      "clues": {
+        "gold": "This religious group created a namesake \"tilting chair\" and other furniture displayed in the Met's Retiring Room. This group called its first generations the Era of Manifestations or the \"period of Mother's work.\"",
+        "silver": "This group has only three remaining members due to its belief in complete celibacy.",
+        "bronze": "The song \"Simple Gifts\" originates from—for 10 points—what religious group founded by Ann Lee, named for its energetic worship practice?"
+      },
+      "explainer": {
+        "summary": "The Shakers (formally the United Society of Believers in Christ's Second Appearing) are a Christian sect founded by Mother Ann Lee in the 18th century. Known for their simple, finely crafted furniture, communal living, and energetic dancing during worship, their strict practice of celibacy left only a handful of members today.",
+        "funFact": "Composer Aaron Copland made the Shaker hymn \"Simple Gifts\" world-famous by weaving it into his 1944 ballet Appalachian Spring.",
+        "articleTitle": "Shakers",
+        "articleUrl": "https://en.wikipedia.org/wiki/Shakers",
+        "videoTitle": "Who Were the Shakers?",
+        "videoChannel": "Smithsonian Channel",
+        "videoSearchQuery": "Shakers history simple gifts furniture explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p22-t04",
+      "category": "Current Events",
+      "answer": "Hatsune Miku",
+      "acceptable": [
+        "Hatsune Miku",
+        "Hatsune",
+        "Miku",
+        "Miku Hatsune",
+        "CV01"
+      ],
+      "clues": {
+        "gold": "This character asks \"Why's his name 'bbno$'? He clearly has a stable source of income!\" in a cover of the song \"check.\" After being hypnotized, this character madly dances in the music video for 32ki's song \"Mesmerizer.\"",
+        "silver": "This character, who appeared in an infamous ad for the Domino's Pizza app, may appear at virtual concerts with Kasane Teto.",
+        "bronze": "For 10 points—identify this idol and Vocaloid mascot, a girl with turquoise ponytails."
+      },
+      "explainer": {
+        "summary": "Hatsune Miku is a Japanese virtual pop star and singing-synthesizer software mascot developed by Crypton Future Media in 2007. Fans and musicians around the world compose thousands of songs using her synthesized voice, and she performs live as a projected animation.",
+        "funFact": "Her name translates roughly to \"the first sound of the future,\" and she has performed at major music festivals including Coachella.",
+        "articleTitle": "Hatsune Miku",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hatsune_Miku",
+        "videoTitle": "Who Is Hatsune Miku?",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "who is Hatsune Miku Vocaloid explained"
+      }
+    },
+    {
+      "id": "msnct26-p22-t16",
+      "category": "Mythology & Religion",
+      "answer": "Hephaestus",
+      "acceptable": [
+        "Hephaestus",
+        "Hephaistos"
+      ],
+      "clues": {
+        "gold": "This figure and the sea nymph Aetna were the parents of two Sicilian geyser gods called the Palici. The Sintians were a tribe that worshipped this god on the island of Lemnos. As part of a revenge plot, this figure sent a magic throne to Olympus that trapped whoever sat in it.",
+        "silver": "An invisible net created by this god exposed his wife Aphrodite's affair with Ares.",
+        "bronze": "For 10 points—name this Greek god of fire and blacksmiths."
+      },
+      "explainer": {
+        "summary": "Hephaestus is the Greek god of fire, volcanoes, metalworking, and craftsmanship, and his Roman counterpart is Vulcan. Master of the divine forge, he crafted legendary weapons and armor for the Olympians and heroes like Achilles.",
+        "funFact": "According to myth, Hephaestus built mechanical golden maidens and self-moving bronze tripods—making him one of the earliest inventors of \"robots\" in literature!",
+        "articleTitle": "Hephaestus",
+        "articleUrl": "https://en.wikipedia.org/wiki/Hephaestus",
+        "videoTitle": "Hephaestus: Greek God of the Forge",
+        "videoChannel": "See U in History / Mythology",
+        "videoSearchQuery": "Hephaestus Greek mythology god of fire and blacksmiths for kids"
+      }
+    },
+    {
+      "id": "msnct26-p22-t22",
+      "category": "Current Events",
+      "answer": "antisemitism",
+      "acceptable": [
+        "antisemitism",
+        "anti-Semitism",
+        "anti-semitism",
+        "Antisemitism in America",
+        "antisemitic",
+        "anti-Semitic",
+        "antisemites",
+        "anti-Semites"
+      ],
+      "clues": {
+        "gold": "In 2025 Chuck Schumer released a memoir titled for this concept \"in America.\" The Trump administration has pressured universities like Columbia to adopt the controversial IHRA definition of this concept.",
+        "silver": "Opposing it is the stated goal of the Anti-Defamation League, which nevertheless declined to call a 2024 salute by Elon Musk an example of this concept.",
+        "bronze": "For 10 points—what word denotes prejudice against Jewish people?"
+      },
+      "explainer": {
+        "summary": "Antisemitism is hostility, prejudice, or discrimination against Jewish people. Throughout history and in current public debates, organizations and governments have worked to define, monitor, and combat antisemitic acts and speech.",
+        "funFact": "The term \"antisemitism\" was first coined in Germany in 1879 by Wilhelm Marr specifically to refer to anti-Jewish prejudice.",
+        "articleTitle": "Antisemitism",
+        "articleUrl": "https://en.wikipedia.org/wiki/Antisemitism",
+        "videoTitle": "What Is Antisemitism?",
+        "videoChannel": "United States Holocaust Memorial Museum",
+        "videoSearchQuery": "what is antisemitism history explained educational"
+      }
+    },
+    {
+      "id": "msnct26-p23-t03",
+      "category": "Mythology & Religion",
+      "answer": "Christmas",
+      "acceptable": [
+        "Christmas",
+        "Christmas Day",
+        "Xmas"
+      ],
+      "clues": {
+        "gold": "A tradition specific to this celebration in Japan is going to eat at KFC, as a result of a 1970s ad campaign.",
+        "silver": "Children dress as goats as part of this celebration in Norway, while mischievous troll-like brothers are said to visit on the thirteen nights before this celebration in Iceland.",
+        "bronze": "German children open small doors in an Advent calendar leading up to—for 10 points—what holiday celebrated widely on December 25?"
+      },
+      "explainer": {
+        "summary": "Christmas is an annual December 25 holiday commemorating the birth of Jesus Christ that has developed distinct cultural traditions around the world, from Advent calendars in Germany to Iceland's thirteen Yule Lads and KFC meals in Japan.",
+        "funFact": "In Japan, the 1974 \"Kentucky for Christmas\" marketing campaign was so successful that families today still reserve KFC buckets weeks in advance.",
+        "articleTitle": "Christmas",
+        "articleUrl": "https://en.wikipedia.org/wiki/Christmas",
+        "videoTitle": "Christmas Traditions Around the World",
+        "videoChannel": "National Geographic Kids",
+        "videoSearchQuery": "Christmas traditions around the world Japan Iceland Norway kids"
+      }
+    },
+    {
+      "id": "msnct26-p23-t08",
+      "category": "Current Events",
+      "answer": "Valorant",
+      "acceptable": [
+        "Valorant"
+      ],
+      "clues": {
+        "gold": "A Turkish character in this game has paw prints on her neck and shoes and uses the \"Prowler\" ability to manifest shadowy cats. A seasonal TDM game mode in this game replaces guns with Snowball Launchers.",
+        "silver": "The Initiator Fade is a playable Agent in this game, whose standard mode features best-of-25 matches in which one team must plant a bomb called the Spike.",
+        "bronze": "For 10 points, name the Riot Games hero shooter video game."
+      },
+      "explainer": {
+        "summary": "Valorant is a popular free-to-play tactical first-person hero shooter released by Riot Games in 2020. Two teams of five players pick unique characters called Agents with special abilities and take turns planting or defusing a device called the Spike.",
+        "funFact": "During development, Valorant was announced under the codename \"Project A\" before its official title was revealed in 2020.",
+        "articleTitle": "Valorant",
+        "articleUrl": "https://en.wikipedia.org/wiki/Valorant",
+        "videoTitle": "How Valorant Works Explained",
+        "videoChannel": "VALORANT",
+        "videoSearchQuery": "Valorant game overview Agents Spike explained"
+      }
+    },
+    {
+      "id": "msnct26-p23-t10",
+      "category": "Mythology & Religion",
+      "answer": "Saint Patrick",
+      "acceptable": [
+        "Saint Patrick",
+        "St. Patrick",
+        "St Patrick",
+        "Patrick",
+        "Patricius",
+        "Pádraig",
+        "Padraig"
+      ],
+      "clues": {
+        "gold": "A poem attributed to this man, which repeats the phrase \"I bind to myself today,\" is known as his \"Breastplate.\" This man, who denounced a slave-trading warlord in the Letter to Coroticus, himself spent six years as a slave.",
+        "silver": "This man supposedly founded a monastery at Armagh and explained the Trinity to pagans using the leaves of a clover.",
+        "bronze": "For 10 points, what patron saint was said to have driven all snakes from Ireland?"
+      },
+      "explainer": {
+        "summary": "Saint Patrick was a fifth-century Romano-British Christian missionary credited with spreading Christianity across Ireland. According to legend, he used a three-leaf shamrock to explain the Trinity and drove all snakes out of Ireland.",
+        "funFact": "Ireland actually never had native snakes after the last Ice Age because the surrounding ocean kept them from migrating onto the island.",
+        "articleTitle": "Saint Patrick",
+        "articleUrl": "https://en.wikipedia.org/wiki/Saint_Patrick",
+        "videoTitle": "The Real Story of Saint Patrick",
+        "videoChannel": "History",
+        "videoSearchQuery": "Saint Patrick biography Ireland history for kids"
+      }
+    },
+    {
+      "id": "msnct26-p23-t12",
+      "category": "Current Events",
+      "answer": "Kristi Noem",
+      "acceptable": [
+        "Kristi Noem",
+        "Noem",
+        "Kristi Lynn Noem",
+        "Kristi Lynn Arnold",
+        "Kristi Arnold"
+      ],
+      "clues": {
+        "gold": "This politician gave a no-bid contract for 143 million dollars to a firm linked to spokesperson Tricia McLaughlin. Senator John Kennedy grilled this politician over an ad campaign which she said Donald Trump approved.",
+        "silver": "She was named \"Special Envoy for The Shield of the Americas\" in a Truth Social post that replaced her with Markwayne Mullin.",
+        "bronze": "In March 2026, President Donald Trump fired—for 10 points—what U.S. Secretary of Homeland Security?"
+      },
+      "explainer": {
+        "summary": "Kristi Noem, a former governor of South Dakota, served as U.S. Secretary of Homeland Security in the second Trump administration before being removed from the post in March 2026 and replaced by Markwayne Mullin.",
+        "funFact": "Before joining the federal Cabinet, Noem made history in 2019 by becoming South Dakota's first female governor.",
+        "articleTitle": "Kristi Noem",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kristi_Noem",
+        "videoTitle": "Department of Homeland Security Explained",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "Kristi Noem Secretary of Homeland Security 2026 news"
+      }
+    },
+    {
+      "id": "msnct26-p23-t22",
+      "category": "Mythology & Religion",
+      "answer": "Jörmungandr",
+      "acceptable": [
+        "Jörmungandr",
+        "Jormungandr",
+        "Jormungand",
+        "Jörmungand"
+      ],
+      "clues": {
+        "gold": "A failed effort to capture this creature used the entire head of an ox as bait at the end of a fishing line. Only one of this disguised creature's feet left the floor after a god was challenged to lift up a cat by Utgard-Loki.",
+        "silver": "This creature releasing its tail is a sign of the coming of Ragnarök, where it will kill and be killed by Thor.",
+        "bronze": "Midgard is encircled by—for 10 points—what gigantic world serpent in Norse mythology?"
+      },
+      "explainer": {
+        "summary": "In Norse mythology, Jörmungandr is a monstrous sea serpent—a child of Loki—who grew so enormous after Odin tossed it into the ocean that it encircled the entire human world of Midgard and bit its own tail.",
+        "funFact": "When Thor once tried to lift what looked like a giant cat in Utgard-Loki's hall, the giants were terrified because Thor had actually lifted one of Jörmungandr's coils high into the sky!",
+        "articleTitle": "Jörmungandr",
+        "articleUrl": "https://en.wikipedia.org/wiki/J%C3%B6rmungandr",
+        "videoTitle": "Jormungandr the World Serpent Explained",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "Jormungandr World Serpent Thor Norse mythology for kids"
+      }
+    },
+    {
+      "id": "msnct26-p23-t24",
+      "category": "Social Science",
+      "answer": "monopoly",
+      "acceptable": [
+        "monopoly",
+        "monopolies",
+        "natural monopoly",
+        "natural monopolies"
+      ],
+      "clues": {
+        "gold": "For durable goods, this situation is the subject of the \"Pacman conjecture,\" which holds that producers can \"eat their way down the demand curve.\"",
+        "silver": "This situation, which exists as the HHI approaches 10,000, has a \"natural\" form that can result when there are high infrastructure costs and barriers to entry in a market.",
+        "bronze": "The Sherman Act was enacted to prevent—for 10 points—what kind of market structure with only one seller?"
+      },
+      "explainer": {
+        "summary": "A monopoly is an economic market structure in which a single company or seller controls the entire supply of a good or service with no close competitors. Governments pass antitrust laws like the 1890 Sherman Act to prevent monopolies from unfairly raising prices.",
+        "funFact": "The famous board game Monopoly was actually based on an earlier 1903 game called \"The Landlord's Game,\" created by Elizabeth Magie to warn players about the dangers of land monopolies!",
+        "articleTitle": "Monopoly",
+        "articleUrl": "https://en.wikipedia.org/wiki/Monopoly",
+        "videoTitle": "Monopolies and Anti-Competitive Markets",
+        "videoChannel": "CrashCourse",
+        "videoSearchQuery": "what is a monopoly economics Sherman Act explained for kids"
+      }
+    },
+    {
+      "id": "msnct26-p24-t01",
+      "category": "Social Science",
+      "answer": "Inuit",
+      "acceptable": [
+        "Inuit",
+        "Inuits",
+        "Inuk",
+        "Yup'ik",
+        "Eskimo",
+        "Eskimos"
+      ],
+      "clues": {
+        "gold": "These people carve ilgaak as a slitted form of eye protection. A purported 1922 documentary about these people by Robert Flaherty was composed almost entirely of staged sequences and invented the personal name \"Nanook\".",
+        "silver": "Laura Martin and Geoffrey Pullum denounced a \"vocabulary hoax\" about the number of words for \"snow\" used by these people.",
+        "bronze": "Igloos may be built by—for 10 points—what indigenous people of northern Canada?"
+      },
+      "explainer": {
+        "summary": "The Inuit are indigenous peoples who traditionally inhabit the Arctic regions of northern Canada, Greenland, and Alaska. They are known for ingenious cold-weather adaptations such as carved snow goggles (ilgaak), kayaks, and dome-shaped snow shelters called igloos.",
+        "funFact": "Despite the popular myth that Inuit languages have hundreds of separate words for snow, linguists showed that they simply combine root words with descriptive suffixes—much like English says \"wet snow\" or \"packed snow.\"",
+        "articleTitle": "Inuit",
+        "articleUrl": "https://en.wikipedia.org/wiki/Inuit",
+        "videoTitle": "Who Are the Inuit? Arctic History and Culture",
+        "videoChannel": "National Geographic",
+        "videoSearchQuery": "Inuit indigenous people northern Canada culture igloos for kids"
+      }
+    },
+    {
+      "id": "msnct26-p24-t04",
+      "category": "Current Events",
+      "answer": "Vecna",
+      "acceptable": [
+        "Vecna",
+        "Henry Creel",
+        "Henry",
+        "Creel"
+      ],
+      "clues": {
+        "gold": "This character throws Patty Newby from stage rafters in the Broadway play The First Shadow. This character, who is obsessed with black widow spiders as a child, disappears from the Rainbow Room after massacring Dr. Brenner's test subjects.",
+        "silver": "Joyce Byers decapitates this being who is linked to the Mind Flayer.",
+        "bronze": "For 10 points, what character named after a Dungeons & Dragons villain was the main antagonist on Stranger Things?"
+      },
+      "explainer": {
+        "summary": "Vecna, originally a telekinetic boy named Henry Creel (Subject 001), is the overarching villain of the Netflix sci-fi series Stranger Things. Like the Demogorgon and Mind Flayer, the Hawkins kids named him after a legendary undead villain from Dungeons & Dragons.",
+        "funFact": "Actor Jamie Campbell Bower spent around seven hours in the makeup chair each day to have the intricate prosthetic suit applied to transform into Vecna.",
+        "videoTitle": "The Origins of Vecna Explained",
+        "videoChannel": "Netflix",
+        "videoSearchQuery": "Stranger Things Vecna Henry Creel backstory explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t10",
+      "category": "Mythology & Religion",
+      "answer": "Muses",
+      "acceptable": [
+        "Muses",
+        "The Muses",
+        "Mousai",
+        "Muse"
+      ],
+      "clues": {
+        "gold": "In Hesiod's Theogony this group says \"we know how to speak many false things as though they were true.\" The Pierides were turned into magpies for challenging this group. The Hippocrene spring on Mount Helicon was sacred to these deities, who lived on Mount Parnassus.",
+        "silver": "These children of Mnemosyne were generally said to be led by Calliope.",
+        "bronze": "For 10 points, name the nine Greek goddesses of the sciences and arts."
+      },
+      "explainer": {
+        "summary": "In Greek mythology, the nine Muses were the daughters of Zeus and Mnemosyne (the goddess of memory) who inspired poetry, music, history, astronomy, and dance. Ancient poets like Homer began their epics by calling on a Muse—especially Calliope—for inspiration.",
+        "funFact": "The English words \"music,\" \"museum,\" and \"amuse\" all trace their origins back to the Greek Muses.",
+        "articleTitle": "Muses",
+        "articleUrl": "https://en.wikipedia.org/wiki/Muses",
+        "videoTitle": "The Nine Muses of Greek Mythology",
+        "videoChannel": "TED-Ed",
+        "videoSearchQuery": "nine Muses Greek mythology Calliope Clio explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t13",
+      "category": "Current Events",
+      "answer": "Seattle Mariners",
+      "acceptable": [
+        "Seattle Mariners",
+        "Seattle",
+        "Mariners"
+      ],
+      "clues": {
+        "gold": "This team won the longest winner-take-all playoff game in MLB history, a 15-inning contest in the ALDS that ended on a single by Jorge Polanco. In 2025 a player on this team set a record for switch hitters by hitting 60 home runs.",
+        "silver": "This only active MLB team never to make the World Series has a star catcher nicknamed \"Big Dumper.\"",
+        "bronze": "Cal Raleigh plays on—for 10 points—what MLB team in the Pacific Northwest?"
+      },
+      "explainer": {
+        "summary": "The Seattle Mariners are Major League Baseball's Pacific Northwest franchise, founded in 1977 and playing at T-Mobile Park. Catcher Cal Raleigh powered the team with a record-breaking 60-home-run season in 2025 as Seattle pursued its first World Series appearance.",
+        "funFact": "The Mariners' 2001 squad tied the all-time MLB single-season wins record with 116 regular-season victories, led by Hall of Famer Ichiro Suzuki.",
+        "articleTitle": "Seattle Mariners",
+        "articleUrl": "https://en.wikipedia.org/wiki/Seattle_Mariners",
+        "videoTitle": "Cal Raleigh and the Seattle Mariners History",
+        "videoChannel": "MLB",
+        "videoSearchQuery": "Seattle Mariners Cal Raleigh 60 home runs MLB highlights"
+      }
+    },
+    {
+      "id": "msnct26-p24-t17",
+      "category": "Current Events",
+      "answer": "Bashar al-Assad",
+      "acceptable": [
+        "Bashar al-Assad",
+        "Bashar Hafez al-Assad",
+        "Assad",
+        "al-Assad",
+        "Bassar Hafiz al-Asad",
+        "Asad",
+        "al-Asad"
+      ],
+      "clues": {
+        "gold": "A 2025 report in Die Zeit claimed that this person had developed an online video game addiction. March 2025 attacks by this leader's loyalists near Latakia provoked retaliatory massacres against the Alawites, who supported this man's Ba'athist regime.",
+        "silver": "This leader fled to exile in Russia after Hayat Tahrir al-Sham rebels captured Damascus.",
+        "bronze": "For 10 points, name the Syrian dictator overthrown in December 2024."
+      },
+      "explainer": {
+        "summary": "Bashar al-Assad ruled Syria as president from 2000 until December 2024, presiding over a brutal civil war that began in 2011. When rebel forces led by Hayat Tahrir al-Sham swept into Damascus, his 24-year rule collapsed and he fled to Russia.",
+        "funFact": "Before unexpectedly becoming Syria's leader after his older brother died in a 1994 car crash, Assad had trained as an eye doctor (ophthalmologist) in London.",
+        "articleTitle": "Bashar al-Assad",
+        "articleUrl": "https://en.wikipedia.org/wiki/Bashar_al-Assad",
+        "videoTitle": "The Fall of Bashar al-Assad's Regime in Syria",
+        "videoChannel": "BBC News",
+        "videoSearchQuery": "fall of Bashar al-Assad Syria December 2024 explained"
+      }
+    },
+    {
+      "id": "msnct26-p24-t21",
+      "category": "Current Events",
+      "answer": "Television stations",
+      "acceptable": [
+        "Television stations",
+        "Local television stations",
+        "TV stations",
+        "Local TV stations",
+        "Television broadcasters",
+        "TV broadcasters",
+        "Television station",
+        "TV station"
+      ],
+      "clues": {
+        "gold": "A major owner of these businesses, which may be subject to the \"Top Four Prohibition\" rule, was formed in 2015 during a split of the Gannett Company.",
+        "silver": "Thirteen states filed a 2025 lawsuit against the merger of two companies that own these businesses, Nexstar and Tegna.",
+        "bronze": "VHF and UHF standards are used by—for 10 points—what businesses that may \"affiliate\" with national networks such as NBC and appear on over-the-air \"channels\"?"
+      },
+      "explainer": {
+        "summary": "Local television stations broadcast over-the-air signals on VHF and UHF radio frequencies, carrying local news alongside programming from major national networks like NBC, CBS, ABC, and Fox. Federal rules limit how many top stations one company can own in a single market to preserve competition.",
+        "funFact": "In the United States, broadcast stations east of the Mississippi River almost always have four-letter call signs starting with \"W,\" while those west of the river usually start with \"K.\"",
+        "articleTitle": "Television station",
+        "articleUrl": "https://en.wikipedia.org/wiki/Television_station",
+        "videoTitle": "How Broadcast Television Stations and Networks Work",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "how local TV stations broadcast VHF UHF network affiliates explained"
+      }
+    },
+    {
+      "id": "msnct26-pe-t08",
+      "category": "Current Events",
+      "answer": "Kansas City",
+      "acceptable": [
+        "Kansas City, Missouri",
+        "Kansas City, MO",
+        "KC",
+        "Kansas City Monarchs",
+        "Kansas City Royals"
+      ],
+      "clues": {
+        "gold": "J. L. Wilkinson owned a baseball team in this city called the Monarchs.",
+        "silver": "The Negro Leagues Baseball Museum is in this city, where Kauffman Stadium is the home of a team that won the 2015 World Series.",
+        "bronze": "Salvador Perez and Bobby Witt Jr. play for the MLB's Royals in—for 10 points—what Missouri city?"
+      },
+      "explainer": {
+        "summary": "Kansas City, Missouri, has a deep baseball heritage as the home of the historic Kansas City Monarchs, the Negro Leagues Baseball Museum, and Major League Baseball's Kansas City Royals at Kauffman Stadium.",
+        "funFact": "Before breaking Major League Baseball's color barrier with the Brooklyn Dodgers in 1947, Jackie Robinson played a season of professional baseball for the Kansas City Monarchs.",
+        "articleTitle": "Kansas City, Missouri — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Kansas_City,_Missouri",
+        "videoTitle": "The Negro Leagues Baseball Museum in Kansas City",
+        "videoChannel": "Educational Sports History",
+        "videoSearchQuery": "Kansas City Monarchs Negro Leagues Baseball Museum Royals history for students"
+      }
+    },
+    {
+      "id": "msnct26-pe-t10",
+      "category": "Philosophy",
+      "answer": "Friedrich Nietzsche",
+      "acceptable": [
+        "Nietzsche",
+        "Friedrich Wilhelm Nietzsche"
+      ],
+      "clues": {
+        "gold": "This philosopher discussed the Apollonian and Dionysian in his book The Birth of Tragedy.",
+        "silver": "This creator of the \"will to power\" wrote about a man who goes beyond traditional morality called the Übermensch.",
+        "bronze": "Thus Spoke Zarathustra is by—for 10 points—what German philosopher who declared \"God is dead\"?"
+      },
+      "explainer": {
+        "summary": "Friedrich Nietzsche (1844–1900) was a 19th-century German philosopher whose provocative writings—including The Birth of Tragedy and Thus Spoke Zarathustra—challenged traditional morality and introduced ideas like the \"will to power\" and the Übermensch.",
+        "funFact": "Nietzsche became a university professor of classical philology in Basel, Switzerland, at just 24 years old—before he had even completed his doctorate.",
+        "articleTitle": "Friedrich Nietzsche — Wikipedia",
+        "articleUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+        "videoTitle": "Introduction to Friedrich Nietzsche's Philosophy",
+        "videoChannel": "Educational Philosophy",
+        "videoSearchQuery": "Friedrich Nietzsche philosophy Thus Spoke Zarathustra explained for students"
+      }
+    },
+    {
+      "id": "msnct26-pe-t12",
+      "category": "Current Events",
+      "answer": "kid",
+      "acceptable": [
+        "The Kid",
+        "to kid",
+        "Kid Icarus",
+        "kids"
+      ],
+      "clues": {
+        "gold": "As a noun this word titles a Charlie Chaplin movie co-starring Jackie Coogan as a foundling. This three-letter word can be a verb meaning \"to tease.\"",
+        "silver": "This word precedes \"Icarus\" in the name of a video game whose protagonist is Pit.",
+        "bronze": "For 10 points—what word for a baby goat is a short synonym of \"child\"?"
+      },
+      "explainer": {
+        "summary": "This \"common link\" question connects Charlie Chaplin's 1921 silent film The Kid, the playful verb \"to kid,\" Nintendo's Kid Icarus video game series, and the word for a young goat or child.",
+        "funFact": "The word \"kid\" originally referred only to a young goat in Middle English and didn't become popular slang for a human child until the 1600s!",
+        "videoTitle": "Fun English Word Origins: How \"Kid\" Came to Mean Child",
+        "videoChannel": "Educational Language",
+        "videoSearchQuery": "word origin of kid baby goat child Charlie Chaplin The Kid"
+      }
+    },
+    {
+      "id": "msnct26-xe-t04",
+      "category": "Mythology & Religion",
+      "answer": "Sikhism",
+      "acceptable": [
+        "Sikhi",
+        "Sikh",
+        "Sikhs",
+        "Sikhist religion"
+      ],
+      "clues": {
+        "gold": "A leader of this religion asked volunteers to enter his tent, after which he emerged with a blood-stained sword. A baptism ceremony in this religion recites five banis while stirring sweetened water with a double-edged sword called a khanda.",
+        "silver": "This religion’s core scripture, the Adi Granth, is regarded as the last of its gurus.",
+        "bronze": "For 10 points, name this religion founded in the Punjab region by Guru Nanak."
+      },
+      "explainer": {
+        "summary": "Sikhism is a monotheistic religion founded in the Punjab region of South Asia by Guru Nanak around 1500 CE. It teaches devotion to one God, equality of all people, honest living, and selfless service to others.",
+        "funFact": "Sikh houses of worship, called gurdwaras, run free community kitchens called langars where anyone of any background can share a vegetarian meal together.",
+        "articleTitle": "Sikhism",
+        "articleUrl": "https://en.wikipedia.org/wiki/Sikhism",
+        "videoTitle": "What is Sikhism?",
+        "videoChannel": "Cogito",
+        "videoSearchQuery": "Sikhism Guru Nanak Adi Granth explained for students"
+      }
+    },
+    {
+      "id": "msnct26-xe-t09",
+      "category": "Current Events",
+      "answer": "University of Notre Dame",
+      "acceptable": [
+        "Notre Dame",
+        "University of Notre Dame du Lac",
+        "Notre Dame du Lac"
+      ],
+      "clues": {
+        "gold": "Grantland Rice referred to a group of football players at this school as the “Four Horsemen.” The plea to “win one for the Gipper” was given at halftime by this school’s coach Knute Rockne.",
+        "silver": "This school’s football team, whose main rival is the University of Southern California, has a stadium close to a mural nicknamed “Touchdown Jesus.”",
+        "bronze": "For 10 points, what university in South Bend, Indiana has teams called the “Fighting Irish”?"
+      },
+      "explainer": {
+        "summary": "The University of Notre Dame is a Catholic research university in South Bend, Indiana, famous for its storied college football program. Its Fighting Irish teams won legendary fame under coach Knute Rockne in the 1920s.",
+        "funFact": "The giant mosaic on the Hesburgh Library is officially titled The Word of Life, but fans nicknamed it “Touchdown Jesus” because its raised arms look like a football referee signaling a touchdown from inside the stadium.",
+        "articleTitle": "University of Notre Dame",
+        "articleUrl": "https://en.wikipedia.org/wiki/University_of_Notre_Dame",
+        "videoTitle": "The History of Notre Dame Football and Knute Rockne",
+        "videoChannel": "ESPN",
+        "videoSearchQuery": "University of Notre Dame Fighting Irish Knute Rockne Four Horsemen history"
+      }
+    },
+    {
+      "id": "msnct26-xe-t11",
+      "category": "Current Events",
+      "answer": "Houthis",
+      "acceptable": [
+        "Houthi",
+        "Houthi movement",
+        "Ansar Allah"
+      ],
+      "clues": {
+        "gold": "This group’s attack on Khurais and Abqaiq destroyed refineries that processed five percent of the world’s oil. The 2004 death of the Zaydi religious leader who founded this group sparked their namesake “insurgency” against Ali Abdullah Saleh.",
+        "silver": "In response to Israel’s 2023 invasion of Gaza, this group attacked merchant vessels in the Red Sea.",
+        "bronze": "The capital of Sanaa is controlled by, for 10 points, what Islamist group in Yemen?"
+      },
+      "explainer": {
+        "summary": "The Houthis, officially called Ansar Allah, are a Zaydi Shia political and armed movement in Yemen that has controlled the capital city of Sanaa since 2014. Starting in late 2023, their attacks on commercial ships in the Red Sea disrupted one of the world’s busiest maritime trade routes.",
+        "funFact": "Because the Red Sea connects to the Suez Canal, Houthi attacks forced many cargo ships to reroute thousands of miles around the southern tip of Africa.",
+        "articleTitle": "Houthi movement",
+        "articleUrl": "https://en.wikipedia.org/wiki/Houthi_movement",
+        "videoTitle": "Who Are the Houthis and Why Are They Attacking Ships in the Red Sea?",
+        "videoChannel": "Vox",
+        "videoSearchQuery": "Who are the Houthis Yemen Red Sea shipping crisis explained"
+      }
+    }
+  ]
+}
